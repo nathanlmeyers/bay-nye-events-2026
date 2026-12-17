@@ -1,0 +1,575 @@
+[
+ {
+  "name": "Underground SF",
+  "aliases": [
+   "underground",
+   "underground sf"
+  ],
+  "address": "424 Haight St, San Francisco, CA 94117",
+  "type": "club",
+  "lat": 37.772316985352,
+  "lng": -122.429249721596
+ },
+ {
+  "name": "Space 550",
+  "aliases": [
+   "space 550"
+  ],
+  "address": "550 Barneveld Ave, San Francisco, CA 94124",
+  "type": "club",
+  "lat": 37.739917656495,
+  "lng": -122.404441720576
+ },
+ {
+  "name": "The Warfield",
+  "aliases": [
+   "the warfield",
+   "warfield"
+  ],
+  "address": "982 Market St, San Francisco, CA 94102",
+  "type": "concert_venue",
+  "lat": 37.782478990674,
+  "lng": -122.41015455238
+ },
+ {
+  "name": "Castro Theatre",
+  "aliases": [
+   "the castro theatre",
+   "castro theatre",
+   "castro theater"
+  ],
+  "address": "429 Castro St, San Francisco, CA 94114",
+  "type": "concert_venue",
+  "lat": 37.762142938029,
+  "lng": -122.435043445198
+ },
+ {
+  "name": "The San Francisco Mint",
+  "aliases": [
+   "the san francisco mint",
+   "the old mint",
+   "sf mint",
+   "old mint"
+  ],
+  "address": "88 5th St, San Francisco, CA 94103",
+  "type": "other",
+  "lat": 37.783076972834,
+  "lng": -122.407016210905
+ },
+ {
+  "name": "Arcana",
+  "aliases": [
+   "arcana"
+  ],
+  "address": "2512 Mission St, San Francisco, CA 94110",
+  "type": "club",
+  "lat": 37.756791867174,
+  "lng": -122.418950376479
+ },
+ {
+  "name": "Bill Graham Civic Auditorium",
+  "aliases": [
+   "bill graham civic auditorium"
+  ],
+  "address": "99 Grove St, San Francisco, CA 94102",
+  "type": "concert_venue",
+  "lat": 37.77844153349,
+  "lng": -122.418143886463
+ },
+ {
+  "name": "The Regency Ballroom",
+  "aliases": [
+   "the regency ballroom",
+   "regency ballroom"
+  ],
+  "address": "1290 Sutter St, San Francisco, CA 94109",
+  "type": "concert_venue",
+  "lat": 37.787640292498,
+  "lng": -122.421485663575
+ },
+ {
+  "name": "The Midway",
+  "aliases": [
+   "the midway",
+   "midway sf"
+  ],
+  "address": "900 Marin St, San Francisco, CA 94124",
+  "type": "club",
+  "lat": 37.749173882174,
+  "lng": -122.385567580416
+ },
+ {
+  "name": "Audio",
+  "aliases": [
+   "audio",
+   "audio sf",
+   "audio nightclub"
+  ],
+  "address": "316 11th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.771594805064,
+  "lng": -122.413791542041
+ },
+ {
+  "name": "Public Works",
+  "aliases": [
+   "public works"
+  ],
+  "address": "161 Erie St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.769018504563,
+  "lng": -122.419579917855
+ },
+ {
+  "name": "1015 Folsom",
+  "aliases": [
+   "1015 folsom"
+  ],
+  "address": "1015 Folsom St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.778274364706,
+  "lng": -122.405804196407
+ },
+ {
+  "name": "Monarch",
+  "aliases": [
+   "monarch",
+   "monarch sf"
+  ],
+  "address": "101 6th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.780970728286,
+  "lng": -122.408606477203
+ },
+ {
+  "name": "The Great Northern",
+  "aliases": [
+   "the great northern",
+   "great northern"
+  ],
+  "address": "119 Utah St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.768149357196,
+  "lng": -122.406700860525
+ },
+ {
+  "name": "Make-Out Room",
+  "aliases": [
+   "make-out room",
+   "make out room"
+  ],
+  "address": "3225 22nd St, San Francisco, CA 94110",
+  "type": "bar",
+  "lat": 37.755336264622,
+  "lng": -122.419424214937
+ },
+ {
+  "name": "Madrone Art Bar",
+  "aliases": [
+   "madrone art bar",
+   "madrone"
+  ],
+  "address": "500 Divisadero St, San Francisco, CA 94117",
+  "type": "bar",
+  "lat": 37.77413300402,
+  "lng": -122.437504763159
+ },
+ {
+  "name": "Bar Part Time",
+  "aliases": [
+   "bar part time"
+  ],
+  "address": "496 Fillmore St, San Francisco, CA 94117",
+  "type": "bar",
+  "lat": 37.773909084921,
+  "lng": -122.430738098116
+ },
+ {
+  "name": "The Valencia Room",
+  "aliases": [
+   "the valencia room",
+   "valencia room"
+  ],
+  "address": "647 Valencia St, San Francisco, CA 94110",
+  "type": "club",
+  "lat": 37.762314044588,
+  "lng": -122.421563944322
+ },
+ {
+  "name": "The Foundry",
+  "aliases": [
+   "the foundry",
+   "foundry sf"
+  ],
+  "address": "1425 Folsom St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.772519258562,
+  "lng": -122.413093262725
+ },
+ {
+  "name": "715 Harrison",
+  "aliases": [
+   "715 harrison"
+  ],
+  "address": "715 Harrison St, San Francisco, CA 94107",
+  "type": "club",
+  "lat": 37.782079828214,
+  "lng": -122.397883262379
+ },
+ {
+  "name": "F8",
+  "aliases": [
+   "f8",
+   "f8 1192 folsom",
+   "f8 sf"
+  ],
+  "address": "1192 Folsom St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.77516755922,
+  "lng": -122.409943040303
+ },
+ {
+  "name": "Hotel Via",
+  "aliases": [
+   "hotel via"
+  ],
+  "address": "138 King St, San Francisco, CA 94107",
+  "type": "hotel",
+  "lat": 37.779280536702,
+  "lng": -122.390603180537
+ },
+ {
+  "name": "Hawthorn",
+  "aliases": [
+   "hawthorn",
+   "hawthorn sf"
+  ],
+  "address": "46 Geary St, San Francisco, CA 94108",
+  "type": "club",
+  "lat": 37.787928047748,
+  "lng": -122.404219505879
+ },
+ {
+  "name": "Phonobar",
+  "aliases": [
+   "phonobar"
+  ],
+  "address": "370 Grove St, San Francisco, CA 94102",
+  "type": "bar",
+  "lat": 37.777931185453,
+  "lng": -122.422701422995
+ },
+ {
+  "name": "The Sea Star",
+  "aliases": [
+   "the sea star",
+   "sea star"
+  ],
+  "address": "2289 3rd St, San Francisco, CA 94107",
+  "type": "bar",
+  "lat": 37.760679808874,
+  "lng": -122.388365780895
+ },
+ {
+  "name": "The Independent",
+  "aliases": [
+   "the independent"
+  ],
+  "address": "628 Divisadero St, San Francisco, CA 94117",
+  "type": "concert_venue",
+  "lat": 37.775299894448,
+  "lng": -122.437728565617
+ },
+ {
+  "name": "Halcyon",
+  "aliases": [
+   "halcyon",
+   "halcyon sf"
+  ],
+  "address": "314 11th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.771618328095,
+  "lng": -122.413821030304
+ },
+ {
+  "name": "DNA Lounge",
+  "aliases": [
+   "dna lounge"
+  ],
+  "address": "375 11th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.770993294316,
+  "lng": -122.412833407431
+ },
+ {
+  "name": "Cat Club",
+  "aliases": [
+   "cat club"
+  ],
+  "address": "1190 Folsom St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.77519906408,
+  "lng": -122.40990308965
+ },
+ {
+  "name": "The EndUp",
+  "aliases": [
+   "the endup",
+   "endup"
+  ],
+  "address": "401 6th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.777272575278,
+  "lng": -122.403967519843
+ },
+ {
+  "name": "Temple",
+  "aliases": [
+   "temple",
+   "temple sf",
+   "temple nightclub"
+  ],
+  "address": "540 Howard St, San Francisco, CA 94105",
+  "type": "club",
+  "lat": 37.787826479809,
+  "lng": -122.397034721937
+ },
+ {
+  "name": "Beaux",
+  "aliases": [
+   "beaux"
+  ],
+  "address": "2344 Market St, San Francisco, CA 94114",
+  "type": "club",
+  "lat": 37.763617685613,
+  "lng": -122.434094084614
+ },
+ {
+  "name": "Oasis",
+  "aliases": [
+   "oasis",
+   "oasis sf"
+  ],
+  "address": "298 11th St, San Francisco, CA 94103",
+  "type": "club",
+  "lat": 37.771864775198,
+  "lng": -122.414129484234
+ },
+ {
+  "name": "The Stud",
+  "aliases": [
+   "the stud"
+  ],
+  "address": "1123 Folsom St, San Francisco, CA 94103",
+  "type": "bar",
+  "lat": 37.776088030679,
+  "lng": -122.408570599674
+ },
+ {
+  "name": "El Rio",
+  "aliases": [
+   "el rio"
+  ],
+  "address": "3158 Mission St, San Francisco, CA 94110",
+  "type": "bar",
+  "lat": 37.746652167491,
+  "lng": -122.419282109863
+ },
+ {
+  "name": "Bottom of the Hill",
+  "aliases": [
+   "bottom of the hill"
+  ],
+  "address": "1233 17th St, San Francisco, CA 94107",
+  "type": "concert_venue",
+  "lat": 37.765111075919,
+  "lng": -122.396141240468
+ },
+ {
+  "name": "Rickshaw Stop",
+  "aliases": [
+   "rickshaw stop"
+  ],
+  "address": "155 Fell St, San Francisco, CA 94102",
+  "type": "club",
+  "lat": 37.776195407604,
+  "lng": -122.420408082814
+ },
+ {
+  "name": "Bimbo's 365 Club",
+  "aliases": [
+   "bimbo's 365 club",
+   "bimbo's",
+   "bimbos 365"
+  ],
+  "address": "1025 Columbus Ave, San Francisco, CA 94133",
+  "type": "concert_venue",
+  "lat": 37.803690059148,
+  "lng": -122.415200167367
+ },
+ {
+  "name": "August Hall",
+  "aliases": [
+   "august hall"
+  ],
+  "address": "420 Mason St, San Francisco, CA 94102",
+  "type": "concert_venue",
+  "lat": 37.787595472252,
+  "lng": -122.409889773854
+ },
+ {
+  "name": "Great American Music Hall",
+  "aliases": [
+   "great american music hall"
+  ],
+  "address": "859 O'Farrell St, San Francisco, CA 94109",
+  "type": "concert_venue",
+  "lat": 37.784989557153,
+  "lng": -122.41885120247
+ },
+ {
+  "name": "The Fillmore",
+  "aliases": [
+   "the fillmore",
+   "fillmore"
+  ],
+  "address": "1805 Geary Blvd, San Francisco, CA 94115",
+  "type": "concert_venue",
+  "lat": 37.784219812427,
+  "lng": -122.43307057227
+ },
+ {
+  "name": "The Chapel",
+  "aliases": [
+   "the chapel"
+  ],
+  "address": "777 Valencia St, San Francisco, CA 94110",
+  "type": "concert_venue",
+  "lat": 37.760495968765,
+  "lng": -122.421390097267
+ },
+ {
+  "name": "Cafe du Nord",
+  "aliases": [
+   "cafe du nord",
+   "café du nord"
+  ],
+  "address": "2174 Market St, San Francisco, CA 94114",
+  "type": "concert_venue",
+  "lat": 37.766479382901,
+  "lng": -122.43045531314
+ },
+ {
+  "name": "Fox Theater Oakland",
+  "aliases": [
+   "fox theater",
+   "fox theater oakland",
+   "fox oakland",
+   "the fox theater"
+  ],
+  "address": "1807 Telegraph Ave, Oakland, CA 94612",
+  "type": "concert_venue",
+  "lat": 37.807744443274,
+  "lng": -122.27018246247
+ },
+ {
+  "name": "Paramount Theatre",
+  "aliases": [
+   "paramount theatre",
+   "paramount theatre oakland"
+  ],
+  "address": "2025 Broadway, Oakland, CA 94612",
+  "type": "concert_venue",
+  "lat": 37.809380433117,
+  "lng": -122.268199472972
+ },
+ {
+  "name": "Yoshi's Oakland",
+  "aliases": [
+   "yoshi's",
+   "yoshis",
+   "yoshi's oakland"
+  ],
+  "address": "510 Embarcadero W, Oakland, CA 94607",
+  "type": "concert_venue",
+  "lat": 37.795473274165,
+  "lng": -122.277072210567
+ },
+ {
+  "name": "The New Parish",
+  "aliases": [
+   "the new parish",
+   "new parish"
+  ],
+  "address": "1743 San Pablo Ave, Oakland, CA 94612",
+  "type": "concert_venue",
+  "lat": 37.807465680204,
+  "lng": -122.272483717004
+ },
+ {
+  "name": "Starline Social Club",
+  "aliases": [
+   "starline social club",
+   "starline"
+  ],
+  "address": "2236 Martin Luther King Jr Way, Oakland, CA 94612",
+  "type": "concert_venue",
+  "lat": 37.812231461095,
+  "lng": -122.272765300412
+ },
+ {
+  "name": "Crybaby",
+  "aliases": [
+   "crybaby",
+   "crybaby oakland"
+  ],
+  "address": "1928 Telegraph Ave, Oakland, CA 94612",
+  "type": "club",
+  "lat": 37.808381133534,
+  "lng": -122.269752422752
+ },
+ {
+  "name": "Continental Club",
+  "aliases": [
+   "continental club",
+   "continental club oakland"
+  ],
+  "address": "1658 12th St, Oakland, CA 94607",
+  "type": "club",
+  "lat": 37.810787563935,
+  "lng": -122.296605552261
+ },
+ {
+  "name": "7th West",
+  "aliases": [
+   "7th west"
+  ],
+  "address": "1255 7th St, Oakland, CA 94607",
+  "type": "bar",
+  "lat": 37.804090237042,
+  "lng": -122.289939635959
+ },
+ {
+  "name": "Bar Shiru",
+  "aliases": [
+   "bar shiru"
+  ],
+  "address": "1611 Telegraph Ave, Oakland, CA 94612",
+  "type": "bar",
+  "lat": 37.806235449151,
+  "lng": -122.270557341553
+ },
+ {
+  "name": "Pier 48 (Shed A)",
+  "aliases": [
+   "pier 48's shed a",
+   "shed a at pier 48",
+   "pier 48",
+   "shed a"
+  ],
+  "address": "Pier 48, San Francisco, CA 94158",
+  "type": "concert_venue",
+  "lat": 37.7745,
+  "lng": -122.3866
+ }
+]

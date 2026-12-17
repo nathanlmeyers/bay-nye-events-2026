@@ -1,0 +1,61 @@
+name: Refresh events & deploy map
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"        # every 3 hours (UTC)
+    - cron: "47 * 30,31 12 *"     # hourly on Dec 30-31 (UTC) when sell-outs move fastest
+    - cron: "47 0-9 1 1 *"        # hourly until ~1am Pacific on Jan 1
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**", "scraper/**", ".github/workflows/refresh.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Optional: Firecrawl is used as a fallback when a site rate-limits GitHub's IPs.
+      - name: Install Firecrawl CLI (if key configured)
+        if: ${{ env.FIRECRAWL_API_KEY != '' }}
+        run: npm install -g firecrawl-cli
+
+      - name: Scrape & build
+        # On code pushes just redeploy the committed data; scheduled/manual runs re-scrape.
+        if: ${{ github.event_name != 'push' }}
+        run: python -m scraper.build
+
+      - name: Commit refreshed data
+        if: ${{ github.event_name != 'push' }}
+        run: |
+          git config user.name "nye-map-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/events.json scraper/data/geocache.json
+          git diff --cached --quiet || git commit -m "Refresh NYE events $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}

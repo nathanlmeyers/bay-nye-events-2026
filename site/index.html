@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>NYE 2027 Map · San Francisco + Oakland parties, prices &amp; sold-out status</title>
+  <meta name="description" content="Every New Year's Eve 2026 party at clubs and bars in San Francisco and Oakland on one map, with ticket prices and sold-out status. Updated every few hours.">
+  <meta property="og:title" content="NYE 2027 Map · SF + Oakland">
+  <meta property="og:description" content="Every NYE party in SF & Oakland on one map — prices, sold-out status, ticket links.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside id="panel" aria-label="Event list and filters">
+    <header class="brand">
+      <div class="eyebrow">Dec 31, 2026 &rarr; Jan 1, 2027</div>
+      <h1>NYE in <span>SF</span> &amp; <span>Oakland</span></h1>
+      <p class="sub" id="summary">Loading parties…</p>
+      <button id="closePanel" class="icon-btn mobile-only" aria-label="Show map">Map</button>
+    </header>
+
+    <section class="filters">
+      <input id="q" type="search" placeholder="Search party, venue, DJ, genre…" autocomplete="off">
+      <div class="row" role="group" aria-label="City">
+        <button class="chip on" data-city="all">All</button>
+        <button class="chip" data-city="San Francisco">San Francisco</button>
+        <button class="chip" data-city="Oakland">Oakland</button>
+      </div>
+      <div class="row" role="group" aria-label="Price" id="priceChips">
+        <button class="chip on" data-price="all">Any price</button>
+        <button class="chip" data-price="free">Free</button>
+        <button class="chip" data-price="lt25">&lt;$25</button>
+        <button class="chip" data-price="25-75">$25–75</button>
+        <button class="chip" data-price="75-150">$75–150</button>
+        <button class="chip" data-price="150+">$150+</button>
+        <button class="chip" data-price="tba">TBA</button>
+      </div>
+      <div class="row" role="group" aria-label="Venue type" id="typeChips"></div>
+      <div class="row between">
+        <label class="toggle"><input type="checkbox" id="hideSold"> <span>Hide sold out</span></label>
+        <select id="sort" aria-label="Sort">
+          <option value="time">Sort: start time</option>
+          <option value="price-asc">Sort: price low → high</option>
+          <option value="price-desc">Sort: price high → low</option>
+          <option value="name">Sort: venue A–Z</option>
+        </select>
+      </div>
+    </section>
+
+    <div id="count" class="count"></div>
+    <ol id="list" class="list"></ol>
+
+    <footer class="foot">
+      <p>Only events on Dec 31 that run until midnight or later. Pin colour shows ticket availability: green on sale, amber few left, purple sold out online but tickets at the door, red sold out, grey unknown. Prices are the lowest and highest ticket tiers listed by the seller (high ends often include VIP tables), sometimes including fees. Tiers sell out and prices rise, so check the event page before you go.</p>
+      <p>Sources: Eventbrite, Resident Advisor, 19hz, venue websites, DICE, Posh and other ticket sites. <span id="updated"></span></p>
+      <p>Basemap &copy; Esri &amp; OpenStreetMap contributors.</p>
+    </footer>
+  </aside>
+
+  <main id="map" aria-label="Map of events"></main>
+  <button id="openPanel" class="fab mobile-only">List &amp; filters</button>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

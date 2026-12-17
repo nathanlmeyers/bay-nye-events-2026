@@ -1,0 +1,5 @@
+{
+  "_help": "remove: list of event ids (e.g. 'eventbrite:123') or URLs to drop. patch: {id or url: {field: value}} e.g. {'ra:2552124': {'status': 'sold_out'}}. Hand-added events go in manual_*.json.",
+  "remove": [],
+  "patch": {}
+}
