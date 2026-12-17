@@ -1,0 +1,17 @@
+name: probe-eventbrite-api
+on:
+  push:
+    branches: ["nathanlmeyers/sf-oakland-nye-event-map-v1"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          python - <<'PY'
+          from scraper.sources import eventbrite
+          ev = eventbrite.collect()
+          print("EB_EVENTS", len(ev), sum(e["status"] == "sold_out" for e in ev))
+          PY
