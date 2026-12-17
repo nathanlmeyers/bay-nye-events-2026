@@ -3,32 +3,37 @@
   "use strict";
 
   const TYPE_LABELS = {
-    club: "Clubs", bar: "Bars & lounges", concert_venue: "Concert venues", hotel: "Hotels",
-    boat: "Boats", restaurant: "Restaurants", other: "Other spaces",
+    club: "clubs", bar: "bars", concert_venue: "venues", hotel: "hotels",
+    boat: "boats", restaurant: "restaurants", other: "other",
   };
   const STATUS_LABELS = {
-    available: "On sale", few_left: "Few left", sold_out: "Sold out", waitlist: "Sold out · waitlist",
-    sold_out_door: "Sold out · door tickets", free_rsvp: "Free RSVP", door_only: "Pay at door", unknown: "Check site",
+    available: "on sale", few_left: "few left", sold_out: "sold out", waitlist: "waitlist",
+    sold_out_door: "door tickets", free_rsvp: "free rsvp", door_only: "pay at door", unknown: "check site",
   };
-  // Pin colour = availability. The pin label carries the price.
+  // Pin treatment = availability (purple: you can get in; grey: you can't, or unknown). The label carries the price.
   const STATUS_GROUP = {
     available: "onsale", free_rsvp: "onsale", door_only: "onsale", few_left: "few",
     sold_out: "sold", waitlist: "sold", sold_out_door: "door", unknown: "unknown",
   };
-  const GROUP_VAR = { onsale: "--c-onsale", few: "--c-few", door: "--c-door", sold: "--c-sold", unknown: "--c-unknown" };
-  const GROUP_LABEL = { onsale: "On sale", few: "Few tickets left", door: "Sold out online · tickets at door", sold: "Sold out", unknown: "Availability unknown" };
+  const GROUP_LABEL = { onsale: "on sale", few: "few left", door: "door tickets", sold: "sold out", unknown: "unknown" };
+  const GROUP_KEY = { onsale: "$45", few: "$45!", door: "$45 d", sold: "$45", unknown: "?" };
   const SOURCE_LABELS = {
     eventbrite: "Eventbrite", ra: "Resident Advisor", "19hz": "19hz", dice: "DICE", posh: "Posh", tixr: "Tixr",
     "venue site": "Venue site", ticketmaster: "Ticketmaster", axs: "AXS", seetickets: "See Tickets",
   };
 
-  const state = { city: "all", price: "all", types: new Set(), hideSold: false, sort: "time", q: "" };
+  // Where "suggest an event / report a correction" goes. Swap for a form URL to take reports without a GitHub login.
+  const FEEDBACK_URL = "https://github.com/nathanlmeyers/bay-nye-events-2026/issues/new";
+  const STALE_DAYS = 5; // hand-checked listings older than this are flagged
+
+  const state = { city: "all", price: "all", types: new Set(), hideSold: false, sort: "random", q: "" };
   let events = [];
   let markers = new Map();
   let activeId = null;
-  const css = getComputedStyle(document.documentElement);
+  let openId = null; // listing without a pin whose details are open in the list
   const group = (e) => STATUS_GROUP[e.status] || "unknown";
-  const color = (e) => css.getPropertyValue(GROUP_VAR[group(e)]).trim();
+  // A bar with no cover has nothing to pay at the door.
+  const statusLabel = (e) => (e.status === "door_only" && tier(e) === "free" ? "walk in" : STATUS_LABELS[e.status] || e.status);
 
   const isSold = (e) => e.status === "sold_out" || e.status === "waitlist";
   function tier(e) {
@@ -40,74 +45,110 @@
     if (p.min < 150) return "75-150";
     return "150+";
   }
-  function pinLabel(e) {
+  function priceLabel(e) {
     const p = e.price || {};
-    if (tier(e) === "free") return "Free";
+    if (tier(e) === "free") return "free";
     if (p.min == null) return "?";
-    if (p.min === 0) return "Free+";
+    if (p.min === 0) return "free+";
     return "$" + Math.round(p.min) + (p.max != null && p.max > p.min ? "+" : "");
   }
+  // "!" marks few left, " d" marks sold out online with tickets at the door.
+  const pinLabel = (e) => priceLabel(e) + ({ few: "!", door: " d" }[group(e)] || "");
   function fmtTime(iso) {
     if (!iso || iso.length < 16) return "";
     let h = +iso.slice(11, 13), m = iso.slice(14, 16);
-    const ap = h >= 12 ? "PM" : "AM";
+    const ap = h >= 12 ? "pm" : "am";
     h = h % 12 || 12;
-    return h + (m !== "00" ? ":" + m : "") + " " + ap;
+    return h + (m !== "00" ? ":" + m : "") + ap;
   }
   function timeRange(e) {
     const s = fmtTime(e.start), en = fmtTime(e.end);
-    if (!s) return "Time TBA";
-    return en ? `${s} – ${en}` : s;
+    if (!s) return "time tba";
+    return en ? `${s}–${en}` : s;
   }
+  const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+  // "2026-12-17" (a person checked that day) or a full timestamp (the scraper read the source).
+  function checkedLine(e) {
+    if (!e.last_checked) return "";
+    if (e.refresh === "auto") return "checked " + ago(e.last_checked);
+    const day = MONTHS[+e.last_checked.slice(5, 7) - 1] + " " + +e.last_checked.slice(8, 10);
+    if (e.refresh === "stale") return `source unreachable · last read ${day}`;
+    const old = (Date.now() - new Date(e.last_checked.slice(0, 10) + "T12:00:00")) / 864e5 > STALE_DAYS;
+    return `checked by hand ${day}` + (old ? " · may have changed" : "");
+  }
+  // Short caveats shown under the price, so a guess never reads as a fact.
+  function caveats(e) {
+    const x = e.extra || {}, out = [];
+    if (e.venue.lat == null) out.push("location not announced · see event page");
+    if (x.price_note) out.push(x.price_note);
+    if (x.note) out.push(x.note);
+    if (x.age) out.push(String(x.age).toLowerCase());
+    if (x.end_suspect) out.push(`listed end ${fmtTime(e.end)} · page mentions midnight`);
+    else if (!fmtTime(e.end) && fmtTime(e.start)) out.push("end time not posted");
+    if (x.time_corrected) out.push("listed as am · shown as pm");
+    return out;
+  }
+  const shareUrl = (e) => location.origin + location.pathname + "#e=" + encodeURIComponent(e.id);
+  function reportUrl(e) {
+    const body = `Listing: ${e.title} @ ${e.venue.name}\nLink: ${shareUrl(e)}\n\nWhat's wrong or what changed:\n\nWhere you saw it (link):\n`;
+    return FEEDBACK_URL + "?title=" + encodeURIComponent("Correction: " + e.title) + "&body=" + encodeURIComponent(body);
+  }
+  // Links keep working when a rebuild merges a listing into another: old ids stay in merged_ids.
+  const findEvent = (id) => events.find((e) => e.id === id) || events.find((e) => (e.merged_ids || []).includes(id));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
   function ago(iso) {
     const mins = Math.round((Date.now() - new Date(iso)) / 60000);
-    if (mins < 2) return "just now";
-    if (mins < 90) return mins + " min ago";
+    if (mins < 2) return "now";
+    if (mins < 90) return mins + "m ago";
     const h = Math.round(mins / 60);
-    return h < 36 ? h + " h ago" : Math.round(h / 24) + " days ago";
+    return h < 36 ? h + "h ago" : Math.round(h / 24) + "d ago";
   }
 
   // ---- Map ----
   const map = L.map("map", { zoomControl: false, attributionControl: true }).setView([37.785, -122.33], 12);
   L.control.zoom({ position: "topright" }).addTo(map);
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>');
   const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/";
   L.tileLayer(ESRI + "World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
-    maxZoom: 16, attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
+    maxNativeZoom: 16, maxZoom: 18, attribution: 'Tiles &copy; <a href="https://www.esri.com/">Esri</a> &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors',
   }).addTo(map);
-  L.tileLayer(ESRI + "World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom: 16, pane: "shadowPane" }).addTo(map);
+  L.tileLayer(ESRI + "World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxNativeZoom: 16, maxZoom: 18, pane: "shadowPane" }).addTo(map);
   map.setMaxZoom(18);
   const cluster = L.markerClusterGroup({
     showCoverageOnHover: false, maxClusterRadius: 38, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 17,
-    iconCreateFunction: (c) => L.divIcon({ html: `<div class="cluster">${c.getChildCount()}</div>`, className: "cluster-wrap", iconSize: [40, 40] }),
+    iconCreateFunction: (c) => L.divIcon({ html: `<div class="cluster">(${c.getChildCount()})</div>`, className: "cluster-wrap", iconSize: [0, 0] }),
   });
   map.addLayer(cluster);
 
   const legend = L.control({ position: "bottomright" });
   legend.onAdd = () => {
     const d = L.DomUtil.create("div", "legend");
-    d.innerHTML = `<b>Pin colour = tickets</b>` + ["onsale", "few", "door", "sold", "unknown"]
-      .map((g) => `<div><i class="dot" style="background:var(${GROUP_VAR[g]})"></i>${GROUP_LABEL[g]}</div>`).join("") +
-      `<div class="lg-note">Pin label = lowest ticket price</div>`;
+    d.innerHTML = ["onsale", "few", "door", "sold", "unknown"]
+      .map((g) => `<div><span class="key g-${g}">${GROUP_KEY[g]}</span>${GROUP_LABEL[g]}</div>`).join("");
     return d;
   };
   legend.addTo(map);
 
   function popupHtml(e) {
-    const sold = isSold(e);
-    const alts = (e.links || []).slice(1).map((l) => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(SOURCE_LABELS[l.source] || l.source)}</a>`).join(" · ");
-    const primarySrc = (e.links && e.links[0] && (SOURCE_LABELS[e.links[0].source] || e.links[0].source)) || "event page";
-    return `<div class="pop">
+    const sold = isSold(e), noBuy = sold || e.status === "sold_out_door";
+    const alts = (e.links || []).slice(1).map((l) => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc((SOURCE_LABELS[l.source] || l.source).toLowerCase())}</a>`).join(" · ");
+    const primarySrc = ((e.links && e.links[0] && (SOURCE_LABELS[e.links[0].source] || e.links[0].source)) || "event page").toLowerCase();
+    const quote = (e.extra || {}).door_quote;
+    return `<div class="pop g-${group(e)}">
       ${e.image ? `<img src="${esc(safeUrl(e.image))}" alt="" loading="lazy" onerror="this.remove()">` : ""}
       <h4>${esc(e.title)}</h4>
-      <div class="venue">${esc(e.venue.name)}${e.venue.address ? " · " + esc(e.venue.address.replace(/, (CA|California).*$/, "")) : ""}<br>${esc(timeRange(e))} · ${esc(e.venue.city)}</div>
-      <div class="pr"><span class="price">${esc(e.price.display || "Price TBA")}</span>
-        <span class="badge" style="background:${color(e)}">${esc(STATUS_LABELS[e.status] || e.status)}</span></div>
-      ${e.status === "sold_out_door" ? `<div class="note door">Online tickets are sold out, but the listing says some tickets/entry will be sold at the door. Arrive early.</div>` : ""}
-      <a class="cta ${sold || e.status === "sold_out_door" ? "sold" : ""}" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">${sold || e.status === "sold_out_door" ? "View event" : "Get tickets"} on ${esc(primarySrc)} →</a>
-      ${alts ? `<div class="alts">Also listed on: ${alts}</div>` : ""}
-      ${e.price.text && e.price.text !== e.price.display ? `<div class="note">Listed as: ${esc(e.price.text)}</div>` : ""}
+      <div class="venue">${esc(e.venue.name)} · ${esc(e.venue.address ? e.venue.address.replace(/, (CA|California).*$/, "") : e.venue.city)}<br>${esc(timeRange(e))}</div>
+      <div class="pr"><span class="price">${esc(e.price.display || "price tba")}</span>
+        <span class="badge">${esc(statusLabel(e))}</span></div>
+      ${e.status === "sold_out_door" ? `<div class="note door">sold out online · ${quote ? `listing says “${esc(quote.toLowerCase())}”` : "door tickets reported"} · arrive early</div>` : ""}
+      <a class="cta ${sold ? "sold" : ""}" href="${esc(safeUrl(e.url))}" target="_blank" rel="noopener">[ ${noBuy ? "event" : "tickets"} → ${esc(primarySrc)} ]</a>
+      ${alts ? `<div class="alts">also: ${alts}</div>` : ""}
+      ${e.price.text && e.price.text !== e.price.display ? `<div class="note">listed: ${esc(e.price.text)}</div>` : ""}
+      ${caveats(e).map((c) => `<div class="note warn">${esc(c)}</div>`).join("")}
+      <div class="note tools"><span>${esc(checkedLine(e))}</span>
+        <span><button type="button" class="lnk" data-copy="${esc(e.id)}">[ copy link ]</button>
+        <a href="${esc(reportUrl(e))}" target="_blank" rel="noopener">[ fix ]</a></span></div>
     </div>`;
   }
 
@@ -116,11 +157,12 @@
       if (e.venue.lat == null) return;
       const icon = L.divIcon({
         className: "pin-wrap", iconSize: [0, 0],
-        html: `<div class="pin g-${group(e)}" data-id="${esc(e.id)}" style="background:${color(e)}">${esc(pinLabel(e))}</div>`,
+        html: `<div class="pin g-${group(e)}" data-id="${esc(e.id)}">${esc(pinLabel(e))}</div>`,
       });
       const m = L.marker([e.venue.lat, e.venue.lng], { icon, title: e.title, riseOnHover: true });
       m.bindPopup(() => popupHtml(e), { maxWidth: 320, autoPanPadding: [40, 40] });
-      m.on("popupopen", () => highlight(e.id, true));
+      m.on("popupopen", () => { highlight(e.id, true); setHash(e.id); });
+      m.on("popupclose", () => { if (activeId === e.id) setHash(null); });
       markers.set(e.id, m);
     });
   }
@@ -140,6 +182,8 @@
   function sorted(list) {
     const pmin = (e) => (e.price.min == null ? Infinity : e.price.min);
     const by = {
+      // Shuffled once per page load, so no venue is always first and filtering doesn't reshuffle.
+      random: (a, b) => a._r - b._r,
       time: (a, b) => ((a.start || "").length < 16) - ((b.start || "").length < 16) ||
         (a.start || "").localeCompare(b.start || "") || a.title.localeCompare(b.title),
       "price-asc": (a, b) => pmin(a) - pmin(b),
@@ -155,16 +199,40 @@
     cluster.addLayers(vis.map((e) => markers.get(e.id)).filter(Boolean));
     const sold = vis.filter(isSold).length, door = vis.filter((e) => e.status === "sold_out_door").length;
     document.getElementById("count").textContent =
-      `${vis.length} of ${events.length} events${sold ? ` · ${sold} sold out` : ""}${door ? ` · ${door} sold out w/ door tickets` : ""}`;
+      `${vis.length}/${events.length}${sold ? ` · ${sold} sold out` : ""}${door ? ` · ${door} door tickets` : ""}`;
     const ol = document.getElementById("list");
     ol.innerHTML = vis.map((e) => {
-      const s = isSold(e);
-      return `<li class="card ${s ? "sold" : ""} ${e.id === activeId ? "active" : ""}" data-id="${esc(e.id)}" tabindex="0" style="border-left-color:${color(e)}">
+      // "on sale" is the default, so only the other states get a tag.
+      const tag = e.status === "available" ? "" : statusLabel(e);
+      const unpinned = e.venue.lat == null;
+      return `<li class="card g-${group(e)} ${e.id === activeId ? "active" : ""}" data-id="${esc(e.id)}" tabindex="0">
         <h3>${esc(e.title)}</h3>
-        <div class="meta">${esc(e.venue.name)} · ${esc(e.venue.city === "San Francisco" ? "SF" : e.venue.city)} · ${esc(timeRange(e))}</div>
-        <div class="right"><span class="price">${esc(e.price.display || "TBA")}</span>
-        <span class="badge" style="background:${color(e)}">${esc(STATUS_LABELS[e.status] || e.status)}</span></div></li>`;
-    }).join("") || `<li class="count">No events match these filters.</li>`;
+        <div class="meta">${esc(e.venue.name)} · ${e.venue.city === "San Francisco" ? "sf" : "oak"} · ${esc(timeRange(e))}${unpinned ? " · no pin" : ""}</div>
+        <div class="right"><span class="price">${esc(e.price.display || "tba")}</span>
+        ${tag ? `<span class="badge">${esc(tag)}</span>` : ""}</div>
+        ${unpinned && e.id === openId ? `<div class="detail">${popupHtml(e)}</div>` : ""}</li>`;
+    }).join("") || `<li class="empty">no matches · <button type="button" class="lnk" id="clear">[ clear filters ]</button></li>`;
+  }
+
+  function clearFilters() {
+    Object.assign(state, { city: "all", price: "all", hideSold: false, q: "" });
+    state.types.clear();
+    document.getElementById("q").value = "";
+    document.getElementById("hideSold").checked = false;
+    document.querySelectorAll("[data-city], [data-price]").forEach((x) => x.classList.toggle("on", (x.dataset.city || x.dataset.price) === "all"));
+    document.querySelectorAll("[data-type]").forEach((x) => x.classList.remove("on"));
+    render();
+  }
+
+  // The address bar always points at the open listing, so it can be copied or shared as is.
+  function setHash(id) {
+    const want = id ? "#e=" + encodeURIComponent(id) : "";
+    if (location.hash !== want) history.replaceState(null, "", want || location.pathname + location.search);
+  }
+  function openFromHash() {
+    const m = /^#e=(.+)$/.exec(location.hash);
+    const e = m && findEvent(decodeURIComponent(m[1]));
+    if (e) focusEvent(e.id);
   }
 
   function highlight(id, fromMap) {
@@ -182,7 +250,19 @@
 
   function focusEvent(id) {
     const m = markers.get(id);
-    if (!m) return;
+    if (!m) {
+      // No pin (location not announced): open the details inside the list instead.
+      openId = openId === id ? null : id;
+      if (openId && !events.filter(matches).some((e) => e.id === id)) clearFilters();
+      map.closePopup();
+      document.body.classList.add("panel-open");
+      render();
+      highlight(id, true);
+      setHash(openId);
+      return;
+    }
+    openId = null;
+    if (!cluster.hasLayer(m)) clearFilters(); // a shared link must open even if a filter is hiding the listing
     document.body.classList.remove("panel-open");
     cluster.zoomToShowLayer(m, () => { m.openPopup(); highlight(id, false); });
   }
@@ -206,8 +286,36 @@
       t = setTimeout(() => { state.q = ev.target.value.trim().toLowerCase(); render(); }, 120);
     });
     const list = document.getElementById("list");
-    list.addEventListener("click", (ev) => { const c = ev.target.closest(".card"); if (c) focusEvent(c.dataset.id); });
-    list.addEventListener("keydown", (ev) => { const c = ev.target.closest(".card"); if (c && ev.key === "Enter") focusEvent(c.dataset.id); });
+    list.addEventListener("click", (ev) => {
+      if (ev.target.closest("#clear")) return clearFilters();
+      if (ev.target.closest(".detail")) return; // links and buttons inside open details
+      const c = ev.target.closest(".card");
+      if (c) focusEvent(c.dataset.id);
+    });
+    list.addEventListener("keydown", (ev) => {
+      const c = ev.target.closest(".card");
+      if (c && ev.key === "Enter" && ev.target === c) focusEvent(c.dataset.id);
+    });
+    document.addEventListener("click", (ev) => {
+      const b = ev.target.closest("[data-copy]");
+      if (!b) return;
+      const e = findEvent(b.dataset.copy);
+      const done = (ok) => { b.textContent = ok ? "[ copied ]" : "[ copy failed ]"; setTimeout(() => { b.textContent = "[ copy link ]"; }, 1600); };
+      if (!e) return done(false);
+      // In-app browsers often refuse the clipboard API, so fall back to copying from a hidden field.
+      const viaField = () => {
+        const t = document.createElement("textarea");
+        t.value = shareUrl(e); t.setAttribute("readonly", ""); t.style.cssText = "position:fixed;left:-9999px;top:0";
+        document.body.appendChild(t); t.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+        t.remove();
+        done(ok);
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(shareUrl(e)).then(() => done(true), viaField);
+      else viaField();
+    });
+    window.addEventListener("hashchange", openFromHash);
     document.getElementById("openPanel").addEventListener("click", () => document.body.classList.add("panel-open"));
     document.getElementById("closePanel").addEventListener("click", () => document.body.classList.remove("panel-open"));
   }
@@ -217,7 +325,7 @@
     events.forEach((e) => { const k = e.venue.type || "other"; counts[k] = (counts[k] || 0) + 1; });
     const wrap = document.getElementById("typeChips");
     wrap.innerHTML = Object.keys(TYPE_LABELS).filter((k) => counts[k])
-      .map((k) => `<button class="chip" data-type="${k}">${TYPE_LABELS[k]} <span style="opacity:.6">${counts[k]}</span></button>`).join("");
+      .map((k) => `<button class="chip" data-type="${k}">${TYPE_LABELS[k]} <span class="n">${counts[k]}</span></button>`).join("");
     wrap.querySelectorAll("[data-type]").forEach((b) => b.addEventListener("click", () => {
       const k = b.dataset.type;
       state.types.has(k) ? state.types.delete(k) : state.types.add(k);
@@ -227,21 +335,23 @@
   }
 
   fetch("data/events.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
-    events = data.events.filter((e) => e.venue && e.venue.lat != null);
+    events = data.events.filter((e) => e.venue);
+    events.forEach((e) => { e._r = Math.random(); });
     const m = data.meta || {};
-    const sold = events.filter(isSold).length;
     const sf = events.filter((e) => e.venue.city === "San Francisco").length;
     document.getElementById("summary").innerHTML =
-      `<b>${events.length}</b> parties · <b>${sf}</b> SF · <b>${events.length - sf}</b> Oakland · <b>${sold}</b> sold out` +
-      (m.last_updated ? `<br>Updated ${ago(m.last_updated)}` : "");
-    if (m.last_updated) document.getElementById("updated").textContent = `Last updated ${new Date(m.last_updated).toLocaleString()}.`;
+      `<b>${events.length}</b> events` + (m.last_updated ? ` · upd ${ago(m.last_updated)}` : "");
+    document.getElementById("nSf").textContent = sf;
+    document.getElementById("nOak").textContent = events.length - sf;
+    if (m.last_updated) document.getElementById("updated").textContent = new Date(m.last_updated).toLocaleString().toLowerCase();
     buildMarkers();
     typeChips();
     wire();
     render();
-    const pts = events.map((e) => [e.venue.lat, e.venue.lng]);
+    const pts = events.filter((e) => e.venue.lat != null).map((e) => [e.venue.lat, e.venue.lng]);
     if (pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 13 });
+    openFromHash();
   }).catch((err) => {
-    document.getElementById("summary").textContent = "Couldn't load events: " + err;
+    document.getElementById("summary").textContent = "couldn't load events: " + err;
   });
 })();

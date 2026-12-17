@@ -37,10 +37,23 @@ def _previous():
         return []
 
 
-def collect(only):
-    """Run each source; if one fails (blocked, site change) fall back to its events from the last build."""
+def _reused(ev):
+    """A record taken from the last build instead of a source: nothing was re-read, so it keeps that build's dates."""
+    ev.setdefault("checked", {s: ev.get("last_checked") for s in ev.get("sources", [])})
+    if ev.get("last_checked"):
+        ev["status_checked"] = ev["last_checked"]
+    return ev
+
+
+def collect(only, now=None):
+    """Run each source; if one fails (blocked, site change) fall back to its events from the last build.
+
+    Every record is stamped with when each source was really read (`checked`): this build for live sources, the
+    date a person last looked for hand-entered rows, and the earlier build's time for reused rows.
+    """
     events, health = [], {}
     prev = _previous()
+    now = now or dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
     for name, mod in SOURCES.items():
         if only and name not in only:
             continue
@@ -50,11 +63,14 @@ def collect(only):
             if not got and name != "manual":
                 raise RuntimeError("0 events returned")
             health[name] = {"ok": True, "count": len(got)}
+            for e2 in got:
+                e2.setdefault("checked", {name: now})
         except Exception as e:  # noqa: BLE001
             traceback.print_exc()
             got = [e2 for e2 in prev if name in e2.get("sources", [])]
             for e2 in got:
                 e2["stale"] = True
+                _reused(e2)
             health[name] = {"ok": False, "error": str(e)[:200], "count": len(got), "reused_previous": True}
         events += got
     return events, health
@@ -91,7 +107,11 @@ def locate(events):
     for ev in events:
         v = ev["venue"]
         key = venue_key(v["name"])
-        v["geo"] = "source"
+        if v.get("geo") == "unlisted" and v["lat"] is None and v.get("city") in CITY_ALIASES.values():
+            # Reused from an earlier build, which already found it in this city and removed the placeholder pin.
+            # There are no coordinates left to test, so looking it up again would only lose the city.
+            continue
+        v["geo"] = v.get("geo") or "source"  # a reused record keeps how its pin was found (address, borrowed, ...)
         st = re.search(r",\s*([A-Z]{2})\s+\d{5}", v.get("address") or "")
         if st and st.group(1) != "CA":
             v["city"] = None  # Eventbrite promoted results sometimes carry placeholder SF coords
@@ -122,7 +142,10 @@ def locate(events):
                     v["geo"] = "address" if has_street else "approximate"
         v["city"] = geo.city_for(v["lat"], v["lng"])
         if v["lat"] is not None and any(abs(v["lat"] - a) < 1e-4 and abs(v["lng"] - b) < 1e-4 for a, b in CENTROIDS):
-            v["geo"] = "approximate"  # city-centre placeholder, venue not announced
+            # City-centre placeholder: the organizer hasn't published where to go. Keep the listing (it still links
+            # to the event page) but don't draw a pin that looks like an address.
+            v["lat"] = v["lng"] = None
+            v["geo"] = "unlisted"
     geo.save_cache()
 
 
@@ -139,12 +162,20 @@ def apply_overrides(events):
         ids = set(ev.get("merged_ids", [ev["id"]])) | {ev["url"]}
         if ids & remove:
             continue
-        for k in ids & set(patch):
-            for field, val in patch[k].items():
+        for k in sorted(ids & set(patch)):
+            fields = dict(patch[k])
+            # A status or price written here was read by a person and is not re-read by a build, so it carries
+            # the day that person looked ("checked") instead of the scraper's timestamp. See freshness().
+            when = fields.pop("checked", None) or manual.ENTERED
+            for field, val in fields.items():
                 if isinstance(val, dict) and isinstance(ev.get(field), dict):
                     ev[field].update(val)
                 else:
                     ev[field] = val
+            if "status" in fields:
+                ev["status_source"], ev["status_checked"] = "manual", when
+            if "price" in fields:
+                ev["price_checked"] = min(when, ev.get("price_checked") or when)
         out.append(ev)
     return out
 
@@ -182,6 +213,31 @@ def runs_past_midnight(ev):
     return False, "no end time and no sign it runs to midnight"
 
 
+def freshness(ev):
+    """`last_checked` is when the ticket status and price shown for this listing were last really read.
+
+    `refresh` says how that happens: "auto" (re-read by every build), "manual" (a person checked it; a new build
+    only re-reads our own notes, so the date does not move until someone looks again) or "stale" (the source could
+    not be reached, so the last build's data was reused).
+
+    The date belongs to the record the status came from (`status_checked`, set by a merge, an override or a
+    reused build), not to the newest read of any page from that source. A price fixed by hand in overrides.json
+    makes the listing "manual" as well, unless its status is older still.
+    """
+    checked = ev.get("checked") or {}
+    src = ev.get("status_source") or ev["id"].split(":")[0]
+    when = ev.pop("status_checked", None)
+    if not when:
+        if src not in checked:
+            src = next((s for s in ("eventbrite", "ra", "manual", "19hz") if s in checked), src)
+        when = checked.get(src)
+    pinned = ev.pop("price_checked", None)
+    if pinned and (not when or pinned[:10] <= when[:10]):
+        when, src = pinned, "manual"
+    ev["last_checked"] = when
+    ev["refresh"] = "stale" if ev.get("stale") else "manual" if src == "manual" else "auto"
+
+
 def price_display(p):
     mn, mx = p.get("min"), p.get("max")
     if p.get("is_free") or (mn == 0 and (mx in (0, None))):
@@ -208,8 +264,10 @@ def main():
 
     if args.offline:
         raw, health = _previous(), {"offline": True}
+        for ev in raw:
+            _reused(ev)
     else:
-        raw, health = collect(only)
+        raw, health = collect(only, now)
     log(f"collected {len(raw)} raw events")
 
     locate(raw)
@@ -241,7 +299,7 @@ def main():
         merged.append(ev)
     for ev in merged:
         ev["price"]["display"] = price_display(ev["price"])
-        ev["last_checked"] = now
+        freshness(ev)
     merged.sort(key=lambda e: (e["venue"]["city"], e["start"] or "", e["title"]))
 
     os.makedirs(SITE_DATA, exist_ok=True)
@@ -252,6 +310,10 @@ def main():
         "by_status": {s: sum(e["status"] == s for e in merged) for s in sorted({e["status"] for e in merged})},
         "with_price": sum(e["price"]["min"] is not None for e in merged),
         "by_source": {s: sum(s in e["sources"] for e in merged) for s in SOURCES},
+        "by_refresh": {r: sum(e["refresh"] == r for e in merged) for r in ("auto", "manual", "stale")},
+        "oldest_manual_check": min((e["last_checked"] for e in merged if e["refresh"] == "manual" and e["last_checked"]),
+                                   default=None),
+        "unpinned": sum(e["venue"]["lat"] is None for e in merged),
         "rejected": len(rejected),
     }
     meta = {"last_updated": now, "sources": health, "stats": stats}

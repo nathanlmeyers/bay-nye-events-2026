@@ -77,10 +77,10 @@
   "lat": 37.74508,
   "lng": -122.41979,
   "start": "2026-12-31T20:00",
-  "end": null,
+  "end": "2027-01-01T01:00",
   "price_min": 17,
   "price_max": 17,
-  "price_text": "General Admission $17",
+  "price_text": "$17 on Dice (event description says $15)",
   "is_free": false,
   "status": "available",
   "source": "dice",
@@ -90,7 +90,8 @@
    "live music",
    "burlesque"
   ],
-  "notes": "21+. Live music by Edgar + The Gallery, burlesque, DJs XTCEMI & Chaos, free champagne at midnight. Doors 8pm, show 9pm. Runs 9pm to close."
+  "notes": "21+. Live music by Edgar + The Gallery, burlesque, DJs XTCEMI & Chaos, free champagne at midnight. Doors 8pm, show 9pm. Runs 9pm to close.",
+  "checked": "2026-12-17"
  },
  {
   "title": "Shannon Shaw ~ Will Sprott ~ DJ Sid Presley (Bottom of the Hill final show)",
@@ -101,12 +102,12 @@
   "lat": 37.764967,
   "lng": -122.396423,
   "start": "2026-12-31T20:00",
-  "end": null,
+  "end": "2027-01-01T00:00",
   "price_min": 130.09,
   "price_max": 130.09,
   "price_text": "$130.09",
   "is_free": false,
-  "status": "sold_out_door",
+  "status": "sold_out",
   "source": "dice",
   "venue_type": "concert_venue",
   "genres": [
@@ -114,7 +115,9 @@
    "garage",
    "live music"
   ],
-  "notes": "All ages. Billed as Bottom of the Hill's final show after 35 years. Sold out online (DICE + venue site); venue FAQ says it usually releases ~10 tickets at the door and more before the headliner."
+  "notes": "All ages. Sold out on DICE and the venue site. No door tickets are announced for this show (DICE marks door tickets as not available); the venue's general FAQ about releasing a few tickets at doors is not a promise for this date.",
+  "age": "All ages",
+  "checked": "2026-12-17"
  },
  {
   "title": "New Year's Eve w/ Global P",
@@ -172,9 +175,9 @@
   "lng": -122.2662833,
   "start": "2026-12-31T21:00",
   "end": "2027-01-01T02:00",
-  "price_min": 0,
-  "price_max": 143.99,
-  "price_text": "RSVP discounted entry before 10PM: Free; Early Bird: Sold Out; GA Tier 1 $28.49 (incl. fees); VIP tables $110.99-$143.99",
+  "price_min": 22.99,
+  "price_max": 39.49,
+  "price_text": "Almost Early Bird $22.99, GA Tier 1 $28.49, GA Tier 2 $39.49 (incl. fees); VIP table deposits $110.99–$143.99",
   "is_free": false,
   "status": "available",
   "source": "posh",
@@ -184,7 +187,10 @@
    "r&b",
    "party"
   ],
-  "notes": "21+. Free RSVP only gives discounted cover before 10pm; full cover at door after. Hosted by Late Checkout."
+  "notes": "21+. Free RSVP only gives discounted cover before 10pm; full cover at door after. Hosted by Late Checkout.",
+  "age": "21+",
+  "price_note": "free rsvp is a discounted cover before 10pm, not free entry",
+  "checked": "2026-12-17"
  },
  {
   "title": "New Years Eve With GOOD EXCUSE",
@@ -196,7 +202,7 @@
   "lng": -122.2691771,
   "start": "2026-12-31T21:00",
   "end": "2027-01-01T02:00",
-  "price_min": 0,
+  "price_min": 22.99,
   "price_max": 110.99,
   "price_text": "Free RSVP (discount at door before 10:30PM); General Admission $22.99 (incl. fees); VIP Bottle Service deposit $110.99",
   "is_free": false,
@@ -208,7 +214,11 @@
    "r&b",
    "party"
   ],
-  "notes": "21+. Complimentary champagne and midnight balloon drop. Free RSVP is not free admission (discounted cover before 10:30pm)."
+  "notes": "21+. Complimentary champagne and midnight balloon drop. Free RSVP is not free admission (discounted cover before 10:30pm).",
+  "midnight": true,
+  "age": "21+",
+  "price_note": "free rsvp is a discounted cover before 10:30pm, not free entry",
+  "checked": "2026-12-17"
  },
  {
   "title": "4GM Presents: New Year's Eve with Sparky",
@@ -231,7 +241,10 @@
    "hip hop",
    "party"
   ],
-  "notes": "Hosted by 4GOODMEASURE; DJ Sparky + special guests TBA. Bottle service available."
+  "notes": "Hosted by 4GOODMEASURE; DJ Sparky + special guests TBA. Bottle service available.",
+  "midnight": true,
+  "age": "21+",
+  "checked": "2026-12-17"
  },
  {
   "title": "Oakland New Years Eve Bar Crawl 2027",
@@ -265,17 +278,19 @@
   "lng": -122.2757064,
   "start": "2026-12-31T21:00",
   "end": "2027-01-01T01:00",
-  "price_min": 110.99,
-  "price_max": 110.99,
-  "price_text": "Upstairs Table: Sold Out; Downstairs Table $110.99 deposit (incl. fees)",
+  "price_min": null,
+  "price_max": null,
+  "price_text": "Table deposits only on Posh; no admission price published",
   "is_free": false,
-  "status": "available",
+  "status": "unknown",
   "source": "posh",
   "venue_type": "restaurant",
   "genres": [
    "house"
   ],
-  "notes": "Recurring Thursday house music party falling on NYE; Posh lists only bottle-service table deposits (upstairs sold out). Max 6 guests per section; tables arrive by 10:30pm."
+  "notes": "Recurring Thursday house music party falling on NYE; Posh lists only bottle-service table deposits (upstairs sold out). Max 6 guests per section; tables arrive by 10:30pm.",
+  "note": "weekly thursday night · not billed as a nye party · posh sells table deposits only",
+  "checked": "2026-12-17"
  },
  {
   "title": "FRNDS Only New Years Eve (San Francisco)",
@@ -299,7 +314,8 @@
    "afrobeats",
    "party"
   ],
-  "notes": "21+. Tickets and tables available."
+  "notes": "21+. Tickets and tables available.",
+  "checked": "2026-12-17"
  },
  {
   "title": "DARNA: NEW YEARS 2027",
@@ -384,7 +400,7 @@
   "end": "2027-01-01T03:00",
   "price_min": 98.89,
   "price_max": 98.89,
-  "price_text": "Early birds (half price): Sold Out; VIP open bar $98.89 (incl. fees)",
+  "price_text": "From $98.89 incl. fees (VIP open bar; $25 early birds sold out)",
   "is_free": false,
   "status": "available",
   "source": "posh",
@@ -393,7 +409,10 @@
    "party",
    "open bar"
   ],
-  "notes": "Gatsby theme; VIP ticket includes open bar until 1am, skip line, champagne toast; laser show."
+  "notes": "Gatsby theme; VIP ticket includes open bar until 1am, skip line, champagne toast; laser show.",
+  "midnight": true,
+  "age": "21+",
+  "checked": "2026-12-17"
  },
  {
   "title": "Midnight In The City | Toasted Life x NYE Celebration",
@@ -501,9 +520,9 @@
   "lng": -122.278,
   "start": "2026-12-31T21:00",
   "end": "2027-01-01T01:00",
-  "price_min": 59.99,
-  "price_max": null,
-  "price_text": "Late Night NYE Celebration 9PM-1AM from $59.99 per person (before taxes/gratuity/fees); early family session 4-7PM from $29.99",
+  "price_min": 76.19,
+  "price_max": 76.19,
+  "price_text": "Late Night NYE (9 PM-1 AM) $76.19 per person incl. tax and gratuity, + $9.90 booking fee; advertised 'from $59.99' is before taxes, gratuity and fees",
   "is_free": false,
   "status": "available",
   "source": "fever",
@@ -512,52 +531,9 @@
    "dj",
    "party"
   ],
-  "notes": "Arcade games, food, drinks, live DJs. All ages; ID for drinks. Also a 4-7PM family session."
- },
- {
-  "title": "Comedy Oakland's NYE Special (Calabash)",
-  "url": "https://dothebay.com/events/2026/12/31/comedy-oakland-s-nye-special-tickets-zmlmzom",
-  "venue_name": "Calabash",
-  "address": "2300 A Valdez St, Oakland, CA 94612",
-  "city": "Oakland",
-  "lat": null,
-  "lng": null,
-  "start": "2026-12-31T20:00",
-  "end": null,
-  "price_min": null,
-  "price_max": null,
-  "price_text": "",
-  "is_free": false,
-  "status": "unknown",
-  "source": "dothebay",
-  "venue_type": "bar",
-  "genres": [
-   "comedy"
-  ],
-  "notes": "Stand-up comedy by Comedy Oakland. Price not listed on DoTheBay. End time not listed (series shows typically ~90 min; may end before midnight)."
- },
- {
-  "title": "Comedy Oakland's NYE Special w/ Nest Music Show (The Vine)",
-  "url": "https://dothebay.com/events/2026/12/31/comedy-oakland-s-nye-special-tickets-8a5zgz5",
-  "venue_name": "The Vine",
-  "address": "408 12th St, Oakland, CA 94607",
-  "city": "Oakland",
-  "lat": null,
-  "lng": null,
-  "start": "2026-12-31T21:00",
-  "end": null,
-  "price_min": null,
-  "price_max": null,
-  "price_text": "",
-  "is_free": false,
-  "status": "unknown",
-  "source": "dothebay",
-  "venue_type": "bar",
-  "genres": [
-   "comedy",
-   "hip hop"
-  ],
-  "notes": "Comedy Oakland x Nest Music Show: 4 comics, 1 rapper, downtown Oakland. Price not listed on DoTheBay. End time not listed (series shows typically ~90 min; may end before midnight)."
+  "notes": "Arcade games, food, drinks, live DJs. All ages; ID for drinks. Also a 4-7PM family session.",
+  "midnight": true,
+  "checked": "2026-12-17"
  },
  {
   "title": "Ezale's New Year's Bash",
@@ -594,7 +570,7 @@
   "end": null,
   "price_min": null,
   "price_max": null,
-  "price_text": "Buy Tickets (GA face price not shown on venue page); official Lucky Bastard NYE VIP package $322.20",
+  "price_text": "General admission price not shown on the venue page",
   "is_free": false,
   "status": "available",
   "source": "venue site",
@@ -603,7 +579,10 @@
    "rock",
    "live music"
   ],
-  "notes": "All ages. Doors 8pm, show 9pm. Venue page shows Buy Tickets (not sold out). VIP package (primusnye.100xhospitality.com) adds early entry, Q&A w/ champagne toast, signed poster. Resale from ~$129. Night 2 of 2 (also Dec 30)."
+  "notes": "All ages. Doors 8pm, show 9pm. Venue page shows Buy Tickets (not sold out). VIP package (primusnye.100xhospitality.com) adds early entry, Q&A w/ champagne toast, signed poster. Resale from ~$129. Night 2 of 2 (also Dec 30).",
+  "price_note": "vip package is $322 · general admission price not confirmed",
+  "age": "All ages",
+  "checked": "2026-12-17"
  },
  {
   "title": "Boney James – New Year's Eve (late show)",
@@ -617,7 +596,7 @@
   "end": null,
   "price_min": 149,
   "price_max": 149,
-  "price_text": "$149 (11:00PM show)",
+  "price_text": "$149 listed by Yoshi's for the 11pm show; Etix shows $193.46 at checkout",
   "is_free": false,
   "status": "available",
   "source": "venue site",
@@ -627,7 +606,9 @@
    "smooth jazz",
    "r&b"
   ],
-  "notes": "Doors 10:45pm, show 11pm (spans midnight). Earlier 8pm NYE show ($99-$159) excluded as it likely ends before midnight. Tickets via Etix; sold-out status unconfirmed (Etix blocked), Yoshi's shows Buy Tickets."
+  "notes": "Doors 10:45pm, show 11pm (spans midnight). Earlier 8pm NYE show ($99-$159) excluded as it likely ends before midnight. Tickets via Etix; sold-out status unconfirmed (Etix blocked), Yoshi's shows Buy Tickets.",
+  "price_note": "about $193 at checkout",
+  "checked": "2026-12-17"
  },
  {
   "title": "BAD APPLE RECORDS: NEW YEAR'S EVE (FORM NYE)",
@@ -651,7 +632,11 @@
    "hard techno",
    "hardstyle"
   ],
-  "notes": "18+ (21+ to drink). 3-story venue. Also on Eventbrite as 'NEW YEARS EVE TECHNO RAVE (18+)' https://www.eventbrite.com/e/new-years-eve-techno-rave-18-tickets-2006476611558"
+  "notes": "18+ (21+ to drink). 3-story venue. Also on Eventbrite as 'NEW YEARS EVE TECHNO RAVE (18+)' https://www.eventbrite.com/e/new-years-eve-techno-rave-18-tickets-2006476611558 Also sold on Eventbrite as 'NEW YEARS EVE TECHNO RAVE (18+)' by the same organiser.",
+  "checked": "2026-12-17",
+  "also": [
+   "https://www.eventbrite.com/e/new-years-eve-techno-rave-18-tickets-2006476611558"
+  ]
  },
  {
   "title": "Dark Masquerade NYE: Circus Variety Show Party",
@@ -704,17 +689,17 @@
  },
  {
   "title": "Ritmos Tropicosmos: NYE Cumbia (w/ Combo Tezeta, DJ Nadie)",
-  "url": "https://ma.to/event/nye-cumbia-with-ritmos-tropicosmos-31-dec-2026",
+  "url": "https://wl.eventim.us/event/ritmos-tropicosmos-combo-tezeta-dj-nadie/709998?afflky=TheeStorkClub",
   "venue_name": "Thee Stork Club",
   "address": "2330 Telegraph Ave, Oakland, CA 94612",
   "city": "Oakland",
   "lat": null,
   "lng": null,
   "start": "2026-12-31T20:00",
-  "end": null,
+  "end": "2027-01-01T01:00",
   "price_min": 35,
   "price_max": 40,
-  "price_text": "$35 advance / $40 door",
+  "price_text": "$35 advance ($37.26 with fees) / $40 day of show ($42.43 with fees)",
   "is_free": false,
   "status": "available",
   "source": "ma.to",
@@ -724,7 +709,9 @@
    "psychedelic cumbia",
    "live music"
   ],
-  "notes": "21+. NYE show (assumed to run past midnight). Venue tickets via theestorkclub.com (domain unreachable from here). Also on DoTheBay."
+  "notes": "21+. NYE show (assumed to run past midnight). Venue tickets via theestorkclub.com (domain unreachable from here). Also on DoTheBay.",
+  "age": "21+",
+  "checked": "2026-12-17"
  },
  {
   "title": "Nuvo Noir NYE 2027: Oakland NYE Party & Runway Show | DJ Davey D, Buttah",
@@ -848,11 +835,14 @@
    "dancehall",
    "soca"
   ],
-  "notes": "21+. Comedy shows at 7pm and 9pm (9pm show 9-10:30), then DJ (reggae/dancehall/soca), complimentary midnight champagne toast, open until 2am. Also on Eventbrite."
+  "notes": "21+. Comedy shows at 7pm and 9pm (9pm show 9-10:30), then DJ (reggae/dancehall/soca), complimentary midnight champagne toast, open until 2am. Also on Eventbrite.",
+  "midnight": true,
+  "note": "comedy 9–10:30pm · then dj and a midnight toast, open until 2am",
+  "checked": "2026-12-17"
  },
  {
   "title": "Bubbles & Beats — NYE at Mad Oak",
-  "url": "https://www.instagram.com/p/DgtfJnQpPxs/",
+  "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
   "venue_name": "Mad Oak Bar 'N' Yard",
   "address": "135 12th St, Oakland, CA 94607",
   "city": "Oakland",
@@ -865,13 +855,16 @@
   "price_text": "No cover",
   "is_free": true,
   "status": "door_only",
-  "source": "venue instagram",
+  "source": "mato",
   "venue_type": "bar",
   "genres": [
    "hip hop",
    "club hits"
   ],
-  "notes": "21+. DJ Veyn on both floors, rooftop dancing, champagne & spritz specials. Also on MATO (ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026). Start time not given."
+  "notes": "21+. DJ Veyn on both floors, rooftop dancing, champagne & spritz specials. Start and end times are not published; the venue's own calendar lists nothing for Dec 31 (checked 2026-12-17). Source post: instagram.com/p/DgtfJnQpPxs/",
+  "age": "21+",
+  "note": "start and end times not published",
+  "checked": "2026-12-17"
  },
  {
   "title": "Bubbles and Beats - a 2nd Annual NYE Affair",

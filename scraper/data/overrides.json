@@ -1,5 +1,145 @@
 {
-  "_help": "remove: list of event ids (e.g. 'eventbrite:123') or URLs to drop. patch: {id or url: {field: value}} e.g. {'ra:2552124': {'status': 'sold_out'}}. Hand-added events go in manual_*.json.",
-  "remove": [],
-  "patch": {}
+ "_help": "remove: list of event ids (e.g. 'eventbrite:123') or URLs to drop. patch: {id or url: {field: value}} e.g. {'ra:2552124': {'status': 'sold_out', 'checked': '2026-12-20'}}. A patch that sets status or price needs 'checked': 'YYYY-MM-DD', the day someone read the ticket page; the map then shows the listing as checked by hand on that day, because a rebuild does not re-read it. Update the date on every re-check. Hand-added events go in manual_*.json.",
+ "remove": [],
+ "patch": {
+  "19hz:7th-west-recreation-14-ft-jordnmoody-khariszma-bing2bong-ratchael-beats-b2b-ekle": {
+   "checked": "2026-12-17",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 25,
+    "max": 35,
+    "text": "$25 advance ($28.51 with fees), $30 tier ($33.85 with fees); $10 and $15 tiers sold out; $35 walk-up at the door",
+    "is_free": false
+   },
+   "status": "available",
+   "extra": {
+    "age": "21+"
+   },
+   "title": "RECREATION 014 • NYE EDITION"
+  },
+  "manual:c7569c0b1090": {
+   "end": "2027-01-01T02:00",
+   "extra": {
+    "midnight": true,
+    "note": "comedy 9–10:30pm · then dj and a midnight toast, open until 2am"
+   }
+  },
+  "eventbrite:2006476611558": {
+   "start": "2026-12-31T22:00",
+   "extra": {
+    "age": "18+",
+    "midnight": true
+   }
+  },
+  "eventbrite:2005226150395": {
+   "checked": "2026-12-17",
+   "price": {
+    "min": 25,
+    "max": 25,
+    "text": "$25 at the door; online tiers sold out (presale was $23.18)"
+   },
+   "extra": {
+    "midnight": true,
+    "age": "21+"
+   }
+  },
+  "19hz:phonobar-boogie-nye-discoesq-on-the-rocks": {
+   "end": "2027-01-01T01:30",
+   "extra": {
+    "age": "21+"
+   }
+  },
+  "eventbrite:2004941294383": {
+   "checked": "2026-12-17",
+   "start": "2026-12-31T20:00",
+   "price": {
+    "min": 35,
+    "max": 39.19,
+    "text": "$35 presale at ticketsparati.com (first 400 tickets); $39.19 incl. fees on Eventbrite"
+   },
+   "extra": {
+    "age": "21+"
+   }
+  },
+  "eventbrite:2004625288200": {
+   "extra": {
+    "price_note": "$23 buys two tickets · single $45",
+    "note": "listing never mentions midnight or a countdown"
+   }
+  },
+  "eventbrite:2005822776921": {
+   "extra": {
+    "age": "21+",
+    "note": "self-guided pass · no check-in venue assigned yet"
+   }
+  },
+  "eventbrite:2006827913311": {
+   "extra": {
+    "age": "18+",
+    "price_note": "$14 needs a group bundle · single from $18",
+    "note": "address is texted to ticket holders on the day"
+   }
+  },
+  "eventbrite:2004690603560": {
+   "extra": {
+    "age": "21+",
+    "midnight": true,
+    "price_note": "$23 each needs 2+ tickets · single $28",
+    "note": "check-in 7–10pm at the european bar & lounge, address tba · countdown at the rumpus room, 10 6th st"
+   }
+  },
+  "eventbrite:2003320597836": {
+   "end": "2027-01-01T01:00",
+   "extra": {
+    "midnight": true,
+    "age": "21+"
+   }
+  },
+  "ra:2603631": {
+   "extra": {
+    "age": "21+"
+   }
+  },
+  "manual:44da9270dca4": {
+   "checked": "2026-12-17",
+   "start": "2026-12-31T19:00",
+   "url": "https://billgrahamcivic.com/events/illenium-261231",
+   "extra": {
+    "age": "18+"
+   },
+   "price": {
+    "min": null,
+    "max": null,
+    "text": "Sold out; resale only"
+   }
+  },
+  "ra:2600972": {
+   "checked": "2026-12-17",
+   "end": "2027-01-01T00:30",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "is_free": true,
+    "text": "No cover"
+   },
+   "status": "door_only",
+   "extra": {
+    "midnight": true,
+    "age": "21+"
+   }
+  },
+  "manual:d89324d03c72": {
+   "checked": "2026-12-17",
+   "price": {
+    "min": 151.23,
+    "max": 151.23,
+    "text": "$151.23 per person for the 11pm seating (the one that reaches midnight); 7pm and 9pm seatings are $108.55 and end by 10:30pm. Tables of 4–6 only."
+   },
+   "extra": {
+    "price_note": "11pm seating · tables of 4–6 only",
+    "age": "21+",
+    "midnight": true
+   }
+  }
+ }
 }
