@@ -3,7 +3,7 @@ import json
 import sys
 
 from ..http import fetch, fetch_json
-from ..model import door_signal, make_event, midnight_signal
+from ..model import door_evidence, make_event, midnight_signal
 
 DATE = "2026-12-31"
 # (place slug, query slug, bbox w,s,e,n). bbox keeps results inside each city instead of Eventbrite's
@@ -95,21 +95,31 @@ def _status(t, urgency):
 
 
 def _previous_ids():
-    """Eventbrite ids from the last published build (used when search pages are blocked)."""
+    """Eventbrite ids we already know: links in the last published build and in the hand-entered rows.
+
+    Search drops events once they sell out and is blocked from some networks, so these are always re-read
+    through the API. That is also what keeps a hand-entered Eventbrite listing's price and status current.
+    """
+    import glob
     import os
     import re
-    path = os.path.join(os.path.dirname(__file__), "..", "..", "site", "data", "events.json")
-    try:
-        with open(path) as f:
-            evs = json.load(f)["events"]
-    except (OSError, ValueError, KeyError):
-        return []
+    root = os.path.join(os.path.dirname(__file__), "..", "..")
+    pat = re.compile(r"eventbrite\.[a-z.]+/e/(?:[^\s\"']*-)?(\d{9,})")
     ids = set()
-    for e in evs:
-        for l in e.get("links", []):
-            m = re.search(r"eventbrite\.[a-z.]+/e/(?:.*-)?(\d{9,})", l.get("url", ""))
-            if m:
-                ids.add(m.group(1))
+    try:
+        with open(os.path.join(root, "site", "data", "events.json")) as f:
+            for e in json.load(f)["events"]:
+                for l in e.get("links", []):
+                    ids.update(pat.findall(l.get("url", "")))
+    except (OSError, ValueError, KeyError):
+        pass
+    for path in glob.glob(os.path.join(root, "scraper", "data", "manual_*.json")):
+        try:
+            with open(path) as f:
+                for row in json.load(f):
+                    ids.update(pat.findall(f"{row.get('url', '')} {row.get('notes', '')}"))
+        except (OSError, ValueError):
+            pass
     return sorted(ids)
 
 
@@ -127,6 +137,15 @@ def collect():
         raw = {k: v for k, v in det.items() if v.get("start_date") == DATE and not v.get("is_online_event")}
         if not raw:
             return []
+    else:
+        # Known events the search no longer returns (it hides sold-out ones) are still on the map: re-read them.
+        missing = [i for i in _previous_ids() if i not in raw]
+        back = {k: v for k, v in _details(missing).items()
+                if v.get("start_date") == DATE and not v.get("is_online_event")
+                and not v.get("is_cancelled") and v.get("status") in (None, "live", "started")}
+        print(f"  eventbrite: {len(back)} of {len(missing)} known events not in search results re-read via API",
+              file=sys.stderr)
+        raw.update(back)
     print(f"  eventbrite: {len(raw)} unique Dec 31 in-person events; fetching ticket info", file=sys.stderr)
     det = _details(raw.keys())
     events = []
@@ -147,6 +166,7 @@ def collect():
             ptext = "Free" if mn == 0 else f"${mn:g}"
         tags = [x.get("display_name") for x in (d.get("tags") or r.get("tags") or []) if x.get("display_name")]
         img = ((d.get("image") or r.get("image") or {}).get("url"))
+        door_quote = door_evidence(r.get("full_description"), d.get("summary"), r.get("summary"))
         events.append(make_event(
             source="eventbrite", source_id=eid, title=r.get("name"), url=r.get("url"),
             venue_name=v.get("name"), address=a.get("localized_address_display"), city=a.get("city"),
@@ -158,7 +178,7 @@ def collect():
             genres=[], image=img, tags=tags,
             extra={"summary": (d.get("summary") or r.get("summary") or "")[:300],
                    "organizer": ((d.get("primary_organizer") or {}).get("name")),
-                   "door": door_signal(r.get("full_description"), d.get("summary"), r.get("summary")),
+                   "door": bool(door_quote), "door_quote": door_quote,
                    "midnight": midnight_signal(r.get("name"), r.get("full_description"), r.get("summary"))},
         ))
     return events

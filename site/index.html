@@ -4,13 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>NYE 2027 Map · San Francisco + Oakland parties, prices &amp; sold-out status</title>
-  <meta name="description" content="Every New Year's Eve 2026 party at clubs and bars in San Francisco and Oakland on one map, with ticket prices and sold-out status. Updated every few hours.">
-  <meta property="og:title" content="NYE 2027 Map · SF + Oakland">
-  <meta property="og:description" content="Every NYE party in SF & Oakland on one map — prices, sold-out status, ticket links.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥂</text></svg>">
+  <meta name="description" content="New Year's Eve parties in San Francisco and Oakland on Dec 31, 2026, on one map: clubs, bars, venues and boats that run past midnight, with ticket prices and sold-out status. Updated every few hours.">
+  <link rel="canonical" href="https://nathanlmeyers.github.io/bay-nye-events-2026/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nathanlmeyers.github.io/bay-nye-events-2026/">
+  <meta property="og:title" content="NYE map · San Francisco + Oakland · Dec 31, 2026">
+  <meta property="og:description" content="NYE parties in SF and Oakland on one map: prices, sold-out status, ticket links.">
+  <meta property="og:image" content="https://nathanlmeyers.github.io/bay-nye-events-2026/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Map of New Year's Eve parties in San Francisco and Oakland on Dec 31, 2026, each pin labelled with its ticket price.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://nathanlmeyers.github.io/bay-nye-events-2026/og.png">
+  <meta name="theme-color" content="#0a0a0c">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0c'/><text x='50' y='92' text-anchor='middle' font-family='monospace' font-size='120' fill='%23a78bfa'>*</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
   <link rel="stylesheet" href="style.css">
@@ -18,36 +28,42 @@
 <body>
   <aside id="panel" aria-label="Event list and filters">
     <header class="brand">
-      <div class="eyebrow">Dec 31, 2026 &rarr; Jan 1, 2027</div>
-      <h1>NYE in <span>SF</span> &amp; <span>Oakland</span></h1>
-      <p class="sub" id="summary">Loading parties…</p>
-      <button id="closePanel" class="icon-btn mobile-only" aria-label="Show map">Map</button>
+      <h1 class="sr-only">New Year's Eve in San Francisco and Oakland</h1>
+      <div class="mast" aria-hidden="true">
+<pre class="mark">╔╗╔╦ ╦╔═╗
+║║║╚╦╝║╣
+╝╚╝ ╩ ╚═╝</pre>
+        <div class="when">sf + oak<br>12.31.26<br>→ 01.01.27</div>
+      </div>
+      <p class="sub" id="summary">loading…</p>
+      <button id="closePanel" class="txt-btn mobile-only" aria-label="Show map">[ map ]</button>
     </header>
 
     <section class="filters">
-      <input id="q" type="search" placeholder="Search party, venue, DJ, genre…" autocomplete="off">
+      <label class="prompt"><span aria-hidden="true">&gt;</span><input id="q" type="search" placeholder="search" aria-label="Search party, venue or genre" autocomplete="off" spellcheck="false"></label>
       <div class="row" role="group" aria-label="City">
-        <button class="chip on" data-city="all">All</button>
-        <button class="chip" data-city="San Francisco">San Francisco</button>
-        <button class="chip" data-city="Oakland">Oakland</button>
+        <button class="chip on" data-city="all">all</button>
+        <button class="chip" data-city="San Francisco">sf <span class="n" id="nSf"></span></button>
+        <button class="chip" data-city="Oakland">oak <span class="n" id="nOak"></span></button>
       </div>
       <div class="row" role="group" aria-label="Price" id="priceChips">
-        <button class="chip on" data-price="all">Any price</button>
-        <button class="chip" data-price="free">Free</button>
-        <button class="chip" data-price="lt25">&lt;$25</button>
-        <button class="chip" data-price="25-75">$25–75</button>
-        <button class="chip" data-price="75-150">$75–150</button>
-        <button class="chip" data-price="150+">$150+</button>
-        <button class="chip" data-price="tba">TBA</button>
+        <button class="chip on" data-price="all">any $</button>
+        <button class="chip" data-price="free">free</button>
+        <button class="chip" data-price="lt25">&lt;25</button>
+        <button class="chip" data-price="25-75">25–75</button>
+        <button class="chip" data-price="75-150">75–150</button>
+        <button class="chip" data-price="150+">150+</button>
+        <button class="chip" data-price="tba">tba</button>
       </div>
       <div class="row" role="group" aria-label="Venue type" id="typeChips"></div>
       <div class="row between">
-        <label class="toggle"><input type="checkbox" id="hideSold"> <span>Hide sold out</span></label>
+        <label class="toggle"><input type="checkbox" id="hideSold"><span>hide sold out</span></label>
         <select id="sort" aria-label="Sort">
-          <option value="time">Sort: start time</option>
-          <option value="price-asc">Sort: price low → high</option>
-          <option value="price-desc">Sort: price high → low</option>
-          <option value="name">Sort: venue A–Z</option>
+          <option value="random" selected>sort: random</option>
+          <option value="time">sort: time</option>
+          <option value="price-asc">sort: price ↑</option>
+          <option value="price-desc">sort: price ↓</option>
+          <option value="name">sort: venue</option>
         </select>
       </div>
     </section>
@@ -56,14 +72,30 @@
     <ol id="list" class="list"></ol>
 
     <footer class="foot">
-      <p>Only events on Dec 31 that run until midnight or later. Pin colour shows ticket availability: green on sale, amber few left, purple sold out online but tickets at the door, red sold out, grey unknown. Prices are the lowest and highest ticket tiers listed by the seller (high ends often include VIP tables), sometimes including fees. Tiers sell out and prices rise, so check the event page before you go.</p>
-      <p>Sources: Eventbrite, Resident Advisor, 19hz, venue websites, DICE, Posh and other ticket sites. <span id="updated"></span></p>
-      <p>Basemap &copy; Esri &amp; OpenStreetMap contributors.</p>
+      <p>dec 31 · runs past midnight · pin = lowest price · check the event page</p>
+      <a class="ask" href="https://github.com/nathanlmeyers/bay-nye-events-2026/issues/new?title=Suggest%20an%20event%20%2F%20correction&amp;body=Event%20or%20venue%3A%0A%0ALink%20to%20the%20event%20page%3A%0A%0AWhat%20to%20add%20or%20fix%3A%0A" target="_blank" rel="noopener">[+] suggest an event · report a correction</a>
+      <details>
+        <summary>[i]</summary>
+        <dl>
+          <dt>data</dt>
+          <dd><a href="https://www.eventbrite.com/" target="_blank" rel="noopener">eventbrite</a> · <a href="https://ra.co/" target="_blank" rel="noopener">resident advisor</a> · <a href="https://19hz.info/eventlisting_BayArea.php" target="_blank" rel="noopener">19hz</a> · <a href="https://dice.fm/" target="_blank" rel="noopener">dice</a> · <a href="https://posh.vip/" target="_blank" rel="noopener">posh</a> · venue sites + other sellers</dd>
+          <dt>map</dt>
+          <dd><a href="https://www.esri.com/" target="_blank" rel="noopener">esri</a> dark gray canvas · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">openstreetmap</a> · <a href="https://leafletjs.com/" target="_blank" rel="noopener">leaflet</a> · <a href="https://github.com/Leaflet/Leaflet.markercluster" target="_blank" rel="noopener">markercluster</a></dd>
+          <dt>type</dt>
+          <dd><a href="https://www.jetbrains.com/lp/mono/" target="_blank" rel="noopener">jetbrains mono</a> · wordmark after <a href="http://www.figlet.org/" target="_blank" rel="noopener">figlet</a> calvin s</dd>
+          <dt>inspo</dt>
+          <dd><a href="https://19hz.info/eventlisting_BayArea.php" target="_blank" rel="noopener">19hz.info</a> plain-text listings · <a href="https://github.com/rastapasta/mapscii" target="_blank" rel="noopener">mapscii</a> · terminal uis</dd>
+          <dt>code</dt>
+          <dd><a href="https://github.com/nathanlmeyers/bay-nye-events-2026" target="_blank" rel="noopener">github</a></dd>
+          <dt>upd</dt>
+          <dd id="updated">—</dd>
+        </dl>
+      </details>
     </footer>
   </aside>
 
   <main id="map" aria-label="Map of events"></main>
-  <button id="openPanel" class="fab mobile-only">List &amp; filters</button>
+  <button id="openPanel" class="fab mobile-only">[ list ]</button>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>

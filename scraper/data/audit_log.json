@@ -1,0 +1,2254 @@
+[
+ {
+  "checked": "2026-12-17",
+  "id": "19hz:7th-west-recreation-14-ft-jordnmoody-khariszma-bing2bong-ratchael-beats-b2b-ekle",
+  "verdict": "changed",
+  "summary": "Still on for Dec 31, 9 PM to 2 AM at 7th West, 21+; cheapest tickets are gone and the lowest on sale is $25 ($28.51 with fees).",
+  "changes": {
+   "end": "2027-01-01T02:00",
+   "price_min": 25,
+   "price_max": 35,
+   "price_text": "$25 advance ($28.51 with fees), $30 tier ($33.85 with fees); $10 and $15 tiers sold out; $35 walk-up at the door",
+   "is_free": false,
+   "status": "available",
+   "age": "21+",
+   "title": "RECREATION 014 • NYE EDITION"
+  },
+  "evidence": [
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "2026 DEC, 31 – 2027 JAN, 1 9:00 PM – 2:00 AM (PST)"
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "Ages 21+"
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "$25 Ticket 4 Extra Invites 4 Max Independent Max Transferable No Refunds $28.51"
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "$10 This item is sold out."
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "Only Show Available (4 unavailable)"
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "$35 walk up Sale Starts 1/1, 12:00 AM ET"
+   },
+   {
+    "url": "https://www.secretparty.io/events/recreation-014-nye",
+    "quote": "We'll be back at 7th West, Oakland, CA, bumping in the new year proper on the 1Hz Deep Audio Hennessy Sound System."
+   }
+  ],
+  "remaining_uncertainty": "The page lists six tiers ($10, $15, $20, $25, $30, $35 walk-up) and says 4 are unavailable. $10 and $15 are labelled sold out and the $35 walk-up is not on sale yet; the $20 tier has no sold-out label but is grouped with the unavailable tiers, so $25 is taken as the lowest price on sale. The $35 walk-up tier implies door sales but the page does not say so in words."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:f1b182db46f5",
+  "verdict": "remove",
+  "summary": "Remove: the Calabash comedy show runs 8 PM to 10 PM (Eventbrite and DoTheBay agree) and nothing on the page mentions a countdown or staying to midnight.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/comedy-oaklands-nye-special-thu-dec-31-2026-show-2-tickets-2005254788051",
+    "quote": "Thursday, December 31 • 8 PM - 10 PM"
+   },
+   {
+    "url": "https://dothebay.com/events/2026/12/31/comedy-oakland-s-nye-special-tickets-zmlmzom",
+    "quote": "Thu Dec 31 8:00PM - 10:00PM $25"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "Comedy Oakland's NYE Special (Calabash)",
+  "venue": "Calabash"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:a8c994d3db13",
+  "verdict": "changed",
+  "summary": "Primus NYE at the Fox is still on for Dec 31 (doors 8, show 9, all ages); no published end or midnight statement, and the GA price could not be checked because Ticketmaster blocks automated access.",
+  "changes": {
+   "price_min": null,
+   "price_max": null,
+   "price_text": "General admission price not shown on the venue page",
+   "price_note": "vip package is $322 · general admission price not confirmed",
+   "age": "All ages"
+  },
+  "evidence": [
+   {
+    "url": "https://thefoxoakland.com/events/primus-261231",
+    "quote": "Thursday, December 31, 2026 Doors: 8:00 pm | Show: 9:00 pm"
+   },
+   {
+    "url": "https://thefoxoakland.com/events/primus-261231",
+    "quote": "This event is all ages."
+   },
+   {
+    "url": "https://primusnye.100xhospitality.com/",
+    "quote": "December 31st $322.20"
+   },
+   {
+    "url": "https://primusnye.100xhospitality.com/",
+    "quote": "Ring in 2027 with Primus and elevate your night with the Lucky Bastard NYE VIP Experience!"
+   }
+  ],
+  "remaining_uncertainty": "No end time and no explicit midnight countdown is published for the 2026 show (venue, promoter and VIP pages checked); the only toast mentioned is at the pre-show VIP Q&A. Press reviews of the Dec 31, 2025 show describe a midnight balloon drop, but that is last year. Regular GA face price could not be read: Ticketmaster returns 401 to automated requests, so the listed $322.20 is the VIP package, not the lowest GA price, and availability of standard tickets is taken only from the venue page showing a 'Buy Tickets' button.",
+  "reviewer_note": "The $322 on the map was the VIP package, not the lowest ticket.",
+  "title": "Primus – Here Come The Grizz: New Year's Eve! (w/ MonoNeon)",
+  "venue": "Fox Theater"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:8febabeca276",
+  "verdict": "remove",
+  "summary": "Remove: the Vine comedy show runs 9 PM to 10:30 PM and nothing on the page mentions a countdown or staying to midnight.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/comedy-oaklands-nye-special-thu-dec-31-2026-show-3-tickets-2006677418176",
+    "quote": "Thursday, December 31 • 9 PM - 10:30 PM"
+   },
+   {
+    "url": "https://dothebay.com/events/2026/12/31/comedy-oakland-s-nye-special-tickets-8a5zgz5",
+    "quote": "Thu Dec 31 9:00PM - 10:30PM $25"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "Comedy Oakland's NYE Special w/ Nest Music Show (The Vine)",
+  "venue": "The Vine"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:48099e086078",
+  "verdict": "changed",
+  "summary": "Still on at Thee Stork Club, 8 PM, 21+, $35 advance on sale; the official ticket page (Eventim/See Tickets) carries an end time of 1 AM in its data.",
+  "changes": {
+   "end": "2027-01-01T01:00",
+   "price_text": "$35 advance ($37.26 with fees) / $40 day of show ($42.43 with fees)",
+   "url": "https://wl.eventim.us/event/ritmos-tropicosmos-combo-tezeta-dj-nadie/709998?afflky=TheeStorkClub",
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://wl.eventim.us/event/ritmos-tropicosmos-combo-tezeta-dj-nadie/709998?afflky=TheeStorkClub",
+    "quote": "Thurs., 12/31/26 New Year’s Eve with Ritmos Tropicosmos, Combo Tezeta, DJ Nadie 8:00pm, $35 adv., $40 door"
+   },
+   {
+    "url": "https://wl.eventim.us/event/ritmos-tropicosmos-combo-tezeta-dj-nadie/709998?afflky=TheeStorkClub",
+    "quote": "\"startDate\" : \"2026-12-31T20:00\", \"endDate\" : \"2027-01-01T01:00\""
+   },
+   {
+    "url": "https://wl.eventim.us/event/ritmos-tropicosmos-combo-tezeta-dj-nadie/709998?afflky=TheeStorkClub",
+    "quote": "Advance (21+) $37.26 ( $35.00 face value"
+   },
+   {
+    "url": "https://theestorkclub.com/",
+    "quote": "Show at 8:00PM ... 21+, $35.00-$40.00"
+   }
+  ],
+  "remaining_uncertainty": "The 1:00 AM end comes only from the ticket page's structured data (not shown in the visible text), and no page states a midnight countdown or toast. The theestorkclub.com quote was read through a fetch tool's summary, not the raw page, because the site refuses direct requests.",
+  "title": "Ritmos Tropicosmos: NYE Cumbia (w/ Combo Tezeta, DJ Nadie)",
+  "venue": "Thee Stork Club"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:84150dfd6c8f",
+  "verdict": "changed",
+  "summary": "Late show confirmed for Dec 31 at 11 PM (doors 10:45) and tickets are on sale on Etix; no stated end or countdown, and the checkout price shows as $193.46 against $149 on Yoshi's page.",
+  "changes": {
+   "price_text": "$149 listed by Yoshi's for the 11pm show; Etix shows $193.46 at checkout",
+   "price_note": "about $193 at checkout"
+  },
+  "evidence": [
+   {
+    "url": "https://yoshis.com/events/buy-tickets/boney-james-26/detail",
+    "quote": "December 31, 2026 Doors: 10:45PM / Show: 11:00PM Buy Tickets $149"
+   },
+   {
+    "url": "https://yoshis.com/events/buy-tickets/boney-james-26/detail",
+    "quote": "Celebrating NYE and his NEW album \"Simple Man\" BONEY JAMES LIVE"
+   },
+   {
+    "url": "https://www.etix.com/ticket/p/62068126/boney-james-thu123126-oakland-yoshis",
+    "quote": "BONEY JAMES LIVE (Thu, 12/31/26) Doors Open: 10:45 PM"
+   },
+   {
+    "url": "https://www.etix.com/ticket/p/62068126/boney-james-thu123126-oakland-yoshis",
+    "quote": "General Admission * $193.46"
+   }
+  ],
+  "remaining_uncertainty": "No end time and no explicit midnight countdown or toast is published by Yoshi's or Etix; the show starting at 11:00 PM is the only sign it runs through midnight. Visit Oakland's calendar lists it as 11:00 PM to 1:00 AM, but that site shows the same two-hour block for every Yoshi's show, so it is not evidence of a real end time. The gap between $149 (venue page) and $193.46 (Etix) is not explained on either page; it is presumably fees and tax.",
+  "reviewer_note": "Kept the venue's page as the link.",
+  "title": "Boney James – New Year's Eve (late show)",
+  "venue": "Yoshi's Oakland"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:6eaca11e4d53",
+  "verdict": "changed",
+  "summary": "Confirmed for Dec 31, 9 PM to 1 AM with a midnight countdown and tickets available; the real ticket price on Fever is $76.19 plus a $9.90 booking fee, not $59.99.",
+  "changes": {
+   "price_min": 76.19,
+   "price_max": 76.19,
+   "price_text": "Late Night NYE (9 PM-1 AM) $76.19 per person incl. tax and gratuity, + $9.90 booking fee; advertised 'from $59.99' is before taxes, gratuity and fees",
+   "midnight_confirmed": true
+  },
+  "evidence": [
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "Late Night New Year's Eve Celebration | 9 PM–1 AM"
+   },
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "Date: Thursday, December 31, 2026"
+   },
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "Late Night NYE - Late Food + Play ... $76.19 + $9.90 booking fee"
+   },
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "Ticket price is inclusive of tax + gratuity"
+   },
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "Celebrate with family-friendly fun, high-energy entertainment and a midnight countdown"
+   },
+   {
+    "url": "https://feverup.com/m/865056",
+    "quote": "55 Harrison St, Oakland, 94607"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "Late Night New Year's Eve Celebration at Dave & Buster's Oakland",
+  "venue": "Dave & Buster's Oakland (Jack London Square)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:4bd66cf0879d",
+  "verdict": "confirmed",
+  "summary": "Confirmed: Dec 31, 10 PM to 2 AM at Hella Bees, 21+, countdown mentioned, GA on sale at $17.94 with fees (entry guaranteed only before 11:30 PM).",
+  "changes": {
+   "midnight_confirmed": true,
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/new-years-eve-52",
+    "quote": "4GM PRESENTS: NEW YEAR'S EVE | 4GOODMEASURE | Thu, Dec 31, 2026 | 2340 Harrison St"
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-52",
+    "quote": "Doors open at 10PM"
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-52",
+    "quote": "Expect a packed room, good music, and a countdown worth being in the building for."
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-52",
+    "quote": "[21+] with valid ID required"
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-52",
+    "quote": "Tickets guarantee entry before 11:30PM"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b0dc6f762b76e9b35da1d53)",
+    "quote": "\"name\": \"GA 1\" ... \"price\": 15 ... \"quantityAvailable\": 15 ... \"totalPrice\": 17.94"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "4GM Presents: New Year's Eve with Sparky",
+  "venue": "Hella Bees"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:879b7840412d",
+  "verdict": "changed",
+  "summary": "The Posh listing is live for Dec 31, 9 PM to 1 AM, but it is a weekly-series date selling only table deposits, with no NYE details and no admission price.",
+  "changes": {
+   "price_min": null,
+   "price_max": null,
+   "status": "unknown",
+   "price_text": "Table deposits only on Posh; no admission price published",
+   "note": "weekly thursday night · not billed as a nye party · posh sells table deposits only"
+  },
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/our-music-a-nosso-house-music-party-2027-1-1-9-0",
+    "quote": "“OUR MUSIC” - A Nosso House Music Party | Nosso Oakland | Thu, Dec 31, 2026 | Nosso"
+   },
+   {
+    "url": "https://posh.vip/e/our-music-a-nosso-house-music-party-2027-1-1-9-0",
+    "quote": "\"start\":\"2027-01-01T05:00:00.000Z\",\"end\":\"2027-01-01T09:00:00.000Z\",\"timezone\":\"America/Los_Angeles\""
+   },
+   {
+    "url": "https://posh.vip/e/our-music-a-nosso-house-music-party-2027-1-1-9-0",
+    "quote": "\"multiSessionEvent\":{\"url\":\"our-music-a-nosso-house-music-party\" ... \"total\":52,\"index\":13,\"status\":\"live\",\"repeat\":true}"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6abadfcdea6d3f76911ec323)",
+    "quote": "\"name\": \"Downstairs Table\" ... \"price\": 100 ... \"quantityAvailable\": 4 ... \"closed\": false ... \"totalPrice\": 110.99"
+   }
+  ],
+  "remaining_uncertainty": "This is one auto-generated date (13 of 52) in a weekly Thursday series, with nothing New Year's Eve specific on the Posh page, and Nosso's own events page (nossooakland.com/events/) does not list Dec 31 at all. So the date, 9 PM-1 AM hours and table deposits are confirmed on Posh, but not that the venue is running a New Year's Eve party or what walk-in entry costs. The $111 shown on the map is a table deposit, not an admission price.",
+  "reviewer_note": "Posh confirms the date and hours, but the venue's own page does not list Dec 31 and no admission price exists.",
+  "title": "\"OUR MUSIC\" - A Nosso House Music Party (NYE)",
+  "venue": "Nosso"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:172c923b6ebd",
+  "verdict": "changed",
+  "summary": "Date, hours and availability confirmed (Dec 31, 9 PM to 2 AM, 21+, champagne and midnight balloon drop); price corrected to $22.99 because the 'free RSVP' is only a discounted cover, not free entry.",
+  "changes": {
+   "price_min": 22.99,
+   "midnight_confirmed": true,
+   "age": "21+",
+   "price_note": "free rsvp is a discounted cover before 10:30pm, not free entry"
+  },
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/new-years-eve-with-good-excuse",
+    "quote": "New Years Eve With GOOD EXCUSE | GOOD EXCUSE EVENTS | Thu, Dec 31, 2026 | Passport"
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-with-good-excuse",
+    "quote": "Join us Thursday, December 31st for a midnight celebration filled with good vibes, great people, complimentary champagne, and a midnight balloon drop as we welcome 2027 in style!"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b176824578782bb15d5d6f5)",
+    "quote": "\"name\": \"General Admission\" ... \"price\": 20 ... \"quantityAvailable\": 15 ... \"totalPrice\": 22.99"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b176824578782bb15d5d6f5)",
+    "quote": "This is NOT a free admission ticket."
+   }
+  ],
+  "remaining_uncertainty": "The free RSVP only gives a discounted cover before 10:30 PM and the discounted amount is not published, so there is no confirmed free entry; $22.99 is the lowest stated admission price.",
+  "title": "New Years Eve With GOOD EXCUSE",
+  "venue": "Passport"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:c7569c0b1090",
+  "verdict": "changed",
+  "summary": "Confirmed: 9 PM comedy show at 406 15th St followed by DJ, midnight champagne toast and open until 2 AM; Early Bird $25 and GA $30 both on sale.",
+  "changes": {
+   "end": "2027-01-01T02:00",
+   "midnight_confirmed": true,
+   "note": "comedy 9–10:30pm · then dj and a midnight toast, open until 2am"
+  },
+  "evidence": [
+   {
+    "url": "https://events.humanitix.com/laughcitynye2027",
+    "quote": "Thu, Dec 31, 9pm - 10:30pm PST"
+   },
+   {
+    "url": "https://events.humanitix.com/laughcitynye2027",
+    "quote": "Complimentary Midnight Champagne Toast"
+   },
+   {
+    "url": "https://events.humanitix.com/laughcitynye2027",
+    "quote": "Open Until 2AM"
+   },
+   {
+    "url": "https://events.humanitix.com/laughcitynye2027",
+    "quote": "\"name\":\"Early Bird\",\"price\":25,\"availability\":\"InStock\""
+   },
+   {
+    "url": "https://events.humanitix.com/laughcitynye2027",
+    "quote": "Late show attendees can stay to enjoy the DJ and dance the night away."
+   }
+  ],
+  "remaining_uncertainty": "The 21+ age limit in the listing notes is not stated on the Humanitix page; the venue is a cocktail lounge but no age rule is written there.",
+  "reviewer_note": "Eventbrite lists only the 9–10:30pm comedy show, which made the pipeline drop the listing; the Humanitix page confirms the room stays open with a DJ and midnight toast until 2am.",
+  "title": "Laugh City: Oakland New Year's Eve Comedy Show + DJ countdown",
+  "venue": "Sessions on 15th"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:b504b928a8fa",
+  "verdict": "changed",
+  "summary": "Confirmed for Dec 31, 9 PM to 2 AM at Zanzi, 21+; a cheaper $22.99 tier is on sale than the listing shows, and the 'free' RSVP is only a discounted cover before 10 PM.",
+  "changes": {
+   "price_min": 22.99,
+   "price_max": 39.49,
+   "is_free": false,
+   "age": "21+",
+   "price_text": "Almost Early Bird $22.99, GA Tier 1 $28.49, GA Tier 2 $39.49 (incl. fees); VIP table deposits $110.99–$143.99",
+   "price_note": "free rsvp is a discounted cover before 10pm, not free entry"
+  },
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/one-night-only-new-years-eve",
+    "quote": "One Night Only: New Years Eve | Late Checkout | Thu, Dec 31, 2026 | Zanzi Oakland"
+   },
+   {
+    "url": "https://posh.vip/e/one-night-only-new-years-eve",
+    "quote": "\"startUtc\":\"2027-01-01T05:00:00.000Z\",\"endUtc\":\"2027-01-01T10:00:00.000Z\",\"venueName\":\"Zanzi Oakland\",\"venueAddress\":\"19 Grand Ave, Oakland, CA 94612, USA\""
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b18baf525040fc1602be298)",
+    "quote": "\"name\": \"Almost Early Bird\" ... \"price\": 20 ... \"quantityAvailable\": 8 ... \"totalPrice\": 22.99"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b18baf525040fc1602be298)",
+    "quote": "\"name\": \"Early Bird Ticket\" ... \"price\": 15 ... \"quantityAvailable\": 0"
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b18baf525040fc1602be298)",
+    "quote": "After 10:00 PM, this ticket is no longer valid for the discounted rate — guests arriving late will be charged the full cover price at the door, or may be denied entry if capacity is reached."
+   },
+   {
+    "url": "https://posh.vip/api/web/v2/trpc/events.getEventTickets (event 6b18baf525040fc1602be298)",
+    "quote": "21+ event, no exceptions."
+   }
+  ],
+  "remaining_uncertainty": "The discounted cover that RSVP holders pay before 10 PM is not published, so there is no confirmed free entry. No midnight countdown wording was found, but the published end is 2 AM.",
+  "title": "One Night Only: New Years Eve",
+  "venue": "Zanzi Oakland"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2006476611558",
+  "verdict": "confirmed",
+  "summary": "The pipeline's 10 PM is right: the venue's own page says 10PM-3AM on Dec 31 (Eventbrite's '10 AM' is a typo); on sale from $22.11 with fees, 18+.",
+  "changes": {
+   "start": "2026-12-31T22:00",
+   "age": "18+",
+   "midnight_confirmed": true
+  },
+  "evidence": [
+   {
+    "url": "https://oaklandcontinentalclub.com/cc_events/bad-apple-nye-dec-31-oakland/",
+    "quote": "Techno all night long, from 10PM until 3AM. Ring in the new year on the dance floor. EVENT INFO Thursday, December 31st 10PM – 3AM 18+ Event (21+ to drink) Continental Club • 1658 12th Street, Oakland, CA"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-techno-rave-18-tickets-2006476611558",
+    "quote": "Thursday, December 31, 2026-Friday, January 1, 2027 • 10 AM-3 AM"
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2006476611558/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"EARLY BIRD\" \"cost\":\"$19.00\" \"fee\":\"$3.11\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"TIER 1 GA\" \"cost\":\"$23.00\" \"fee\":\"$3.38\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"TIER 2 GA\" \"cost\":\"$29.50\" \"fee\":\"$3.82\" \"on_sale_status\":\"AVAILABLE\""
+   },
+   {
+    "url": "https://19hz.info/eventlisting_BayArea.php",
+    "quote": "Thu: Dec 31 (10pm-3am) Form NYE @ Continental Club (Oakland) hard techno, hardstyle, hard dance $24-56 | 18+ Bad Apple Records"
+   }
+  ],
+  "remaining_uncertainty": "Eventbrite still shows the organizer's '10 AM' typo. The venue page sells direct too ('Buy tickets from $19', fees not shown); Eventbrite's cheapest tier is $19 + $3.11 fee = $22.11, so the listed price stands. Venue page gives no year, but its JSON-LD startDate is 2026-12-31 and it names 'welcoming 2027'.",
+  "reviewer_note": "Kept the Eventbrite link as primary (it is the seller); start pinned to the venue-confirmed 10 PM."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:a533a934cc6c",
+  "verdict": "changed",
+  "summary": "Date, 'no cover' and 21+ are confirmed on a public MATO page (better link than Instagram), but no source publishes a start time, end time or midnight countdown, and the venue's own calendar is empty for Dec 31.",
+  "changes": {
+   "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
+   "source": "mato",
+   "age": "21+",
+   "note": "start and end times not published",
+   "notes": "21+. DJ Veyn on both floors, rooftop dancing, champagne & spritz specials. Start and end times are not published; the venue's own calendar lists nothing for Dec 31 (checked 2026-12-17). Source post: instagram.com/p/DgtfJnQpPxs/"
+  },
+  "evidence": [
+   {
+    "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
+    "quote": "Bubbles & Beats NYE at Mad Oak When Thursday, 31 December ... Price Free ... Bubbles & Beats is Mad Oak’s New Year’s Eve party, with DJ Veyn playing on both floors. The night includes rooftop dancing and an indoor party, plus champagne and spritz specials. There is no cover, and the event is 21+."
+   },
+   {
+    "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
+    "quote": "\"hasStartTime\":false,\"hasEndTime\":false,\"startTimeEstimated\":true,\"endTimeEstimated\":true"
+   },
+   {
+    "url": "https://madoakbar.com/-happenings",
+    "quote": "0 events on Thursday, December 31st, 2026"
+   },
+   {
+    "url": "https://madoakbar.com/",
+    "quote": "Thursday 4pm-12am"
+   }
+  ],
+  "remaining_uncertainty": "No public page gives a start time, end time or midnight countdown. MATO is the only public event page and it is a transcription of the venue's Instagram post (its times are flagged as estimated, so I did not use them). The venue's own events calendar lists nothing for Dec 31 and its normal Thursday hours end at 12am. Not on RA, 19hz or DICE. Date (Dec 31, 2026), no cover and 21+ are supported only by MATO.",
+  "reviewer_note": "Kept on the map with a public link instead of the login-only Instagram post; times remain unconfirmed and are flagged on the page.",
+  "title": "Bubbles & Beats — NYE at Mad Oak",
+  "venue": "Mad Oak Bar 'N' Yard"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:1a6fdd851bb5",
+  "verdict": "changed",
+  "summary": "Sold out on both the venue page and DICE with no door-sale statement for this show (DICE flags door tickets as false), so status should be sold_out, not sold_out_door; DICE lists the end as midnight.",
+  "changes": {
+   "status": "sold_out",
+   "end": "2027-01-01T00:00",
+   "age": "All ages",
+   "notes": "All ages. Sold out on DICE and the venue site. No door tickets are announced for this show (DICE marks door tickets as not available); the venue's general FAQ about releasing a few tickets at doors is not a promise for this date."
+  },
+  "evidence": [
+   {
+    "url": "https://www.bottomofthehill.com/20261231.html",
+    "quote": "<img alt=\"SOLD OUT\" src=\"http://www.bottomofthehill.com/SOLDOUT.png\"> ... Thursday December 31 2026 8:00PM doors -- music at 9:00PM ••• ALL AGES $100 $118.26 in advance [100 face value +18.26 service fee]"
+   },
+   {
+    "url": "https://dice.fm/event/pyx9qw-shannon-shaw-will-sprott-dj-sid-presley-31st-dec-bottom-of-the-hill-san-francisco-tickets",
+    "quote": "\"is_ticket_available_at_door\":false ... \"status\":\"sold-out\" ... \"waiting_list_enabled\":false"
+   },
+   {
+    "url": "https://dice.fm/event/pyx9qw-shannon-shaw-will-sprott-dj-sid-presley-31st-dec-bottom-of-the-hill-san-francisco-tickets",
+    "quote": "\"event_start_date\":\"2026-12-31T20:00:00-08:00\",\"event_end_date\":\"2027-01-01T00:00:00-08:00\""
+   },
+   {
+    "url": "https://dice.fm/event/pyx9qw-shannon-shaw-will-sprott-dj-sid-presley-31st-dec-bottom-of-the-hill-san-francisco-tickets",
+    "quote": "When our website says sold out, yes, we are genuinely sold out, but we are often able to release 10 tickets right at doors and more tickets right before the headliner goes on"
+   },
+   {
+    "url": "https://www.bottomofthehill.com/calendar.html",
+    "quote": "Thurs day December 31 2026 8:00PM doors -- music at 9 :00PM ••• ALL AGES $100 $118.26 in advance [100 face value +18.26 service fee]"
+   }
+  ],
+  "remaining_uncertainty": "There is no statement for this show that tickets will be sold at the door: the only door wording is the general venue FAQ ('often able to release 10 tickets right at doors'), DICE's own flag for this event is is_ticket_available_at_door=false, and the venue page lists no door price for Dec 31 (it does for other shows). The midnight end is DICE's published end time and may be a placeholder; neither page mentions a countdown. Prices differ by seller (venue page $118.26 with fee, DICE $130.09) but nothing is purchasable.",
+  "title": "Shannon Shaw ~ Will Sprott ~ DJ Sid Presley (Bottom of the Hill final show)",
+  "venue": "Bottom Of The Hill"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2005226150395",
+  "verdict": "confirmed",
+  "summary": "'Sold out online, tickets at the door' is correct: the promoter's RA listing says 'general tix will be available at the door all night' and Eventbrite/venue pages say '$25 at the door'; all Eventbrite tiers are sold out.",
+  "changes": {
+   "price_min": 25,
+   "price_max": 25,
+   "price_text": "$25 at the door; online tiers sold out (presale was $23.18)",
+   "midnight_confirmed": true,
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://ra.co/events/2590908",
+    "quote": "$20 presale (avail on eventbrite) $25 at door *limited early bird tix sold out -limited skip the line tix on sale december 17 -general tix will be available at the door all night"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-2027-lets-go-disco-tickets-2005226150395",
+    "quote": "doors 8pm Limited presale tickets available // $25 at the door"
+   },
+   {
+    "url": "https://madroneartbar.com/event/new-years-eve/",
+    "quote": "December 31, 2026 @ 8:00 pm - 2:00 am ... Countdown, Party Favors and Surprises… ... Limited presale tickets available via Eventbrite // $25 at the door"
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2005226150395/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"General Admission Before Midnight\" \"cost\":\"$20.00\" \"fee\":\"$3.18\" \"on_sale_status\":\"SOLD_OUT\" | \"name\":\"Front DJ Booth (entry for 6 people )\" \"cost\":\"$500.00\" \"fee\":\"$35.38\" \"on_sale_status\":\"SOLD_OUT\" | \"name\":\"SKIP THE LINE  TICKETS\" \"cost\":\"$40.00\" \"fee\":\"$4.52\" \"on_sale_status\":\"SOLD_OUT\""
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/destination/events/?event_ids=2005226150395&expand=ticket_availability,event_sales_status",
+    "quote": "\"is_sold_out\": true, \"has_available_tickets\": false ... \"sales_status\": \"sold_out\", \"message\": \"Sold Out\""
+   }
+  ],
+  "remaining_uncertainty": "A new 'Skip the line' tier ($44.52 with fees) went on sale at midnight today (Dec 17) and Eventbrite already reports it sold out; a cached copy of the event page briefly showed 'on_sale', so online availability may flicker. The presale tier is named 'General Admission Before Midnight', which may mean presale tickets must arrive before midnight (not explained on the page). 21+ comes from RA (minimumAge 21) and 19hz, not Eventbrite. RA text was read from RA's public GraphQL endpoint (ra.co/graphql) because the HTML page returns 403 to scripts."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:9834329373c1",
+  "verdict": "confirmed",
+  "summary": "Posh (seller) says 9 PM-3 AM and the venue calendar says 9 PM-4 AM ('9 PM to late'); keep 3 AM, tickets on sale from $98.89, champagne toast at midnight, 21+.",
+  "changes": {
+   "midnight_confirmed": true,
+   "age": "21+",
+   "price_text": "From $98.89 incl. fees (VIP open bar; $25 early birds sold out)"
+  },
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/new-years-eve-gatsby-party",
+    "quote": "Thu, Dec 31 at 9:00 PM - 3:00 AM (PST) ... New Year's Eve Gatsby themed party Free champagne toast at midnight Laser show, high energy vibe and more ! ... Buy tickets from $98.89"
+   },
+   {
+    "url": "https://posh.vip/e/new-years-eve-gatsby-party",
+    "quote": "\"startDate\": \"2026-12-31T21:00:00-08:00\" \"endDate\": \"2027-01-01T03:00:00-08:00\""
+   },
+   {
+    "url": "https://www.sfpaname.com/calendar/-gatsby-soire-new-years-eve-",
+    "quote": "Thursday, December 31, 2026 9:00 PM Friday, January 1, 2027 4:00 AM ... 📅 Thursday, December 31 · 9 PM to late 🎧 DJ Reggie on the decks 🥂 Free champagne toast at midnight 🔞 21+ 🎟️ LIMITED VIP 🍸 Open Bar: $98 🐦 Early Bird: $25"
+   }
+  ],
+  "remaining_uncertainty": "The two official pages disagree on the end: the ticket seller (Posh) says 3:00 AM, the venue's calendar entry says 4:00 AM and its text only says '9 PM to late'. Neither is more authoritative; 3 AM (the earlier, seller-published time) is the safer value to show. Posh's ticket list is rendered client-side; the rendered page shows 'Buy tickets from $98.89', which matches the existing note that the $25 early bird is gone, but I could not see the per-tier list.",
+  "title": "New Year's Eve Gatsby Party",
+  "venue": "Paname SF"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "19hz:phonobar-boogie-nye-discoesq-on-the-rocks",
+  "verdict": "changed",
+  "summary": "A public MATO page (and 19hz) confirm Dec 31, 9:00 pm to 1:30 am at Phonobar; cover charge is still unpublished.",
+  "changes": {
+   "end": "2027-01-01T01:30",
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://ma.to/event/boogie-nye-discoesq-on-the-rocks-31-dec-2026",
+    "quote": "Boogie NYE at Phonobar When Thursday, 31 December 21:00–01:30 · America/Los_Angeles ... Boogie New Year's Eve is Phonobar's annual New Year's Eve party, featuring music by Discoesq and On the Rocks. Food and drinks will be provided by the kitchen team Om Sabor. The event runs from 9:00 pm to 1:30 am."
+   },
+   {
+    "url": "https://19hz.info/eventlisting_BayArea.php",
+    "quote": "Thu: Dec 31 (9pm-1:30am) Boogie Nye - Discoesq, On The Rocks @ Phonobar (San Francisco) disco, boogie, funk, house 21+"
+   }
+  ],
+  "remaining_uncertainty": "Cover charge is not stated anywhere public (MATO shows no price; last year's party was listed as free, which proves nothing for 2026), so price and status stay unknown. No explicit countdown/toast wording, only the 1:30 am end. MATO and 19hz both derive from the venue's Instagram post; phonobarsf.com has no event data and the event is not on RA or DICE.",
+  "reviewer_note": "End time applied; the public MATO page is added as a hand-entered row so the listing no longer opens a login-only Instagram post."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:c1b41ae2a22a",
+  "verdict": "changed",
+  "summary": "Prices confirmed ($179 adults 21+, $99 youth 5-20, under 5 free) with departures at 9:45, 9:55 and 10:00 pm from Pier 43 1/2; no return time is published and the booking widget is still open.",
+  "changes": {
+   "price_min": 179,
+   "price_max": 179,
+   "price_text": "Adults (21+) $179; youth (5-20) $99; 4 and under free",
+   "price_note": "ages 5–20 $99",
+   "midnight_confirmed": true,
+   "note": "departures 9:45, 9:55 and 10pm · return time not published"
+  },
+  "evidence": [
+   {
+    "url": "https://www.redandwhite.com/new-years-eve",
+    "quote": "Departure Date and Time December 31, 2026 9:45pm 9:55pm 10:00pm Pricing Adults (21+): $179 Youth (5-20): $99 4 and Under Free"
+   },
+   {
+    "url": "https://www.redandwhite.com/new-years-eve",
+    "quote": "At midnight, raise a glass of champagne or cider as fireworks light up the Bay."
+   },
+   {
+    "url": "https://www.redandwhite.com/new-years-eve",
+    "quote": "This cruise is in high demand, so you better snatch up those tickets ASAP! Seating is limited and unassigned ... The cruise sets off from the iconic Pier 43 1/2 at Fisherman’s Wharf"
+   },
+   {
+    "url": "https://secure.rocket-rez.com/RocketWeb2/f35c017ee066fe74/item/2/1",
+    "quote": "New Year's Eve Fireworks Cruise ... How many tickets would you like? ... Adult (21+) $179 Youth (5-20) $99 4 and Under Free ... Choose Times (booking widget embedded on the page, as rendered)"
+   }
+  ],
+  "remaining_uncertainty": "The page lists three departure times (9:45pm, 9:55pm, 10:00pm), which reads as three sailings, not boarding/departure/return; no boarding time and no return time are published. The embedded RocketRez booking widget is live and takes ticket quantities, and there is no sold-out notice, but I could not see per-departure availability without starting a checkout, so 'available' is not confirmed for each sailing. $99 is a youth fare (ages 5-20), so the adult price $179 should be the displayed minimum.",
+  "title": "San Francisco's New Year's Eve Fireworks Cruise (Red and White Fleet)",
+  "venue": "Red and White Fleet (Pier 43 1/2)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2004941294383",
+  "verdict": "changed",
+  "summary": "The Eventbrite '10 AM' should not become 10 PM: the venue's own ticket store says doors 8 PM (homepage says 9pm, with La Sonora Dinamita), ends 2 AM per Eventbrite, on sale at $35-$39.19, 21+.",
+  "changes": {
+   "start": "2026-12-31T20:00",
+   "price_min": 35,
+   "price_max": 39.19,
+   "price_text": "$35 presale at ticketsparati.com (first 400 tickets); $39.19 incl. fees on Eventbrite",
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://www.ticketsparati.com/",
+    "quote": "Fiesta de AÑO NUEVO en Roccapulco -Jueves 12-31-2026 puertas 8pm LA SONORA DINAMITA Y MAS $35.00 Add to Cart ... pre venta solo $35 los primeros 400 tickets"
+   },
+   {
+    "url": "https://www.roccapulco.com/",
+    "quote": "all events 21 plus-todo los eventos son de 21 plus ... 12-31 NYE -FIESTADE AÑO NUEVO -CON la sonora dinamita 9pm y mas party favors www.ticketsparti.com"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/gran-fiesta-de-ano-nuevo-2027-tickets-2004941294383",
+    "quote": "Thursday, December 31, 2026-Friday, January 1, 2027 • 10 AM-2 AM"
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2004941294383/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"General Admission\" \"cost\":\"$35.00\" \"fee\":\"$4.19\" \"on_sale_status\":\"AVAILABLE\""
+   }
+  ],
+  "remaining_uncertainty": "Nothing official says 10 PM. The venue's ticket store says doors 8pm ('puertas 8pm'); the venue homepage says '9pm' next to La Sonora Dinamita (probably show time). I used doors = 8 PM. The 2 AM end appears only on Eventbrite. The Eventbrite listing (organizer 'Angelo Promotions') does not name the band; I treat it as the same party because venue, date and the $35 face price match, but that link is an inference. ticketsparati.com shows $35 before any checkout fees."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2004625288200",
+  "verdict": "changed",
+  "summary": "Could not confirm it runs through midnight: Eventbrite is the only source, says 6 PM - 11:59 PM, and never mentions a countdown; tickets are on sale.",
+  "changes": {
+   "price_note": "$23 buys two tickets · single $45",
+   "note": "listing never mentions midnight or a countdown"
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/white-2027-tickets-2004625288200",
+    "quote": "Thursday, December 31 • 6 PM - 11:59 PM ... This is Episode 4. White 2027. This time we have the best DJs for the party already booked."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/white-2027-tickets-2004625288200",
+    "quote": "\"question\":\"Where the event \",\"answer\":\"This event is on for presale tickets once get a ticket we ship you the tickets and if have wristbands tickets and vip wrist bands \""
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2004625288200/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"General Admission\" \"cost\":\"$40.00\" \"fee\":\"$4.52\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"General Admission (2 for 1 deal)\" \"cost\":\"$20.00\" \"fee\":\"$3.18\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"VIP tickets\" \"cost\":\"$100.00\" \"fee\":\"$8.55\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"VIP table\" \"cost\":\"$250.00\" \"fee\":\"$18.61\" \"on_sale_status\":\"AVAILABLE\""
+   }
+  ],
+  "remaining_uncertainty": "The only published end time is 11:59 PM and the page never mentions New Year's Eve, a countdown, a toast or midnight, so there is no explicit evidence the party runs through midnight. The organizer has no other page for this event (web search found only prior years' editions). The location is given as 'Rooftop, 434 Minna Street 816', which looks like a unit number, not a named venue, and the FAQ answer about location is not informative. By the map's own rule (must run to midnight) this row cannot be confirmed as eligible.",
+  "reviewer_note": "Unresolved whether it runs through midnight (published end 11:59 PM). Kept, with the doubt shown on the page."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2005822776921",
+  "verdict": "confirmed",
+  "summary": "No check-in address exists yet: the organizer states 'no check-in venue has been assigned'; it is a self-guided 8 PM-2 AM pass, on sale from $18.81, and is not a duplicate of another listed crawl.",
+  "changes": {
+   "age": "21+",
+   "note": "self-guided pass · no check-in venue assigned yet"
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/nye-san-francisco-experience-crawl-december-31-2026-tickets-2005822776921",
+    "quote": "Final route and check-in details are pending review; no check-in venue has been assigned."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/nye-san-francisco-experience-crawl-december-31-2026-tickets-2005822776921",
+    "quote": "This is a self-guided crawl, not a hosted group tour. ... NYE participation is confirmed for the venues below. ... Next Door SF: NYE specials pending confirmation. Patriot House: NYE specials until 1:00 AM Pacific on January 1, 2027. Complimentary entry. Participating December 31 only. Irish Times: NYE specials pending confirmation. Fahy's Fog and Barrel: NYE specials pending confirmation."
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2005822776921/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"Early Bird Tickets\" \"cost\":\"$15.00\" \"fee\":\"$3.81\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"General Admission\" \"cost\":\"$25.00\" \"fee\":\"$4.47\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"Final Tier\" \"cost\":\"$50.00\" \"fee\":\"$6.12\" \"on_sale_status\":\"AVAILABLE\""
+   }
+  ],
+  "remaining_uncertainty": "The organizer (Levinson Group, 'City Party Pass') has not published a check-in venue or address; the page says none has been assigned, so the pin must stay approximate. It names four participating bars but no route. The pass 'does not guarantee free or reduced cover, priority access or entry', and there is no hosted midnight party. Not the same event as any other crawl in current-listings.tsv (different organizer and venues)."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2006827913311",
+  "verdict": "confirmed",
+  "summary": "Secret location by design: the organizer says the address 'will be texted the day of the show for ticket holders'; 9 PM-1 AM, 18+, on sale from $17.95 single ($13.95 in a group bundle).",
+  "changes": {
+   "age": "18+",
+   "price_note": "$14 needs a group bundle · single from $18",
+   "note": "address is texted to ticket holders on the day"
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/new-years-castle-rave-18-tickets-2006827913311",
+    "quote": "📍 THE SECRET CASTLE SF [location will be texted the day of the show for ticket holders] 🗓️ THURSDAY, DECEMBER 31 ⏰ 9PM TO 1AM 🔞 18+ | VALID ID REQUIRED"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-castle-rave-18-tickets-2006827913311",
+    "quote": "New Year's Castle Rave in San Francisco on December 31, 9PM–1AM. Ages 18+. Secret location sent to ticket holders on show day."
+   },
+   {
+    "url": "https://posh.vip/e/new-years-castle-rave",
+    "quote": "📍 The Castle | San Francisco, CA, USA 🗓 Thursday, December 31, 2026 ⏰ 9PM To 1AM On January 1 | Pacific Time 🔞 18+ | Valid ID Required"
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2006827913311/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"General Admission - Tier 1\" \"cost\":\"$17.95\" \"fee\":\"$0.00\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"General Admission - Tier 2\" \"cost\":\"$22.95\" \"fee\":\"$0.00\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"2 Tickets Bundle - Bring a friend & save $3/ticket\" \"cost\":\"$14.95\" \"fee\":\"$0.00\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"Group Tickets Bundle - Squad up & save $4/ticket\" \"cost\":\"$13.95\" \"fee\":\"$0.00\" \"on_sale_status\":\"AVAILABLE\""
+   }
+  ],
+  "remaining_uncertainty": "The organizer (Americaz Backyard / 'Castle Rave SF') has deliberately not published the address on Eventbrite, Posh or RA ('TBA - San Francisco'); it is texted to ticket holders on the day, so the pin must stay approximate. The $13.95 and $14.95 prices need a bundle purchase. Also sold on Posh (https://posh.vip/e/new-years-castle-rave). Not a bar crawl and not a duplicate of any listed crawl."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:6e1a9518b0da",
+  "verdict": "changed",
+  "summary": "Duplicate of 19hz:shed-a-at-pier-48-jamie-xx-w-honey-dijon-3kelves-b2b-dylan-c-greene (same AXS event 1629414 / RA 2575318); remove this manual row.",
+  "changes": {
+   "end": "2027-01-01T02:00",
+   "price_min": 151,
+   "price_max": 178,
+   "age": "21+",
+   "price_text": "$151–178 per 19hz; AXS shows the price only at checkout",
+   "price_note": "price not confirmed · shown at axs checkout",
+   "notes": "21+. Goldenvoice presents. Doors 8pm; 2am end per the promoter's RA listing. AXS GA and VIP buy buttons live (checked 2026-12-17)."
+  },
+  "evidence": [
+   {
+    "url": "https://www.axs.com/events/1629414",
+    "quote": "Thu Dec 31, 2026 - 8:00 PM Goldenvoice Presents Jamie xx Club Darc Season 2 NYE Week / with Honey Dijon, 3kelves b2b Dylan C. Greene Shed A at Pier 48, San Francisco, CA, United States | Ages: 21 & Over"
+   },
+   {
+    "url": "https://ra.co/events/2575318",
+    "quote": "Goldenvoice Presents Jamie xx Club Darc Season 2 NYE Week / with Honey Dijon, 3kelves b2b Dylan C. Greene Shed A at Pier 48"
+   }
+  ],
+  "remaining_uncertainty": "The worklist lists this id twice; the row it duplicates is 19hz:shed-a-at-pier-48-jamie-xx-w-honey-dijon-3kelves-b2b-dylan-c-greene (id taken from site/data/events.json), which carries the verified values below. This row's price ('From $161.36 per Funcheap') could not be verified on AXS.",
+  "reviewer_note": "Not removed: the pipeline now merges this row with the 19hz and RA rows into one pin, and this row carries the verified on-sale status.",
+  "title": "Club Darc: Jamie xx, Honey Dijon, 3Kelves b2b Dylan C. Greene (NYE)",
+  "venue": "Shed A at Pier 48 (Club Darc)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "19hz:shed-a-at-pier-48-jamie-xx-w-honey-dijon-3kelves-b2b-dylan-c-greene",
+  "verdict": "not_applied",
+  "summary": "Keep this row for the Jamie xx show: on sale on AXS (GA and VIP buy buttons live), doors 8 PM, 21+, end 2 AM per the promoter's RA listing; the current lowest GA price could not be read because AXS hides prices behind its checkout.",
+  "changes": {
+   "status": "available",
+   "age": "21+",
+   "title": "Club Darc: Jamie xx, Honey Dijon, 3Kelves b2b Dylan C. Greene (NYE)",
+   "venue_name": "Shed A at Pier 48 (Club Darc)"
+  },
+  "evidence": [
+   {
+    "url": "https://www.axs.com/events/1629414",
+    "quote": "Available Offers Tickets Get your tickets today! Get Tickets ... Event Dates & Times Doors Open Thu Dec 31, 2026 - 8:00 PM Shed A at Pier 48 Pier 48, San Francisco, CA, United States 94158"
+   },
+   {
+    "url": "https://www.axs.com/events/1629414",
+    "quote": "\"availability\":{\"@id\":\"https://schema.org/InStock\"} ... \"status\":\"Buy Tickets\" ... \"eventEndDatetime\":null ... \"ticketPriceLow\":\"$0.00\",\"ticketPriceHigh\":\"$0.00\""
+   },
+   {
+    "url": "https://www.axs.com/events/1629414",
+    "quote": "This event has a tiered pricing structure in the General Admission area. All General Admission tiers have the same access. Once a price level sells out it may no longer be visible or available for selection. ... Ticket prices may fluctuate, at any time, based on demand."
+   },
+   {
+    "url": "https://ra.co/events/2575318",
+    "quote": "\"startTime\":\"2026-12-31T20:00:00.000\",\"endTime\":\"2027-01-01T02:00:00.000\" ... \"minimumAge\":21 ... \"promoters\":[{\"name\":\"Goldenvoice Bay Area\"}]"
+   },
+   {
+    "url": "https://www.clubdarc.com/venue-info",
+    "quote": "Please check back closer to the first event for show times. ... This venue is 21+."
+   }
+  ],
+  "remaining_uncertainty": "Current lowest GA price NOT verified: the AXS event page publishes no prices (its price fields are $0.00 placeholders) and the AXS checkout is behind a bot check ('Just a moment while we verify you are a real fan'). The existing figures ($151-178 from 19hz, $161.36 from Funcheap) are third-party and unconfirmed, and AXS says prices fluctuate with demand. End time: AXS publishes none and clubdarc.com says show times are not posted; 2:00 AM comes only from the Goldenvoice Bay Area listing on RA (already on this row; read via ra.co/graphql because the RA page returns 403 to scripts). This id is not in the worklist (the manual id appears twice there); I took it from site/data/events.json.",
+  "reviewer_note": "Covered by the hand-entered row it now merges with."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2004690603560",
+  "verdict": "confirmed",
+  "summary": "Check-in is at 'The European Bar & Lounge' 7-10 PM but the organizer lists its address as TBA; the only published address is the 11 PM-2 AM countdown venue, The Rumpus Room at 10 6th St; on sale, not a duplicate of another crawl.",
+  "changes": {
+   "age": "21+",
+   "midnight_confirmed": true,
+   "price_note": "$23 each needs 2+ tickets · single $28",
+   "note": "check-in 7–10pm at the european bar & lounge, address tba · countdown at the rumpus room, 10 6th st"
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.ca/e/san-francisco-new-years-eve-bar-crawl-2027-nye-party-countdown-crawl-tickets-2004690603560",
+    "quote": "WRISTBAND VENUE: The European Bar & Lounge 🕒 7:00 PM – 10:00 PM 📍 TBA ... MIDDLE STOPS: Persona 🕒 9:00 PM – 11:00 PM 📍 TBA ... FINAL VENUE: The Rumpus Room 🕒 11:00 PM – 2:00 AM 📍 10 6th St, San Francisco, CA 94103, USA Details: This is the final stop! Everyone meets here from 11:00 PM for the final party and the countdown to 2027."
+   },
+   {
+    "url": "https://www.eventbrite.ca/e/san-francisco-new-years-eve-bar-crawl-2027-nye-party-countdown-crawl-tickets-2004690603560",
+    "quote": "You must start at The European Bar & Lounge to collect your wristband; it is required for entry everywhere else and is not available after 10:00 PM."
+   },
+   {
+    "url": "https://thecountdowncrawl.com/map/thecountdowncrawl/san-francisco",
+    "quote": "\"stops\":[{\"num\":1,\"type\":\"final\",\"venue\":\"The Rumpus Room\",\"listName\":\"The Rumpus Room\",\"address\":\"10 6th St, San Francisco, CA 94103, USA\",\"lat\":37.7818221,\"lng\":-122.41000749999999,\"startAt\":\"2026-12-31T23:00:00-08:00\",\"endAt\":\"2027-01-01T02:00:00-08:00\""
+   },
+   {
+    "url": "https://thecountdowncrawl.com/san-francisco-new-years-eve-bar-crawl/",
+    "quote": "Where does it start? At the wristband venue in San Francisco, from 7:00 PM to 10:00 PM. We email the name and address to everyone with a ticket before the night."
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2004690603560/ticket_classes/for_sale/",
+    "quote": "JSON field values per ticket class: \"name\":\"Tier 2 | $25\" \"cost\":\"$25.00\" \"fee\":\"$3.45\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"Group Discount (Min 2 order) | $25\" \"cost\":\"$25.00\" \"fee\":\"$3.45\" \"on_sale_status\":\"UNAVAILABLE\" | \"name\":\"Group Tier 2 (Min 2 order) | $20\" \"cost\":\"$20.00\" \"fee\":\"$3.11\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"VIP Ticket | $60\" \"cost\":\"$60.00\" \"fee\":\"$5.75\" \"on_sale_status\":\"AVAILABLE\" | \"name\":\"Ultra VIP | $90\" \"cost\":\"$90.00\" \"fee\":\"$7.73\" \"on_sale_status\":\"AVAILABLE\""
+   }
+  ],
+  "remaining_uncertainty": "The organizer names the check-in venue (The European Bar & Lounge, wristbands 7-10 PM) but explicitly lists its address as 'TBA', and its live map carries only the final venue, so there is no organizer-published check-in address and I did not add one. The only organizer-published address is the midnight venue: The Rumpus Room, 10 6th St, San Francisco, CA 94103 (lat 37.7818221, lng -122.4100075), 11 PM-2 AM. For reference only, a bar called 'The European' sits inside the Warwick San Francisco hotel at 490 Geary Street per the hotel's site; the organizer has not said that is the venue. Not the same event as any other crawl in current-listings.tsv: the other SF crawls are run by Pubcrawls.com/VIPnightlife (Comet Club), BARCRAWLERZ (The Boardroom), Nasstive Entertainment (The Devil's Acre) and Levinson Group; the Oakland 'Countdown Crawl' is the same organizer's separate Oakland event."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "eventbrite:2003320597836",
+  "verdict": "changed",
+  "summary": "The party runs past midnight: the organizer's agenda lists a midnight Champagne toast and 'dancing until 1:00 AM', so the end should be 1:00 AM; it is sold out.",
+  "changes": {
+   "end": "2027-01-01T01:00",
+   "midnight_confirmed": true,
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/midnight-at-the-mark-100-years-above-san-francisco-nye-2026-tickets-2003320597836",
+    "quote": "{\"title\":\" Welcome 2027!\",\"startTime\":\"00:00\",\"endTime\":\"\",\"description\":\"Celebrate with a Piper-Heidsieck Champagne toast, festive party favors and dancing until 1:00 AM.\\n\"}"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/midnight-at-the-mark-100-years-above-san-francisco-nye-2026-tickets-2003320597836",
+    "quote": "Thursday, December 31 • Starts at 8:30 PM ... Midnight Champagne Toast – Welcome 2027 with Piper-Heidsieck Champagne. Late-Night Indulgences – Savory refreshments, desserts and coffee."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/midnight-at-the-mark-100-years-above-san-francisco-nye-2026-tickets-2003320597836",
+    "quote": "\"salesStatus\":{\"salesStatus\":\"sales_ended\",\"startSalesDate\":null,\"messageCode\":\"tickets_sold_out\",\"messageType\":\"canonical\",\"message\":\"Sold Out\"}"
+   }
+  ],
+  "remaining_uncertainty": "The 11:30 PM end is only Eventbrite's API field; the page itself shows 'Starts at 8:30 PM' and the agenda runs to 1:00 AM. Sold out is confirmed (sales ended Dec 16; Premium tables SOLD_OUT, Classic seating UNAVAILABLE); no waitlist or door-sale statement. Title says 'NYE 2026' but the date is Dec 31, 2026 and the text welcomes 2027."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:629f3a92af2e",
+  "verdict": "changed",
+  "summary": "Venue's own page confirms doors 8 PM, music 9 PM to 1 AM on Dec 31 2026 with a champagne toast; $20 advance / $25 door via the theater's Veezi ticketing.",
+  "changes": {
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T01:00",
+   "price_min": 20,
+   "price_max": 25,
+   "price_text": "$20 advance (no booking fee shown) / $25 at the door",
+   "is_free": false,
+   "status": "available",
+   "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
+   "midnight_confirmed": true
+  },
+  "evidence": [
+   {
+    "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
+    "quote": "LIVE MUSIC: Dead Set 805 (NYE Party!) ~ Doors at 8:00 PM & Music at 9:00 PM"
+   },
+   {
+    "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
+    "quote": "Thursday, December 31, 2026 9:00 PM ... Friday, January 1, 2027 1:00 AM"
+   },
+   {
+    "url": "https://www.4-star-movies.com/calendar-of-events/live-music-dead-set-805-nye",
+    "quote": "Champagne toast included with the ticket!"
+   },
+   {
+    "url": "https://ticketing.uswest.veezi.com/purchase/20596?siteToken=d2atbcege5knqsavntt91g1250",
+    "quote": "Date Thursday, December 31 Time 9:00 PM (240 minutes) ... (NYE Party with Champagne Toast) 8:00 PM Doors 9:00 PM Music $20 ADV / $25 DOOR"
+   },
+   {
+    "url": "https://ticketing.uswest.veezi.com/purchase/20596?siteToken=d2atbcege5knqsavntt91g1250",
+    "quote": "$20 - Adv $20.00 ... Booking fee 0.00"
+   }
+  ],
+  "remaining_uncertainty": "The venue page says a champagne toast is included but does not say 'midnight' in so many words; the midnight flag rests on the published 1:00 AM end. Availability is read from the Veezi purchase page showing a selectable $20 advance ticket (no sold-out flag); remaining quantity is not shown. No age limit is published.",
+  "title": "Deadset 805's New Years Eve Extravaganza",
+  "venue": "4 Star Theatre"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "ra:2603631",
+  "verdict": "changed",
+  "summary": "RA confirms Dec 31 2026, 9 PM to 1:30 AM, 21+, not ticketed on RA; no price or door policy is published anywhere I could read.",
+  "changes": {
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://ra.co/events/2603631",
+    "quote": "RA event record (ra.co/graphql, event 2603631): \"startTime\":\"2026-12-31T21:00:00.000\",\"endTime\":\"2027-01-01T01:30:00.000\",\"cost\":\"\",\"minimumAge\":21,\"isTicketed\":false ... \"tickets\":[]"
+   }
+  ],
+  "remaining_uncertainty": "RA lists no cost and no tickets (isTicketed=false, cost blank), so the price and whether there is a door cover are not published there. barparttime.com has no events page (shop/radio/wine club only) and the linked Instagram post needs a login. Price and availability remain unknown; it is probably a walk-in bar night but nothing official says so."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:ec7f28fe609d",
+  "verdict": "changed",
+  "summary": "Venue page confirms Dec 31 2026, doors 7 PM / show 8 PM, 18+, and 'Sold Out!'; nothing official says the show runs to midnight.",
+  "changes": {
+   "start": "2026-12-31T19:00",
+   "url": "https://billgrahamcivic.com/events/illenium-261231",
+   "source": "venue site",
+   "age": "18+",
+   "price_min": null,
+   "price_max": null,
+   "price_text": "Sold out; resale only",
+   "notes": "Venue page says Sold Out (checked 2026-12-17). Doors 7pm, show 8pm. No end time or countdown is published."
+  },
+  "evidence": [
+   {
+    "url": "https://billgrahamcivic.com/events/illenium-261231",
+    "quote": "Three Nights! New Year's Eve! ILLENIUM Daniel Allan Benda Thursday, December 31, 2026 Doors: 7:00 pm | Show: 8:00 pm Sold Out! This event is 18 and over."
+   },
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_KjPaQe2/illenium-18",
+    "quote": "VIP Ticket Includes: preferred viewing, exclusive VIP bar and New Year's Champagne Toast for those 21 and over."
+   }
+  ],
+  "remaining_uncertainty": "MIDNIGHT UNRESOLVED: no end time, curfew or countdown is published by the venue, Live Nation or in search results. The only hint is the VIP 'New Year's Champagne Toast', which does not state a time. Sold out is confirmed on the venue's own page; the $211 in the listing is a resale price, not a primary price (no primary tickets are purchasable).",
+  "title": "ILLENIUM (18+) — New Year's Eve",
+  "venue": "Bill Graham Civic Auditorium"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:d34ec20cff61",
+  "verdict": "changed",
+  "summary": "Still on sale at $103.35 all-in; doors are 8 PM (show 9 PM) and the ticket includes the midnight balloon drop and champagne, but no end time is posted.",
+  "changes": {
+   "start": "2026-12-31T20:00",
+   "midnight_confirmed": true,
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-club-tickets/14386334",
+    "quote": "Thu, 31 Dec, 9:00 PM PST Doors open 8:00 PM PST"
+   },
+   {
+    "url": "https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-club-tickets/14386334",
+    "quote": "Ticket price includes traditional midnight balloon drop, hats, party favors, and a complimentary glass of champagne!"
+   },
+   {
+    "url": "https://www.ticketweb.com/event/new-years-eve-with-tainted-bimbos-365-club-tickets/14386334",
+    "quote": "\"availability\": \"http://schema.org/InStock\" ... \"price\": \"103.35\""
+   },
+   {
+    "url": "https://bimbos365club.com/",
+    "quote": "New Year's Eve with Tainted Love with Harold Ray and East Side Dynamite , DJ Omar Doors: 8:00 pm / Show: 9:00 pm 21 and up Buy Tickets"
+   }
+  ],
+  "remaining_uncertainty": "No end time is published (TicketWeb endDate is null). Price unchanged: $95 face, $103.35 with fees, in stock.",
+  "title": "New Year's Eve with Tainted Love",
+  "venue": "Bimbo's 365 Club"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:5b1475ddefff",
+  "verdict": "changed",
+  "summary": "Ritz-Carlton's holiday page confirms a DJ from 11 PM to 1 AM with a midnight balloon drop at Bruma on Dec 31 2026; no price or booking status is published.",
+  "changes": {
+   "end": "2027-01-01T01:00",
+   "midnight_confirmed": true
+  },
+  "evidence": [
+   {
+    "url": "https://www.ritzcarlton.com/en/hotels/sforz-the-ritz-carlton-san-francisco/experiences/holidays/",
+    "quote": "New Year’s Eve at Bruma Welcome in 2027 at Bruma, the Nob Hill landmark hotel’s new lavish cocktail lounge. Imbibe in a cocktail menu inspired by San Francisco alongside Modern California cuisine. Thursday, December 31, 2026. Featuring a DJ from 11 p.m. to 1 a.m. and balloon drop at midnight."
+   }
+  ],
+  "remaining_uncertainty": "No price, cover or minimum spend is published on the hotel page, and nothing says whether reservations are required or still open, so price and status stay unknown. 11 PM is when the DJ starts; the lounge's opening time that evening is not stated. The hotel holiday page is the only official page; there is no event-specific URL.",
+  "title": "New Year's Eve Countdown at Bruma (The Ritz-Carlton, San Francisco)",
+  "venue": "Bruma at The Ritz-Carlton, San Francisco"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:824b9bf894fc",
+  "verdict": "changed",
+  "summary": "10 PM late show on Dec 31 2026 with bottomless prosecco and a midnight countdown is confirmed by the venue's press release; price and remaining seats could not be read from the box office.",
+  "changes": {
+   "title": "Dear San Francisco: New Year's Eve Late Show (prosecco + midnight countdown)",
+   "midnight_confirmed": true,
+   "notes": "Late NYE show of the 7 Fingers acrobatic show with bottomless prosecco and a midnight countdown, per the venue's press release. Early 5pm show also offered (ends before midnight). Price and remaining seats not readable from the box office."
+  },
+  "evidence": [
+   {
+    "url": "https://www.clubfugazisf.com/",
+    "quote": "December 31 | Two Spectacular New Year’s Eve Performances ... EXPLORE NEW YEAR'S EVE TICKETS"
+   },
+   {
+    "url": "https://www.broadwayworld.com/san-francisco/article/Club-Fugazi-To-Present-DEAR-SAN-FRANCISCO-HOME-FOR-THE-HOLIDAYS-and-New-Years-Eve-Performances-20260723",
+    "quote": "Club Fugazi will present two special New Year's Eve performances of Dear San Francisco on Thursday, December 31, 2026 at 5 p.m. and 10 p.m. Guests at the 10 p.m. show will be treated to bottomless prosecco and a countdown celebration with special guests at the stroke of midnight."
+   },
+   {
+    "url": "https://www.todaytix.com/sf-bay-area/shows/26983-new-years-eve-with-dear-san-francisco",
+    "quote": "Tickets for the 10 pm show include bottomless Prosecco."
+   }
+  ],
+  "remaining_uncertainty": "PRICE AND AVAILABILITY NOT RETRIEVED: the box-office page is a date-picker that only rendered today's performance (it blocks plain fetches and needs clicks to reach Dec 31), so the NYE late-show price and whether seats remain are unverified; the existing 'available' status is unconfirmed. No end time is published. The guest names (Lady Camden, Don Reed, Jay Alexander) and the 'ball drop' wording were not found on any page I could read; the venue's press release says only 'special guests'.",
+  "reviewer_note": "Guest names in the old title were not found on any official page, so they are dropped.",
+  "title": "Dear San Francisco: New Year's Eve Late Show w/ Lady Camden, Don Reed & Jay Alexander (unlimited prosecco + midnight ball drop)",
+  "venue": "Club Fugazi"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:0b58449c8edb",
+  "verdict": "changed",
+  "summary": "10 PM countdown show (doors 9 PM) with a midnight toast is confirmed for Dec 31 2026, 18+, two-drink minimum; ticket price and remaining inventory could not be read from Ticketmaster.",
+  "changes": {
+   "start": "2026-12-31T21:00",
+   "midnight_confirmed": true,
+   "age": "18+"
+  },
+  "evidence": [
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_483KaZl/comedy-countdown-new-year-s-eve-countdown-show",
+    "quote": "Comedy Countdown - New Year's Eve Countdown Show Thursday, December 31, 2026 at 10:00 PM PST Cobb's Comedy Club, San Francisco, CA"
+   },
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_483KaZl/comedy-countdown-new-year-s-eve-countdown-show",
+    "quote": "This show includes a midnight toast. With Lance Woods, Lachlan Patterson, Orion Levine, Ruby Setnik, Taylor Williamson, Chris Estrada and hosted by Maryam Moosavi. Doors open one hour before show time. This show is 18 & over with valid, government-issued photo ID. There is a two beverage minimum per person."
+   },
+   {
+    "url": "https://www.cobbscomedy.com/shows",
+    "quote": "Comedy Countdown - New Year's Eve Countdown Show Thu Dec 31, 2026 Buy Tickets ... 10:00PM"
+   }
+  ],
+  "remaining_uncertainty": "PRICE NOT RETRIEVED: Ticketmaster blocks every fetch method available here and neither Live Nation nor cobbscomedy.com shows prices. Availability is not confirmed at the seller: the venue calendar shows a plain 'Buy Tickets' link with no sold-out label and Live Nation's feed says status 'onsale', but that feed also says 'onsale' for the sold-out Illenium show, so status stays unknown. The 9 PM start is derived from 'Doors open one hour before show time' (show is 10 PM). No end time is published. Note the two-drink minimum on top of the ticket.",
+  "title": "Comedy Countdown - New Year's Eve Countdown Show (incl. midnight toast)",
+  "venue": "Cobb's Comedy Club"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:627fab3fdd97",
+  "verdict": "changed",
+  "summary": "Ticket page publishes a 2:00 AM end; $18 early-bird tickets ($24.57 with fees) are still on sale, 18+.",
+  "changes": {
+   "end": "2027-01-01T02:00",
+   "price_text": "$18 early bird ($24.57 with fees) | $20 ADV 1 ($27.06 with fees) | $25 ADV 2 | $27 day of show",
+   "age": "18+"
+  },
+  "evidence": [
+   {
+    "url": "https://wl.seetickets.us/event/gasolina-reggaeton-party/713412?afflky=GreatAmericanMusicHall",
+    "quote": "\"startDate\" : \"2026-12-31T21:00\", \"endDate\" : \"2027-01-01T02:00\""
+   },
+   {
+    "url": "https://wl.seetickets.us/event/gasolina-reggaeton-party/713412?afflky=GreatAmericanMusicHall",
+    "quote": "EARLY BIRD: GENERAL ADMISSION (18+) $24.57 ( $18.00 face value + $6.57 service fee )"
+   },
+   {
+    "url": "https://wl.seetickets.us/event/gasolina-reggaeton-party/713412?afflky=GreatAmericanMusicHall",
+    "quote": "On sale NOW ! $18 Early Bird | $20 ADV 1 | $25 ADV 2 | $27 Day of Show Doors 9 pm | Show 9 pm 18+"
+   },
+   {
+    "url": "https://gamh.com/calendar/",
+    "quote": "Gasolina Reggaetón Party Thu Dec 31 Event Doortime: 9:00PM / Event Showtime: 9:00PM at Great American Music Hall 18+ , $18.00-$27.00"
+   }
+  ],
+  "remaining_uncertainty": "The page has no countdown/toast wording; running past midnight rests on the ticket page's published end of 2:00 AM (structured data). The www.eventim.us link in the listing blocks scripted fetches; the venue's own calendar links to the wl.seetickets.us URL above, which shows the same event.",
+  "title": "Gasolina Reggaeton Party NYE",
+  "venue": "Great American Music Hall"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:ce21054767cc",
+  "verdict": "remove",
+  "summary": "Could not verify: the Tock link no longer shows a New Year's Eve event and the restaurant's site does not mention one, so there is no official time, price or availability.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.exploretock.com/joujousf/event/622359/celebrate-the-new-year-in-never-neverland",
+    "quote": "Page renders only the restaurant's general Tock listing. Experiences shown: 'JouJou Dinner Reservation Summer & Fall 2026', 'Wine Room Reservation', 'Christmas Eve Dinner' ... 'If you are interested in events, or any specific reservation requests, please feel free to email us at ouioui@joujousf.com.'"
+   }
+  ],
+  "remaining_uncertainty": "NOTHING OFFICIAL CONFIRMS THIS EVENT RIGHT NOW. The Tock event URL (rendered in a browser engine) shows no New Year's Eve event, title, time or price, and a Tock search for Dec 31 2026 returns the ordinary time picker (4:00-10:00 PM) with no NYE offering. joujousf.com has no events page and no mention of New Year's Eve; Instagram needs a login. So start time, end time, price, midnight and availability are all unverified; the only source remains the Modern Luxury mention in the listing notes. It may be sold out, unlisted or withdrawn - I could not tell which.",
+  "reviewer_note": "Held off the map: the Tock link no longer shows a New Year's Eve event and nothing official confirms it.",
+  "title": "Celebrate the New Year in Never Neverland at JouJou",
+  "venue": "JouJou"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:0ce9a05c79e7",
+  "verdict": "changed",
+  "summary": "Dice lists 9 PM to 2 AM, on sale from $27.20, with a midnight balloon drop and champagne toast.",
+  "changes": {
+   "end": "2027-01-01T02:00"
+  },
+  "evidence": [
+   {
+    "url": "https://dice.fm/event/693b87-new-years-eve-w-global-p-31st-dec-kilowatt-san-francisco-tickets",
+    "quote": "\"startDate\":\"2026-12-31T21:00:00-08:00\",\"endDate\":\"2027-01-01T02:00:00-08:00\""
+   },
+   {
+    "url": "https://dice.fm/event/693b87-new-years-eve-w-global-p-31st-dec-kilowatt-san-francisco-tickets",
+    "quote": "2- Floor Dance Party! Balloon Drop at Midnight w/ Free Champagne Toast! ... TICKETS AVAILABLE AT DOOR!"
+   },
+   {
+    "url": "https://dice.fm/event/693b87-new-years-eve-w-global-p-31st-dec-kilowatt-san-francisco-tickets",
+    "quote": "\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"lowPrice\":\"27.20\",\"highPrice\":\"27.20\"} ... \"status\":\"on-sale\""
+   }
+  ],
+  "remaining_uncertainty": "Dice does not show the face/fee split or an age limit in its page data (the 21+ note is from the earlier listing). Door price is not published.",
+  "title": "New Year's Eve w/ Global P (DJs Baysik, Guapi, ColdSF, Sopeezy)",
+  "venue": "Kilowatt"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:486a30eecb62",
+  "verdict": "changed",
+  "summary": "Venue calendar lists two separately priced sets on Dec 31 2026 ($48-$142): 9:15-10:15 PM and 11:00-11:59 PM, with no stated midnight toast.",
+  "changes": {
+   "title": "Tony Lindsay NYE! (11pm set)",
+   "start": "2026-12-31T23:00",
+   "end": "2026-12-31T23:59",
+   "price_min": 48,
+   "price_max": 142,
+   "price_text": "$48–$142 per set (venue calendar)",
+   "is_free": false,
+   "url": "https://mrtipplessf.com/calendar/tony-lindsay-nye-3/2026-12-31/2/",
+   "note": "last set is listed 11–11:59pm · no toast mentioned",
+   "notes": "Jazz bar; Tony Lindsay (vocals). Two separately ticketed sets: 9:15–10:15pm and 11:00–11:59pm. Only the 11pm set is listed here."
+  },
+  "evidence": [
+   {
+    "url": "https://mrtipplessf.com/calendar/",
+    "quote": "Tony Lindsay NYE! ... 9:15 pm to 10:15 pm ... $48 – $142 ... 11:00 pm to 11:59 pm ... $48 – $142"
+   },
+   {
+    "url": "https://mrtipplessf.com/calendar/tony-lindsay-nye-3/2026-12-31/2/",
+    "quote": "Tony Lindsay NYE! Date: December 31 11:00 pm - 11:59 pm Cost: $48 – $142"
+   },
+   {
+    "url": "https://mrtipplessf.com/calendar/tony-lindsay-nye-3/2026-12-31/1/",
+    "quote": "Tony Lindsay NYE! December 31 9:15 pm - 10:15 pm $48 – $142 ... Tickets: http://www.opentable.com/restaurant/profile/260827/reserve?restref=260827&datetime=2026-12-31T22:00&covers=2"
+   }
+  ],
+  "remaining_uncertainty": "MIDNIGHT UNRESOLVED: the venue publishes the last set as 11:00 pm - 11:59 pm and mentions no toast or countdown, so by the letter it ends one minute before midnight; whether the room stays open past 12 is not stated. Decide whether an 11:59 PM published end meets the midnight rule. The two sets are ticketed separately (set 1: 9:15-10:15 PM at the /1/ URL; set 2 at the /2/ URL given here). Availability not confirmed: OpenTable did not respond. Quotes were read through a page-fetch tool because the site would not answer direct requests, so punctuation may differ slightly from the page.",
+  "title": "Tony Lindsay NYE!",
+  "venue": "Mr. Tipple's Recording Studio"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:cb4363e1ebc6",
+  "verdict": "changed",
+  "summary": "The current link points at the 7 PM early show; the 9:30 PM Countdown Show (doors 9 PM, midnight toast, 18+) has its own Ticketmaster page and is not marked sold out by the venue; price not readable.",
+  "changes": {
+   "start": "2026-12-31T21:00",
+   "title": "Greg Proops: New Year's Eve Countdown Show",
+   "url": "https://www.ticketmaster.com/greg-proops-new-years-eve-countdown-san-francisco-california-12-31-2026/event/1C006525DFCF4A97",
+   "midnight_confirmed": true,
+   "age": "18+",
+   "notes": "9:30pm Countdown Show (doors 9pm) with a midnight toast. The venue calendar does not mark it sold out; price and availability could not be read from Ticketmaster."
+  },
+  "evidence": [
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_39LSVn9/greg-proops-new-year-s-eve-countdown-show",
+    "quote": "Greg Proops: New Year's Eve Countdown Show Thursday, December 31, 2026 at 9:30 PM PST Punch Line Comedy Club San Francisco, San Francisco, CA"
+   },
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_39LSVn9/greg-proops-new-year-s-eve-countdown-show",
+    "quote": "Featuring Dhaya Lakshminarayanan, hosted by Carla Clay. This show includes a midnight toast. Doors open 30 minutes before the show. This show is 18 & over with valid, government-issued photo ID. There is a two beverage minimum per person."
+   },
+   {
+    "url": "https://www.punchlinecomedyclub.com/shows",
+    "quote": "Greg Proops: New Year's Eve Countdown Show Thu Dec 31, 2026 Buy Tickets ... 9:30PM"
+   },
+   {
+    "url": "https://www.punchlinecomedyclub.com/shows",
+    "quote": "Emily Catalano - SOLD OUT Thu Dec 17, 2026"
+   }
+  ],
+  "remaining_uncertainty": "PRICE NOT RETRIEVED: Ticketmaster blocks every fetch method available here. 'available' is inferred from the venue's own calendar, which appends '- SOLD OUT' to sold-out shows (e.g. Emily Catalano) and lists this show with a plain 'Buy Tickets' link; it was not confirmed inside Ticketmaster. The 9 PM start is derived from 'Doors open 30 minutes before the show' (show is 9:30 PM). No end time is published. The listing's current link is the separate 7 PM show (event 1C006525DFCA4A85), which has no midnight toast - the URL above is the 9:30 PM countdown show. Two-drink minimum applies.",
+  "reviewer_note": "Status left unknown: on-sale was inferred from the venue calendar, not confirmed at the seller.",
+  "title": "Greg Proops: New Year's Eve Show (7pm show & 9:30pm Countdown show)",
+  "venue": "Punch Line San Francisco"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:423d45ce6b60",
+  "verdict": "changed",
+  "summary": "Runs 9 PM to 1:30 AM with a balloon drop and free champagne at midnight; $10.01 presale ($15.36 with fees) is still purchasable, 21+.",
+  "changes": {
+   "end": "2027-01-01T01:30",
+   "midnight_confirmed": true,
+   "age": "21+",
+   "price_text": "$10.01 presale ($15.36 with fees) / $14.99 advance ($20.55 with fees) / $25 at door"
+  },
+  "evidence": [
+   {
+    "url": "https://wl.seetickets.us/event/new-years-eve-ball/713518?afflky=RickshawStop",
+    "quote": "\"startDate\" : \"2026-12-31T21:00\", \"endDate\" : \"2027-01-01T01:30\""
+   },
+   {
+    "url": "https://wl.seetickets.us/event/new-years-eve-ball/713518?afflky=RickshawStop",
+    "quote": "There'll be a balloon drop and free champagne at midnight!"
+   },
+   {
+    "url": "https://wl.seetickets.us/event/new-years-eve-ball/713518?afflky=RickshawStop",
+    "quote": "Presale (21+) $15.36 ( $10.01 face value + $5.35 service fee )"
+   },
+   {
+    "url": "https://wl.seetickets.us/event/new-years-eve-ball/713518?afflky=RickshawStop",
+    "quote": "Doors 9pm Tickets $10.01 presale / $14.99 regular adv / $25 at door 21+"
+   }
+  ],
+  "remaining_uncertainty": "rickshawstop.com itself blocks scripted fetches; the ticket page is the venue's white-label page and shows both Presale and Advance tiers selectable.",
+  "title": "New Year's Eve Ball (Klub Nocturno)",
+  "venue": "Rickshaw Stop"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:2c37fe1a156d",
+  "verdict": "confirmed",
+  "summary": "SFJAZZ still sells the 10:30 PM show at $50-$140 and confirms the SF countdown and balloon drop at that show; no end time is posted.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.sfjazz.org/tickets/productions/26-27/cimafunk-new-years-celebration/",
+    "quote": "THU, DEC 31 10:30 PM $50.00 - $140.00 Dance Floor Buy Tickets"
+   },
+   {
+    "url": "https://www.sfjazz.org/tickets/productions/26-27/cimafunk-new-years-celebration/",
+    "quote": "These New Year’s Eve concerts feature complimentary sparkling wine, party favors, an open dance floor, countdowns in NYC and SF, a massive balloon drop at the 10:30pm show only, and much more!"
+   }
+  ],
+  "remaining_uncertainty": "No end time or running time is published. The page shows a $50-$140 range and an active Buy Tickets button for the 10:30 PM show; the cheapest seat actually left in the seat map was not checked (seat picker needs a browser session).",
+  "title": "Cimafunk — New Year's Celebration (10:30pm show)",
+  "venue": "SFJAZZ Center"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:21640af0d763",
+  "verdict": "changed",
+  "summary": "Ticket page publishes a 12:30 AM end and a balloon drop at midnight; $55 advance ($70.79 with fees) is on sale, all ages.",
+  "changes": {
+   "end": "2027-01-01T00:30",
+   "midnight_confirmed": true
+  },
+  "evidence": [
+   {
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "quote": "\"startDate\" : \"2026-12-31T21:00\", \"endDate\" : \"2027-01-01T00:30\""
+   },
+   {
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "quote": "***BALLOON DROP AT MIDNIGHT!***"
+   },
+   {
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "quote": "Doors: 8:00PM | Show: 9:00PM"
+   },
+   {
+    "url": "https://wl.seetickets.us/event/the-lemon-twigs/707220?afflky=TheChapel",
+    "quote": "General Admission / Standing Room Only (All Ages) $70.79 ( $55.00 face value + $15.79 service fee )"
+   },
+   {
+    "url": "https://thechapelsf.com/music/",
+    "quote": "The Lemon Twigs Thu Dec 31 ... Doors at 8:00PM / Show at 9:00PM at The Chapel All Ages , $55.00-$65.00"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "The Lemon Twigs (NYE) w/ Tchotchke, Candle, DJ Matt Stout",
+  "venue": "The Chapel"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:4cf737c01788",
+  "verdict": "changed",
+  "summary": "Doors 8 PM / show 9 PM on Dec 31 2026 confirmed; price, remaining tickets and whether it runs to midnight are not published anywhere I could read.",
+  "changes": {
+   "start": "2026-12-31T20:00"
+  },
+  "evidence": [
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_4BOmDw5/the-return-of-jackie-and-judy-new-year-s-eve-san-francisco",
+    "quote": "The Return of Jackie and Judy - New Year's Eve San Francisco Thursday, December 31, 2026 at 9:00 PM PST The Fillmore, San Francisco, CA"
+   },
+   {
+    "url": "https://www.livenation.com/event/G5vYZ_4BOmDw5/the-return-of-jackie-and-judy-new-year-s-eve-san-francisco",
+    "quote": "OPEN DANCE FLOOR / STANDING ROOM ONLY Doors 8:00pm / Show 9:00pm"
+   },
+   {
+    "url": "https://www.thefillmore.com/shows",
+    "quote": "The Return of Jackie and Judy - New Year's Eve San Francisco Thu Dec 31, 2026 Buy Tickets"
+   }
+  ],
+  "remaining_uncertainty": "MIDNIGHT UNRESOLVED: beyond 'New Year's Eve' in the title, no end time, countdown, toast or balloon drop is published by The Fillmore or Live Nation (support acts listed: Street Eaters, Nicole Aimee Schreiber). PRICE NOT RETRIEVED and availability not confirmed: Ticketmaster blocks every fetch method available here; the venue calendar shows a 'Buy Tickets' link with no sold-out label and Live Nation's feed says 'onsale', which is not proof of inventory. No age limit is published on the pages I could read. Official pages do not name Sleater-Kinney or Fred Armisen.",
+  "title": "The Return of Jackie and Judy (Sleater-Kinney & Fred Armisen) - New Year's Eve San Francisco",
+  "venue": "The Fillmore"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:85cd236283ce",
+  "verdict": "changed",
+  "summary": "Dice lists doors 8 PM to 1 AM, on sale at $17, with free champagne at midnight, 21+.",
+  "changes": {
+   "end": "2027-01-01T01:00",
+   "price_text": "$17 on Dice (event description says $15)"
+  },
+  "evidence": [
+   {
+    "url": "https://dice.fm/event/992y9d-its-a-kumbia-dark-new-years-eve-show-dance-party-31st-dec-the-knockout-san-francisco-tickets",
+    "quote": "\"startDate\":\"2026-12-31T20:00:00-08:00\",\"endDate\":\"2027-01-01T01:00:00-08:00\""
+   },
+   {
+    "url": "https://dice.fm/event/992y9d-its-a-kumbia-dark-new-years-eve-show-dance-party-31st-dec-the-knockout-san-francisco-tickets",
+    "quote": "FREE CHAMPAGNE AT THE STROKE OF MIDNIGHT!! • DOORS 8PM • SHOW 9PM TO CLOSE •$15 • 21+"
+   },
+   {
+    "url": "https://dice.fm/event/992y9d-its-a-kumbia-dark-new-years-eve-show-dance-party-31st-dec-the-knockout-san-francisco-tickets",
+    "quote": "\"offers\":{\"@type\":\"AggregateOffer\",\"priceCurrency\":\"USD\",\"lowPrice\":\"17.00\",\"highPrice\":\"17.00\"} ... \"status\":\"on-sale\""
+   }
+  ],
+  "remaining_uncertainty": "The description says '$15' while Dice charges $17; the $15 is presumably the face or door price but the page does not say which. Dice's 1:00 AM end sits beside the description's '9PM to close'.",
+  "title": "It's A Kumbia Dark New Years Eve Show & Dance Party!!",
+  "venue": "The Knockout"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:302ade856b29",
+  "verdict": "remove",
+  "summary": "Not a New Year's Eve event: the ticket page dates this show Wednesday, January 6, 2027 (8:15-10:30 PM); the Dec 31 date was misread from the venue calendar.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EjLBVMA3",
+    "quote": "Lucy London & Ernest Tom + Lucas Lawson - San Francisco ... Singer-Songwriter/Blues/Folk | Wednesday, January 6th, 2027 | Doors 7:30pm"
+   },
+   {
+    "url": "https://thelostchurch.my.salesforce-sites.com/ticket#/instances/a0FUh00000EjLBVMA3",
+    "quote": "Doors at 7:30pm. Show from 8:15-10:30pm with one intermission"
+   },
+   {
+    "url": "https://thelostchurch.org/",
+    "quote": "The Setup – San Francisco Read More Buy Ticket Dec 31 2026 Lucy London & Ernest Tom + Lucas Lawson – San Francisco Read More Buy Ticket Jan 06 2027"
+   }
+  ],
+  "remaining_uncertainty": "On the Lost Church home page each date block follows its event title, so 'Dec 31 2026' belongs to the two 'The Setup' comedy listings above it, not to this show. Those Dec 31 'The Setup' shows were not checked here.",
+  "title": "Lucy London & Ernest Tom + Lucas Lawson (NYE)",
+  "venue": "The Lost Church"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:1696997e95e8",
+  "verdict": "changed",
+  "summary": "The Saloon's own December calendar confirms My Blue Soul on the night of Dec 31, 9:30 PM-1:30 AM; no cover price is published anywhere.",
+  "changes": {
+   "status": "unknown",
+   "url": "https://www.thesaloonsf.com/calendar",
+   "source": "venue site",
+   "notes": "Live blues/soul band with horns at SF's oldest bar in North Beach. The venue's December calendar confirms 9:30pm–1:30am; no cover is published."
+  },
+  "evidence": [
+   {
+    "url": "https://thesaloonsf.com/calendar",
+    "quote": "Venue's hand-drawn December 2026 calendar image (https://img1.wsimg.com/isteam/ip/689c6165-1c32-4d3e-9489-9fce24ec7e49/cal-2026-12-01_10-59.jpg): 'LIVE MUSIC Day 4-8 Night 9:30-1:30' and, in the box for the 31st, 'Cathy Lemons / My Blue Soul'"
+   },
+   {
+    "url": "https://happeningnext.com/event/my-blue-soul-nye-at-the-saloon-eid3a0efk5spe",
+    "quote": "Thu, 31 Dec, 2026 at 09:30 pm to Fri, 01 Jan, 2027 at 01:30 am ... Blues, soul, horns...welcome 2027! ... Host or Publisher The Saloon"
+   }
+  ],
+  "remaining_uncertainty": "PRICE NOT PUBLISHED: neither the venue's site nor the event post states a cover charge, so there is still no numeric price and nothing supports 'free'. The existing 'door_only' status has no explicit statement behind it either (no ticket link exists, but no page says 'pay at the door'); consider 'unknown'. There is no event-specific official page: thesaloonsf.com/calendar (a monthly image) is the only official source, and the calendar text was read from that image.",
+  "reviewer_note": "No page says pay-at-the-door, so availability is unknown rather than door-only.",
+  "title": "My Blue Soul | NYE at The Saloon",
+  "venue": "The Saloon"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "ra:2600972",
+  "verdict": "changed",
+  "summary": "Free walk-in bar night, 8:30 PM to 12:30 AM (not 12:30 PM as RA's time field says), no cover, 21+, countdown at midnight.",
+  "changes": {
+   "end": "2027-01-01T00:30",
+   "price_min": 0,
+   "price_max": 0,
+   "is_free": true,
+   "price_text": "No cover",
+   "status": "door_only",
+   "midnight_confirmed": true,
+   "age": "21+"
+  },
+  "evidence": [
+   {
+    "url": "https://ra.co/events/2600972",
+    "quote": "Details DJ Lillyfield Thursday, December 31 · 8:30 PM–12:30 AM The Sea Star Bar · 2289 3rd Street, San Francisco, CA 94107 (3rd & 20th, Dogpatch) No cover · 21+"
+   },
+   {
+    "url": "https://ra.co/events/2600972",
+    "quote": "We'll still be dancing after the clock strikes twelve. ... Come for the countdown, stay for the first hour of the new year."
+   },
+   {
+    "url": "https://ra.co/events/2600972",
+    "quote": "RA event record (ra.co/graphql, event 2600972): \"endTime\":\"2027-01-01T12:30:00.000\",\"cost\":\"0\",\"minimumAge\":21,\"isTicketed\":false"
+   }
+  ],
+  "remaining_uncertainty": "RA's structured end time is 12:30 (PM) on Jan 1, which contradicts the organizer's own text '8:30 PM-12:30 AM'; I took the text, so the listed 16-hour duration is an AM/PM entry error. Status: it is an unticketed, no-cover walk-in; 'door_only' is the nearest allowed value (there are no tickets at all), switch to 'unknown' if that value is reserved for paid door sales. theseastarsf.com has no page for this night."
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:647ee569ba97",
+  "verdict": "changed",
+  "summary": "Doors 8 PM / show 8:30 PM, all ages, tickets on sale on AXS; nothing official says the show runs to midnight and the price range could not be re-checked.",
+  "changes": {
+   "start": "2026-12-31T20:00",
+   "age": "All Ages"
+  },
+  "evidence": [
+   {
+    "url": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+    "quote": "Thu Dec31, 2026 - 8:30 PM Goldenvoice & KEXP Present Deltron 3030 performing \"Deltron 3030\" NYE 2027 / with Souls of Mischief, DJ Prince Paul The Warfield, San Francisco, CA, United States | Ages: All Ages"
+   },
+   {
+    "url": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+    "quote": "Doors Open Thu Dec31, 2026 - 8:00 PM"
+   },
+   {
+    "url": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+    "quote": "Tickets Get your tickets today! Get Tickets"
+   },
+   {
+    "url": "https://www.axs.com/events/1608390/deltron-3030-performing-deltron-3030-tickets",
+    "quote": "Ticket prices may fluctuate, at any time, based on demand. This event has a tiered pricing structure in the General Admission Floor area."
+   }
+  ],
+  "remaining_uncertainty": "MIDNIGHT UNRESOLVED: the only New Year's signal is the 'NYE 2027' tag line; neither AXS nor thewarfieldtheatre.com publishes an end time, curfew, countdown or toast. Tickets are on sale (active 'Get Tickets' offer, no sold-out flag), but the AXS event page shows no prices outside the checkout flow, so the listed $78-$149 could not be re-verified and is demand-priced.",
+  "title": "Deltron 3030 performing \"Deltron 3030\" - NYE 2027",
+  "venue": "The Warfield"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:a182b30f90a4",
+  "verdict": "confirmed",
+  "summary": "DNA Lounge still lists Anikura Unison: NYE (Above DNA + Dazzle Room) for Thu Dec 31 2026, 8pm-2am, 21+, with the $20 limited-advance tier still on sale ($25 with fee).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31d.html",
+    "quote": "Thursday, December 31 New Year's Eve 8pm - 2am."
+   },
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31d.html",
+    "quote": "$20 limited advance; $28 after; $40 door."
+   },
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31d.html",
+    "quote": "Gen. Adm. $20 + $5 = $25"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "Anikura Unison: NYE (AniClover)",
+  "venue": "Above DNA (DNA Lounge)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:7470ce2bcf66",
+  "verdict": "confirmed",
+  "summary": "Posh still shows The Haus Ball at Amador Club on Dec 31 2026, 8pm-2am, from $198.99 with fees, in stock.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/the-haus-ball",
+    "quote": "The Haus Ball | The Haus VIII | Thu, Dec 31, 2026 | Amador Club"
+   },
+   {
+    "url": "https://posh.vip/e/the-haus-ball",
+    "quote": "\"start\":\"2026-12-31T20:00:00.000Z\",\"end\":\"2027-01-01T02:00:00.000Z\" ... \"venueAddress\":\"550 Montgomery St 10th Floor, San Francisco, CA 94111, USA\""
+   },
+   {
+    "url": "https://posh.vip/e/the-haus-ball",
+    "quote": "\"minPriceWithFees\":198.99"
+   },
+   {
+    "url": "https://posh.vip/e/the-haus-ball",
+    "quote": "\"availability\": \"https://schema.org/InStock\""
+   }
+  ],
+  "remaining_uncertainty": "Individual ticket tiers are loaded only in the checkout widget and were not visible; the $198.99 figure is Posh's own 'minimum price with fees' in the page data.",
+  "title": "The Haus Ball — A Black & White New Year's Eve",
+  "venue": "The Bank at Amador & Amador Club"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:4d3758114b11",
+  "verdict": "changed",
+  "summary": "Black Cat late seating is unchanged and still available ($195/$225 before service, tax and fee); suggested start 8:45 PM because that is when late seating/dinner begins, the show itself is still 10:15 PM.",
+  "changes": {
+   "start": "2026-12-31T20:45"
+  },
+  "evidence": [
+   {
+    "url": "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31",
+    "quote": "DOUBLE LATE SHOWS: Seating starts 8:45 • 10:15 + MIDNIGHT Show"
+   },
+   {
+    "url": "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31",
+    "quote": "Seating begins at 8:45 PM. Bar opens at 5:15 PM."
+   },
+   {
+    "url": "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31",
+    "quote": "The late seating carries the celebration through two live performances, a midnight champagne toast, and music until 12:45 AM"
+   },
+   {
+    "url": "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31",
+    "quote": "Standard Seating - $195 Plus 22% service charge, 8.63% sales tax and $5.50 ticket fee Total: $264"
+   },
+   {
+    "url": "https://blackcatsf.turntabletickets.com/shows/13865/2026-12-31",
+    "quote": "\"sold\":false,\"availability_state\":\"available\" ... \"date\":\"2026-12-31\",\"time\":\"22:15\""
+   }
+  ],
+  "remaining_uncertainty": "Nothing on the page itself changed: date, venue, prices ($195 standard / $225 premium, totals $264 / $304), the 12:45 AM end and availability all match. The start change is only the brief's 'doors time is the start' rule applied to the late seating (seating 8:45 PM, first show 10:15 PM); keep 22:15 if the map intends show time.",
+  "title": "Benny Benack III & His NYC All-Star Rat Pack: A NYE Glam-a-ganza (late seating)",
+  "venue": "Black Cat"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:3ca3b8fb6624",
+  "verdict": "confirmed",
+  "summary": "City Cruises still sells the NYE Premier Dinner Cruise from Pier 3 for Dec 31 2026 (board 8:15pm, cruise 9pm-1am) starting at $378.84 with taxes and fees.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://citycruises.com/tickets/san-francisco/san-francisco-new-years-eve-premier-dinner-cruise",
+    "quote": "Board: 8:15pm Cruise: 9:00pm – 1:00am"
+   },
+   {
+    "url": "https://citycruises.com/tickets/san-francisco/san-francisco-new-years-eve-premier-dinner-cruise",
+    "quote": "Starting at $378.84 Fees and Taxes included in price"
+   },
+   {
+    "url": "https://citycruises.com/tickets/san-francisco/san-francisco-new-years-eve-premier-dinner-cruise",
+    "quote": "\"c_availableDates\":[\"20261231\"]"
+   },
+   {
+    "url": "https://citycruises.com/tickets/san-francisco/san-francisco-new-years-eve-premier-dinner-cruise",
+    "quote": "Departure Details Pier 3, Hornblower Landing"
+   }
+  ],
+  "remaining_uncertainty": "The visible page text still does not print the year, but the page's embedded product data gives the only available date as 20261231, which settles the year question in the listing's notes. Seat inventory inside the 'Check Availability' widget was not opened.",
+  "title": "San Francisco New Year's Eve Premier Dinner Cruise (City Cruises/Hornblower)",
+  "venue": "City Cruises — Pier 3 (Hornblower Landing)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:92a7e4129159",
+  "verdict": "confirmed",
+  "summary": "The VIPnightlife bar crawl is still on sale on Eventbrite for Dec 31 2026, 6pm-2am, check-in at Comet Club (3111 Fillmore St) or Rick & Roxy's, $41.08-$52.38 with fees.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/2027-san-francisco-new-years-eve-bar-crawl-party-tickets-2005156804981",
+    "quote": "\"startDate\":\"2026-12-31T18:00:00-08:00\",\"endDate\":\"2027-01-01T02:00:00-08:00\""
+   },
+   {
+    "url": "https://www.eventbrite.com/e/2027-san-francisco-new-years-eve-bar-crawl-party-tickets-2005156804981",
+    "quote": "\"lowPrice\":\"41.08\",\"highPrice\":\"52.38\" ... \"availability\":\"InStock\""
+   },
+   {
+    "url": "https://app.discotech.me/events/38323399-2027-san-francisco-new-years-eve-bar-crawl-party-at-bar-crawls",
+    "quote": "Registration Begins 6PM at Comet Club SF - 3111 Fillmore St"
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2005156804981/ticket_classes/for_sale/?pos=online",
+    "quote": "PUB CRAWL + COMET CLUB/BLUE LIGHT AFTER PARTY"
+   }
+  ],
+  "remaining_uncertainty": "Eventbrite's ticket feed shows three tiers on sale today: $41.08 (pub crawl + after party, on sale through Dec 31), $46.72 ('Cyber Monday' check-in ticket) and $52.38 (after-party only); the $46.72 and $52.38 tiers are set to stop selling late on Dec 17 Pacific, so the top of the range may change after today. The description still carries last year's copy ('Wednesday 12.31', 'bring in 2026') although the event date is Thursday Dec 31 2026.",
+  "title": "2027 San Francisco New Year's Eve Bar Crawl Party (VIPnightlife)",
+  "venue": "Comet Club / Rick & Roxy's (registration) + Marina bars"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:735e799fe3f9",
+  "verdict": "confirmed",
+  "summary": "DNA Lounge still lists Why 2K: NYE in the main room for Dec 31 2026, 9pm-2:30am, 21+, general admission $30 + $9 fee; VIP tables $1,044-$2,088 unchanged.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31.html",
+    "quote": "Thursday, December 31 New Year's Eve 9pm - 2:30am."
+   },
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31.html",
+    "quote": "$20 limited advance; $30 after; $45 door."
+   },
+   {
+    "url": "https://www.dnalounge.com/calendar/2026/12-31.html",
+    "quote": "Gen. Adm. $30 + $9 = $39"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "Why 2K: NYE — Throwback Dance Party",
+  "venue": "DNA Lounge"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:878a05fa1452",
+  "verdict": "confirmed",
+  "summary": "El Rio's calendar still has the NYE party on Thu Dec 31 2026, 8pm-2am, $20 cover at the door, with a midnight toast.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://tockify.com/elriosf2/detail/4449/1798776000000",
+    "quote": "NEW YEAR'S EVE AT EL RIO!! ($20)"
+   },
+   {
+    "url": "https://tockify.com/elriosf2/detail/4449/1798776000000",
+    "quote": "Starting at 8pm! $20 Cover at the Door!"
+   },
+   {
+    "url": "https://tockify.com/elriosf2/detail/4449/1798776000000",
+    "quote": "Free Espolon shot + toast at midnight!"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "New Year's Eve at El Rio!! (Blast Off Into 2027)",
+  "venue": "El Rio"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:1c23bae4d556",
+  "verdict": "remove",
+  "summary": "The free Karaokiki listing should come off the map: its page now returns 404 and El Rio's calendar no longer has a Karaokiki instance on Dec 31, only the separate $20 NYE party.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://tockify.com/elriosf2/detail/1444/1798779600000",
+    "quote": "HTTP 404 (the Dec 31 Karaokiki detail page no longer exists)"
+   },
+   {
+    "url": "https://tockify.com/api/ngevent?calname=elriosf2&startms=1797494400000&endms=1799913600000&max=200",
+    "quote": "KARAOKIKI WITH YOUR HOSTS DULCE DE LECHE ++ LAMBERT ++ MOJO CARTER ++ FRISCOPINK (FREE)"
+   },
+   {
+    "url": "https://tockify.com/api/ngevent?calname=elriosf2&startms=1797494400000&endms=1799913600000&max=200",
+    "quote": "CLOSED FOR THE HOLIDAY! ... We are taking some much needed time away for the holidays. We will be BACK on NYE!"
+   },
+   {
+    "url": "https://tockify.com/elriosf2/detail/4449/1798776000000",
+    "quote": "NEW YEAR'S EVE AT EL RIO!! ($20)"
+   }
+  ],
+  "remaining_uncertainty": "This is absence, not an announced cancellation: El Rio's calendar feed now lists the weekly Karaokiki on Thu Dec 17 and Thu Jan 7 only (the Dec 24 and Dec 31 instances are gone), and the only event on Dec 31 is the $20 NYE party. No El Rio statement says karaoke is cancelled that night, and Instagram was not checked (login required).",
+  "title": "Karaokiki NYE w/ Dulce De Leche, Frisco Pink, Mojo, Lambert (FREE)",
+  "venue": "El Rio"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:2074438f3463",
+  "verdict": "confirmed",
+  "summary": "Jolene's 12th Annual All Black Attire NYE is unchanged: Dec 31 2026 9pm-2am, both $25 tiers sold out, $30 (tier 2) and $35 (tier 3) still selectable.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.jolenessf.com/event-details/new-years-eve-2027",
+    "quote": "Dec 31, 2026, 9:00 PM – Jan 01, 2027, 2:00 AM Jolene’s Bar and Restaurant, 2700 16th St, San Francisco, CA 94103, USA"
+   },
+   {
+    "url": "https://www.jolenessf.com/event-details/new-years-eve-2027",
+    "quote": "Ticket type DISCOUNTED TIER 1 TICKETS ... Price $25.00 +$0.63 ticket service fee Sold Out"
+   },
+   {
+    "url": "https://www.jolenessf.com/event-details/new-years-eve-2027",
+    "quote": "Ticket type DISCOUNTED TICKETS TIER 2 ... Price $30.00 +$0.75 ticket service fee Quantity 0"
+   },
+   {
+    "url": "https://www.jolenessf.com/event-details/new-years-eve-2027",
+    "quote": "Free champagne toast at midnight"
+   }
+  ],
+  "remaining_uncertainty": "",
+  "title": "New Years Eve 2027: 12th Annual All Black Attire",
+  "venue": "Jolene's Bar and Restaurant"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:d89324d03c72",
+  "verdict": "changed",
+  "summary": "Last Rites' RUM IN RUIN is still on sale for Dec 31 2026, but it is table seatings for groups of 4-6: $108.55 per person for the 7pm/9pm 90-minute seatings and $151.23 per person for the 11pm seating that includes midnight.",
+  "changes": {
+   "price_min": 151.23,
+   "price_max": 151.23,
+   "price_text": "$151.23 per person for the 11pm seating (the one that reaches midnight); 7pm and 9pm seatings are $108.55 and end by 10:30pm. Tables of 4–6 only.",
+   "price_note": "11pm seating · tables of 4–6 only",
+   "age": "21+",
+   "midnight_confirmed": true,
+   "notes": "Tiki bar NYE with three table seatings (7, 9 and 11pm); only the 11pm seating runs through the midnight toast."
+  },
+  "evidence": [
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "Thursday, December 31 • 7 PM - 12 AM"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "Reserved tables are available for parties of 4, 5 or 6 across three seatings: 7 PM, 9 PM and 11 PM."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "Seatings: The 7 PM and 9 PM reservations are limited to 90 minutes."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "The final seating includes a bottle of sparkling wine for each table to toast the arrival of 2027 at midnight."
+   },
+   {
+    "url": "https://www.eventbrite.com/api/v3/events/2006754584984/ticket_classes/for_sale/?pos=online",
+    "quote": "Tickets for the first seating at 9:00pm. Seatings are 90 minutes and will promptly end at 10:30pm."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "\"lowPrice\":\"108.55\",\"highPrice\":\"151.23\" ... \"availability\":\"InStock\""
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "For the final night of 2026, we’re trading the San Francisco winter for the warmth of old Havana."
+   },
+   {
+    "url": "https://www.eventbrite.com/e/rum-in-ruin-a-final-night-of-tropical-vice-tickets-2006754584984",
+    "quote": "21+ only: Valid government-issued identification is required for all guests."
+   }
+  ],
+  "remaining_uncertainty": "Date, venue, address, 7pm-midnight window, price range and on-sale status all still match; only the price wording is new. Eventbrite's ticket feed shows the 7pm and 9pm seatings at $108.55 and the 11pm seating at $151.23, each with a minimum of 4 and maximum of 6 tickets, all three available. Only the 11pm seating actually reaches midnight, so the map's $109 'from' price buys a seating that ends by 10:30pm. 'Final night' means the last night of 2026; nothing on the page says the bar is closing.",
+  "title": "RUM IN RUIN - A Final Night of Tropical Vice",
+  "venue": "Last Rites"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:b12aeddb2426",
+  "verdict": "confirmed",
+  "summary": "Tock still lists Winter Formal NYE at Moongate Lounge for Dec 31 2026, 9pm-2am, starting at $120 per ticket including service charge; availability could not be re-checked.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.exploretock.com/moongate-lounge-sf/event/632884/winter-formal",
+    "quote": "Thursday, Dec 31, 2026 9:00 PM- 2:00 AM"
+   },
+   {
+    "url": "https://www.exploretock.com/moongate-lounge-sf/event/632884/winter-formal",
+    "quote": "Starting at $120 per ticket(including service charge)"
+   },
+   {
+    "url": "https://www.exploretock.com/moongate-lounge-sf/event/632884/winter-formal",
+    "quote": "Moongate Lounge 28 Waverly Place San Francisco, CA 94108"
+   }
+  ],
+  "remaining_uncertainty": "Tock blocks plain fetches; the rendered page showed the date, time, price and a party-size selector but no 'Book now' or 'Sold out' wording, so current availability is not re-confirmed (no sign of a sell-out either).",
+  "title": "Winter Formal NYE at Moongate Lounge",
+  "venue": "Moongate Lounge (above Mister Jiu's)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:f58eea25ed9d",
+  "verdict": "confirmed",
+  "summary": "Posh still shows FRNDS Only NYE at Origin, Dec 31 2026 10pm-2am, 21+, tickets from $13.22 and in stock.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://posh.vip/e/frnds-only-new-years-eve-san-francisco",
+    "quote": "FRNDS Only New Years Eve (San Francisco) | FRNDS Only | Thu, Dec 31, 2026 | Origin"
+   },
+   {
+    "url": "https://posh.vip/e/frnds-only-new-years-eve-san-francisco",
+    "quote": "\"start\":\"2026-12-31T22:00:00.000Z\" ... \"end\":\"2027-01-01T02:00:00.000Z\" ... \"venueAddress\":\"1538 Fillmore St, San Francisco, CA 94115, USA\""
+   },
+   {
+    "url": "https://posh.vip/e/frnds-only-new-years-eve-san-francisco",
+    "quote": "Buy tickets from $13.22"
+   },
+   {
+    "url": "https://posh.vip/e/frnds-only-new-years-eve-san-francisco",
+    "quote": "21+ event with valid ID. Tickets are non-refundable."
+   }
+  ],
+  "remaining_uncertainty": "The ticket tiers sit behind the 'Buy tickets' button and were not visible, so I could not see whether the $13.22 ticket carries a condition such as an arrival-time cutoff. Posh's page data marks the offer InStock.",
+  "title": "FRNDS Only New Years Eve (San Francisco)",
+  "venue": "Origin"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:9319ca4c2ebe",
+  "verdict": "confirmed",
+  "summary": "Tixr still lists Young Hearts NYE at SF Eagle for Dec 31 2026 at 10pm, 21+, general admission $20 including fees.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.tixr.com/groups/younghearts/events/young-hearts-nye-w-peter-napoli-nyc-kauer-218431",
+    "quote": "Young Hearts NYE w/ Peter Napoli (NYC) + Kauer takes place on Thu, Dec 31, 2026 at 10:00 PM PST."
+   },
+   {
+    "url": "https://www.tixr.com/groups/younghearts/events/young-hearts-nye-w-peter-napoli-nyc-kauer-218431",
+    "quote": "General Admission $20 ($16.03 + $3.97 fees & taxes)"
+   },
+   {
+    "url": "https://www.tixr.com/groups/younghearts/events/young-hearts-nye-w-peter-napoli-nyc-kauer-218431",
+    "quote": "398 12th St, San Francisco, CA 94103, USA"
+   },
+   {
+    "url": "https://www.sf-eagle.com/events/",
+    "quote": "THU · DEC 31 Young Hearts 9 PM - 2 AM"
+   }
+  ],
+  "remaining_uncertainty": "Tixr gives a 10:00 PM start and no end time; the SF Eagle calendar says 9 PM - 2 AM, so the 2am end comes only from the venue calendar and the two sources still disagree on the start by an hour. The $20 is the all-in price (fees included); a Buddy 4-Pack is $65. Tixr showed no sold-out label on general admission, but the per-tier state was not readable in the rendered page.",
+  "title": "Young Hearts NYE w/ Peter Napoli (NYC) + Kauer",
+  "venue": "SF Eagle"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:943b95721d2e",
+  "verdict": "changed",
+  "summary": "Starlite's 'Midnite at Starlite' is still bookable-looking on OpenTable for Dec 31 2026, doors 9pm, $238.68 per person prepaid, but the row's second link points to Waterbar's party and the 1am end time is not published for Starlite.",
+  "changes": {
+   "end": null,
+   "midnight_confirmed": true,
+   "notes": "Open bar, passed bites, all-vinyl DJs. Doors 9pm. No end time or age limit is published for Starlite."
+  },
+  "evidence": [
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=1328065&experienceId=814760",
+    "quote": "Midnite at Starlite 450 Powell St, San Francisco, CA 94108-1504 $238.68 per person Prepaid"
+   },
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=1328065&experienceId=814760",
+    "quote": "Spend the last night of 2026 at Starlite, 21 floors above Union Square, with an open bar, plenty of bites, and an all-vinyl DJ lineup built for a late night."
+   },
+   {
+    "url": "https://www.beacongrand.com/starlite",
+    "quote": "New Year's Eve at Starlite Thursday, December 31st | Doors at 9 PM"
+   },
+   {
+    "url": "https://www.beacongrand.com/starlite",
+    "quote": "Dress to impress, bring your friends, and ring in the new year."
+   },
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=17035&restref=17035&experienceId=772639",
+    "quote": "Waterbar New Year's Eve 2026 399 The Embarcadero South, San Francisco, CA 94105 $495.00 per person"
+   },
+   {
+    "url": "https://www.opentable.com/booking/experiences-availability?rid=17035&restref=17035&experienceId=772639",
+    "quote": "21 and over ONLY! 9 PM – 1 AM | 12.31.26 – 01.01.27"
+   }
+  ],
+  "remaining_uncertainty": "The listing's second link (rid=17035, experienceId=772639) is Waterbar's own $495 NYE party at 399 The Embarcadero South, not Starlite. Neither Starlite's OpenTable page nor the Beacon Grand page publishes an end time or an age limit; the listing's 1:00 AM end and '21+' match the Waterbar page word for word, so they look carried over from it and are unverified for Starlite (hence end set to null). midnight_confirmed rests on the event name and 'ring in the new year', not on a stated countdown. OpenTable offered a Dec 31, 2026 9:00 PM slot for 2 people with no sold-out wording, but I did not go into the booking flow. OpenTable prints ZIP 94108; the hotel's own site prints 94102, as listed.",
+  "title": "NYE at Starlite: Midnite at Starlite",
+  "venue": "Starlite (Beacon Grand Hotel, 21st floor)"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:d84b990650b9",
+  "verdict": "confirmed",
+  "summary": "Tixr still lists NO BASIC SF NYE at Temple for Dec 31 2026, doors 9pm, 21+, with the $28.47 Early Bird general-admission tier still open.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.tixr.com/groups/templesf/events/no-basic-sf-nye-218419",
+    "quote": "NO BASIC SF NYE takes place on Thu, Dec 31, 2026 at 9:00 PM PST."
+   },
+   {
+    "url": "https://www.tixr.com/groups/templesf/events/no-basic-sf-nye-218419",
+    "quote": "General Admission | Early Bird $28.47 ($25 + $3.47 fees & taxes)"
+   },
+   {
+    "url": "https://www.tixr.com/groups/templesf/events/no-basic-sf-nye-218419",
+    "quote": "Ticket prices start at $28.47."
+   },
+   {
+    "url": "https://www.tixr.com/groups/templesf/events/no-basic-sf-nye-218419",
+    "quote": "NO BASIC SF NYE is held at Temple San Francisco, located at 540 Howard St, SF, CA, 94105."
+   }
+  ],
+  "remaining_uncertainty": "Tixr publishes doors at 9:00 PM but no end time, so the 2am end is not confirmed on the ticket page. All general-admission tiers show as open at once in the page markup (Early Bird $28.47, General Admission $49.64, Last Call $70.81, Door $86.68), so $28.47 is still purchasable today; only the Sky Box table package is marked sold out.",
+  "title": "NO BASIC SF NYE",
+  "venue": "Temple SF"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:0ef718d9d282",
+  "verdict": "changed",
+  "summary": "The Vogue's 3rd annual Very Purple NYE is still on sale at $25 for Dec 31 2026, doors 9pm; the theatre's page gives the end as 1:55 AM and says all ages are welcome (champagne for 21+ only).",
+  "changes": {
+   "end": "2027-01-01T01:55",
+   "age": "All ages"
+  },
+  "evidence": [
+   {
+    "url": "https://www.voguemovies.com/calendar-of-events/a-very-purple-new-years-eve-2026",
+    "quote": "Thursday, December 31, 2026 9:00 PM ... Friday, January 1, 2027 1:55 AM"
+   },
+   {
+    "url": "https://www.voguemovies.com/calendar-of-events/a-very-purple-new-years-eve-2026",
+    "quote": "Tickets $25- All ages welcome!"
+   },
+   {
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=qkwymq4me4nthdzzgj9fe08j0r",
+    "quote": "Doors Open At 9:00pm ... Purple Rain Starting At 10:00pm Midnight Countdown With Complimentary Champagne Toast* And Party Favors!"
+   },
+   {
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=qkwymq4me4nthdzzgj9fe08j0r",
+    "quote": "TICKETS ON SALE NOW! *Champagne Toast Only Available For Guests 21+ With ID Sparkling Cider Will Also Be Offered"
+   },
+   {
+    "url": "https://ticketing.uswest.veezi.com/sessions/?siteToken=qkwymq4me4nthdzzgj9fe08j0r",
+    "quote": "\"startDate\":\"2026-12-31T21:00:00-08:00\" ... \"address\":\"3290 Sacramento St, San Francisco, CA, 94115, USA\""
+   }
+  ],
+  "remaining_uncertainty": "The Veezi purchase link itself refuses automated fetches (403), so the price comes from the theatre's event page and the Veezi session list, where the 9:00 PM Dec 31 session is still a live purchase link (sold-out sessions on that list are labelled SOLD OUT and this one is not). The end time is a 5-minute difference: the theatre's event page publishes 1:55 AM against the listed 2:00 AM.",
+  "title": "3rd Annual 'A Very Purple NYE' w/ Purple Rain + Sign O' The Times",
+  "venue": "Vogue Theatre"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:477e0c68d5b0",
+  "verdict": "confirmed",
+  "summary": "The Funcheap page for Wild Side West's free NYE party is unchanged (Dec 31 2026, 8pm-1am, DJ Zanne, no cover), but the bar's own website does not mention the event.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://sf.funcheap.com/free-years-eve-2026-party-djs-champagne-wild-side-west/",
+    "quote": "Thursday, December 31, 2026 - 8:00 pm to 1:00 am | Cost: FREE"
+   },
+   {
+    "url": "https://sf.funcheap.com/free-years-eve-2026-party-djs-champagne-wild-side-west/",
+    "quote": "DJ Zanne spins from 8 p.m. Free champagne toast at midnight. Free/no cover."
+   },
+   {
+    "url": "https://sf.funcheap.com/free-years-eve-2026-party-djs-champagne-wild-side-west/",
+    "quote": "Wild Side West | 424 Cortland Ave San Francisco, CA 94110"
+   }
+  ],
+  "remaining_uncertainty": "The only source is still the Funcheap listing, which is a third-party calendar with its own disclaimer to double-check with the organizer. Wild Side West's own site (wildsidewest.com) lists the address and 'Open from 2PM - 2AM' but says nothing about New Year's Eve, and a web search found no venue post; the bar's Instagram/Facebook were not checked (login required). Treat times and the free champagne toast as unconfirmed by the venue.",
+  "title": "Free New Year's Eve 2026 Party w/ DJ Zanne + Champagne",
+  "venue": "Wild Side West"
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:d0eb7fcb6ce3",
+  "verdict": "added",
+  "title": "Mother New Year's Eve (DJ Sucia)",
+  "venue": "Mother",
+  "summary": "Added; found via task brief (venue's own events page).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.mothersf.com/events-1/mother-new-years-eve",
+    "quote": "MOTHER NEW YEAR'S EVE Thursday, December 31, 2026 10:00 PM Friday, January 1, 2027 1:00 AM Mother 3079 16th Street San Francisco, CA, 94103"
+   },
+   {
+    "url": "https://www.mothersf.com/events-1/mother-new-years-eve",
+    "quote": "RING IT IN WITH MOTHER! New years eve with DJ SUCIA all night! **Champagne toast at midnight**"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:29bd74b288eb",
+  "verdict": "added",
+  "title": "Cheaper Than Therapy: New Year's Eve Stand-Up Comedy (10:30 PM late show + midnight toast + after-party)",
+  "venue": "Shelton Theater",
+  "summary": "Added; found via DoTheBay Dec 31 calendar.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://tickets.cttcomedy.com/events/2676/new-year-s-eve-stand-up-comedy/",
+    "quote": "Your ticket includes the late show, party favors, a midnight countdown and champagne toast, finger foods, and an after-party with live musicians. Bar open until 2 AM (21+) to welcome 2027."
+   },
+   {
+    "url": "https://tickets.cttcomedy.com/events/2676/new-year-s-eve-stand-up-comedy/",
+    "quote": "\"startDate\":\"2026-12-31T22:30:00-08:00\",\"endDate\":\"2027-01-01T00:00:00-08:00\",\"doorTime\":\"2026-12-31T21:30:00-08:00\""
+   },
+   {
+    "url": "https://tickets.cttcomedy.com/events/2676/new-year-s-eve-stand-up-comedy/",
+    "quote": "General admission $75.00"
+   },
+   {
+    "url": "https://dothebay.com/events/2026/12/31/cheaper-than-therapy-new-year-s-eve-2026-10-30-pm-tickets",
+    "quote": "start laughing at 10:30 PM on December 31, 2026, and includes a champagne toast at midnight"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:e1fd3a43b3ab",
+  "verdict": "added",
+  "title": "Reflections on the Bay: Waterbar New Year's Eve Party",
+  "venue": "Waterbar",
+  "summary": "Added; found via SF Station Dec 31 calendar.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.waterbarsf.com/nye/",
+    "quote": "New Years Eve 2026 ... This is a reception-style party event with lounge seating, a live music performance by Dee Coc o Johnson , Mixx & Co, dancing"
+   },
+   {
+    "url": "https://www.waterbarsf.com/nye/",
+    "quote": "9pm till 1am – Happy 2027! 21+ Only"
+   },
+   {
+    "url": "https://www.sfstation.com/waterbar-new-year-s-eve-celebration-e15773631",
+    "quote": "Thu December 31, 2026 Waterbar New Year’s Eve Celebration at Waterbar ( 9pm-1am )"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:f4425d61847e",
+  "verdict": "added",
+  "title": "NYE HouseParty: Decentered x Palette x Gather",
+  "venue": "Decentered Studio",
+  "summary": "Added; found via Partiful SF explore page.",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://partiful.com/e/wIH0Tu1V9JFbeqUCVzzk",
+    "quote": "\"startDate\": \"2027-01-01T05:00:00.000Z\", \"endDate\": \"2027-01-01T12:00:00.000Z\", \"timezone\": \"America/Los_Angeles\""
+   },
+   {
+    "url": "https://partiful.com/e/wIH0Tu1V9JFbeqUCVzzk",
+    "quote": "Join Decentered Arts, Palette, Gather SF and friends for a dreamy house party this NYE. Bring in 2027 with friends, community, tea, dancing, and incredible music all night long!"
+   },
+   {
+    "url": "https://partiful.com/e/wIH0Tu1V9JFbeqUCVzzk",
+    "quote": "Studio Stage: 11PM-1AM - Tasha Malan (7 piece band) 1AM - 4AM - Decibel B2B Will Lande ... Entry closes at 1AM, no re-entry after"
+   },
+   {
+    "url": "https://partiful.com/e/wIH0Tu1V9JFbeqUCVzzk",
+    "quote": "\"price\": 46, \"priceCurrency\": \"USD\", \"availability\": \"https://schema.org/InStock\""
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:c9bf16591208",
+  "verdict": "added",
+  "title": "New Year's Eve 2027: Katdelic + Sgt. Splendor at Boom Boom Room",
+  "venue": "Boom Boom Room",
+  "summary": "Added; found via own check of venue calendar (live-music rooms).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://boomboomroom.com/event/new-years-eve-katdelic-p-funk-allstar-grammy-winner-sgt-splendor-ft-eric-mcfadden-kate-vargas/client-club-demo/san-francisco-california/",
+    "quote": "Date: Thursday Night, December 31st 2026 Doors: 8:00PM Show: 9:00PM going ’til 2:30AM"
+   },
+   {
+    "url": "https://boomboomroom.com/event/new-years-eve-katdelic-p-funk-allstar-grammy-winner-sgt-splendor-ft-eric-mcfadden-kate-vargas/client-club-demo/san-francisco-california/",
+    "quote": "$60 (Adv TIX / online) / $90 (AT THE DOOR Night of Show from 8pm til 2:30am)"
+   },
+   {
+    "url": "https://boomboomroom.com/event/new-years-eve-katdelic-p-funk-allstar-grammy-winner-sgt-splendor-ft-eric-mcfadden-kate-vargas/client-club-demo/san-francisco-california/",
+    "quote": "hundreds of NYE party hats and party favors, free champagne and PARTY treats"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:00ff2c5414f9",
+  "verdict": "added",
+  "title": "New Year's Eve with Sugaray Rayford: Late Show (Midnight Countdown)",
+  "venue": "Biscuits and Blues",
+  "summary": "Added; found via own check of venue calendar (live-music rooms).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.biscuitsandblues.com/find-a-show/20261231sugarayrayford",
+    "quote": "New Year’s Eve with Sugaray Rayford Thursday, December 31, 2026 8:00 PM Friday, January 1, 2027 12:30 AM"
+   },
+   {
+    "url": "https://www.biscuitsandblues.com/find-a-show/20261231sugarayrayford",
+    "quote": "Late show 11:00 PM Doors 10:00 PM From $81.75 incl. fees · goes up on show day"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-with-sugaray-rayford-tickets-2002925634490",
+    "quote": "Late Show (Midnight Countdown): 11:00 PM | Doors @ 10:00 PM"
+   },
+   {
+    "url": "https://www.eventbrite.com/e/new-years-eve-with-sugaray-rayford-tickets-2002925634490",
+    "quote": "To ring in 2027 with Sugaray at midnight, buy a Late Show ticket."
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:f76e43a8e4bc",
+  "verdict": "added",
+  "title": "A Very Tiki NYE: 21+ Late-Night Party at Tonga Room & Hurricane Bar",
+  "venue": "Tonga Room & Hurricane Bar (Fairmont San Francisco)",
+  "summary": "Added; found via web search (hotel bars).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.fairmont-san-francisco.com/events/a-very-tiki-nye-2026/",
+    "quote": "Choose from an early all-ages dinner celebration or a 21+ late-night party with a midnight toast, live music, dancing, California’s best Mai Tai, and a festive buffet luau."
+   },
+   {
+    "url": "https://www.fairmont-san-francisco.com/events/a-very-tiki-nye-2026/",
+    "quote": "Thursday, December 31 5:00 pm: Open to All Ages 9:30 pm: Open to Ages 21+ Tonga Room & Hurricane Bar Ticketed event; advance reservations required."
+   },
+   {
+    "url": "https://www.fairmont-san-francisco.com/events/a-very-tiki-nye-2026/",
+    "quote": "\"startDate\": \"2026-12-31\", \"endDate\": \"2027-01-01\""
+   },
+   {
+    "url": "https://www.fairmont-san-francisco.com/events/a-very-tiki-nye-2026/",
+    "quote": "$150.00 – $262.80 per person"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:27ef0479b99c",
+  "verdict": "added",
+  "title": "NYE w/ Howell Devine!! at The Deluxe",
+  "venue": "The Deluxe (Club Deluxe)",
+  "summary": "Added; found via OffbeatSF live-music calendar (Dec 31).",
+  "changes": {},
+  "evidence": [
+   {
+    "url": "https://www.tickettailor.com/events/thedeluxe/2558845",
+    "quote": "NYE w/ Howell Devine!! Thu Dec 31 , 2026 10:00 PM - 1:00 AM The Deluxe, 94117"
+   },
+   {
+    "url": "https://www.tickettailor.com/events/thedeluxe/2558845",
+    "quote": "Howell Devine returns to Deluxe for New Years Eve! It's an old school tradition, a perfect pairing to celebrate the end of the year. ALL Tickets are general admission. To secure a table, we recommend arriving at 9:30pm."
+   },
+   {
+    "url": "https://www.tickettailor.com/events/thedeluxe/2558845",
+    "quote": "\"name\":\"General Admission\" ... \"price\":47.75,\"availability\":\"https:\\/\\/schema.org\\/InStock\""
+   },
+   {
+    "url": "https://thedeluxesf.com/",
+    "quote": "NYE with HowellDevine ... 1511 Haight St San Francisco, CA 94107"
+   }
+  ],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:dd5ab335fe72",
+  "verdict": "changed",
+  "title": "Shannon Shaw + Will Sprott + DJs Sid Presley & Classic Bar Music (NYE — BOTH owners' farewell week)",
+  "venue": "Bottom of the Hill",
+  "summary": "Corrected alongside a related finding.",
+  "changes": {
+   "status": "sold_out",
+   "checked": "2026-12-17",
+   "notes": "All ages. Doors 8pm, music 9pm. Calendar shows SOLD OUT. No door tickets are announced for this show; the venue's general FAQ about releasing a few tickets at doors is not a promise for this date."
+  },
+  "evidence": [],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:01e1c1678932",
+  "verdict": "changed",
+  "title": "New Year's Eve 2027 w/ Let's Go Disco",
+  "venue": "Madrone Art Bar",
+  "summary": "Corrected alongside a related finding.",
+  "changes": {
+   "checked": "2026-12-17",
+   "price_text": "$25 at the door; online presale sold out",
+   "notes": "Motel Club presents Let's Go Disco; countdown, party favors. 21+. All Eventbrite tiers are sold out. The promoter's RA listing says: general tix will be available at the door all night. Eventbrite: https://www.eventbrite.com/e/2005226150395",
+   "status": "sold_out_door",
+   "price_min": 25,
+   "price_max": 25
+  },
+  "evidence": [],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:15b4b7668cdd",
+  "verdict": "changed",
+  "title": "San Francisco NYE Bar Crawl 2027 | Countdown Crawl (The European, Persona, The Rumpus Room)",
+  "venue": "The European Bar & Lounge (check-in, address TBA)",
+  "summary": "Corrected alongside a related finding.",
+  "changes": {
+   "checked": "2026-12-17",
+   "lat": null,
+   "lng": null,
+   "address": "San Francisco, CA",
+   "venue_name": "The European Bar & Lounge (check-in, address TBA)",
+   "notes": "21+. Wristband pickup 7–10pm at The European Bar & Lounge; the organizer lists its address as TBA. The crawl ends at The Rumpus Room, 10 6th St, 11pm–2am, for the countdown. Organizer: The Countdown Crawl."
+  },
+  "evidence": [],
+  "remaining_uncertainty": ""
+ },
+ {
+  "checked": "2026-12-17",
+  "id": "manual:537704465152",
+  "verdict": "changed",
+  "title": "BAD APPLE RECORDS: NEW YEAR'S EVE (FORM NYE)",
+  "venue": "Continental Club",
+  "summary": "Corrected alongside a related finding.",
+  "changes": {
+   "checked": "2026-12-17",
+   "also": [
+    "https://www.eventbrite.com/e/new-years-eve-techno-rave-18-tickets-2006476611558"
+   ]
+  },
+  "evidence": [],
+  "remaining_uncertainty": ""
+ }
+]

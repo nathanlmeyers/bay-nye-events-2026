@@ -2,7 +2,7 @@
 import sys
 
 from ..http import fetch_json
-from ..model import door_signal, make_event, parse_price_text
+from ..model import door_evidence, make_event, parse_price_text
 
 GQL = "https://ra.co/graphql"
 HDR = {"Referer": "https://ra.co/events/us/sanfrancisco", "Origin": "https://ra.co"}
@@ -49,9 +49,9 @@ def collect():
         loc = v.get("location") or {}
         mn, mx, free = parse_price_text(e.get("cost"))
         status = "unknown"
-        content = ""
+        # The description is read for every event: door-only nights say so there and sell nothing on RA.
+        tix, content = _tickets(e["id"])
         if e.get("isTicketed"):
-            tix, content = _tickets(e["id"])
             tix = [t for t in tix if not t.get("isAddOn")]
             if tix:
                 valid = [t for t in tix if t.get("validType") == "VALID"]
@@ -64,6 +64,7 @@ def collect():
                     mn, mx = min(prices), max(prices)
                     free = mx == 0
         ptext = (e.get("cost") or "").strip() or None
+        door_quote = door_evidence(content)
         if ptext and not ptext.startswith("$") and mn is not None:
             ptext = f"${ptext}"
         if mn is not None and (not ptext or ptext == "$"):
@@ -76,6 +77,6 @@ def collect():
             end=(e.get("endTime") or "")[:16] or None,
             price_min=mn, price_max=mx, price_text=ptext, is_free=free, status=status,
             genres=[g["name"] for g in e.get("genres") or []], image=e.get("flyerFront"),
-            venue_type="club", extra={"door": door_signal(content, e.get("cost"))}))
+            venue_type="club", extra={"door": bool(door_quote), "door_quote": door_quote}))
     print(f"  ra: {len(events)} events", file=sys.stderr)
     return events

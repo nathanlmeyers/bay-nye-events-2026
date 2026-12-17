@@ -1,0 +1,540 @@
+{
+ "_help": "Leads from the 2026-12-17 search for missing parties that were NOT added, so the next pass can start here. 'borderline' are real Dec 31 listings that missed one rule (usually no posted end time or countdown). 'nothing_posted' are venues whose own pages showed no Dec 31 event on that date; pages that only load by script may have been missed.",
+ "checked": "2026-12-17",
+ "borderline": [
+  {
+   "venue_name": "The Savoy Tivoli",
+   "title": "NYE Live: Wain Famous at The Savoy Tivoli (with DJ Doc Fu)",
+   "url": "https://wainfamous.band/shows/2026-12-31-nye-savoy-tivoli/",
+   "address": "1434 Grant Ave, San Francisco, CA 94133",
+   "city": "San Francisco",
+   "start": "2026-12-31T19:30",
+   "end": null,
+   "price_text": "Cover Free",
+   "why_borderline": "No posted end time and no explicit midnight countdown/toast: the band's page only says the DJ is on 'at 11 PM until close'. Free entry is explicit.",
+   "notes": "North Beach bar. Band plays pop, rock and country from 7:30 PM; DJ Doc Fu from 11 PM until close. Free entry; RSVP page on Partiful (https://partiful.com/e/7qj8nvoHdBufVlGlNKS0), RSVP not stated as required. The venue's own site could not be reached.",
+   "evidence": [
+    {
+     "url": "https://wainfamous.band/shows/2026-12-31-nye-savoy-tivoli/",
+     "quote": "Thursday night Dec 31 2026 NYE Live: Wain Famous at The Savoy Tivoli San Francisco, CA · The Savoy Tivoli Time 7:30 PM Cover Free 1434 Grant Ave"
+    },
+    {
+     "url": "https://wainfamous.band/shows/2026-12-31-nye-savoy-tivoli/",
+     "quote": "DJ Doc Fu On at 11 PM until close"
+    },
+    {
+     "url": "https://partiful.com/e/7qj8nvoHdBufVlGlNKS0",
+     "quote": "If you're still standing, DJ Doc Fu on at 11 to keep things moving until close. FREE entry!"
+    }
+   ]
+  },
+  {
+   "venue_name": "Blackbird",
+   "title": "NYE at Blackbird",
+   "url": "https://partiful.com/e/I74C7rz8dt5NVRrKtrr8",
+   "address": "2124 Market St, San Francisco, CA 94114",
+   "city": "San Francisco",
+   "start": "2026-12-31T21:00",
+   "end": null,
+   "price_text": null,
+   "why_borderline": "Only source is a public Partiful page hosted by an individual, not the bar's own channel; no end time and no explicit midnight toast ('enough champagne for a proper cheers'). The bar's own NYE page (https://www.blackbirdbar.com/event/new-years-eve-party-2026/) is last year's ('kicking 2025 to the curb').",
+   "notes": "Castro/Duboce Triangle cocktail bar. DJ Big Kev all night, champagne, decorations. Cover not stated for this year.",
+   "evidence": [
+    {
+     "url": "https://partiful.com/e/I74C7rz8dt5NVRrKtrr8",
+     "quote": "Thu, Dec 31 at 9pm · Blackbird Bar, San Francisco"
+    },
+    {
+     "url": "https://partiful.com/e/I74C7rz8dt5NVRrKtrr8",
+     "quote": "\"startDate\": \"2027-01-01T05:00:00.000Z\" ... \"createdAt\": \"2026-12-05T17:39:27.952Z\""
+    },
+    {
+     "url": "https://partiful.com/e/I74C7rz8dt5NVRrKtrr8",
+     "quote": "Come dressed for a night of dancing sparkles, our disco balls & enough champagne for a proper cheers! See you at Blackbird on the 31st!!"
+    }
+   ]
+  },
+  {
+   "venue_name": "The Plough and Stars",
+   "title": "New Years Eve: Low Bote (80s & 90s Flashback)",
+   "url": "https://www.theploughandstars.com/",
+   "address": "116 Clement Street, San Francisco, CA",
+   "city": "San Francisco",
+   "start": "2026-12-31T21:00",
+   "end": null,
+   "price_text": null,
+   "why_borderline": "No event-specific URL (the pub publishes one monthly calendar on its homepage) and no posted end time or midnight toast; only the pub's Thursday hours (4pm-2am) and 'All shows start at 9pm' are stated.",
+   "notes": "Inner Richmond Irish pub with live music. Calendar entry for Dec 31 in the 'December 2026 Calendar'. Cover not stated for this night (site says there is a cover charge on Friday and Saturday nights; Dec 31 is a Thursday).",
+   "evidence": [
+    {
+     "url": "https://www.theploughandstars.com/",
+     "quote": "December 2026 Calendar ... 31 New Years Eve Low Bote 80s & 90s Flashback"
+    },
+    {
+     "url": "https://www.theploughandstars.com/",
+     "quote": "All shows start at 9pm unless otherwise indicated."
+    },
+    {
+     "url": "https://www.theploughandstars.com/",
+     "quote": "Page last updated Thursday, December 10, 2026"
+    }
+   ]
+  },
+  {
+   "venue_name": "Tupelo",
+   "title": "II Funky Shus wit Nu Soles with DJ Kevvy Kev",
+   "url": "https://www.tupelosf.com/#music-calendar",
+   "address": "1337 Grant Ave, San Francisco, CA",
+   "city": "San Francisco",
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T01:30",
+   "price_text": null,
+   "why_borderline": "No event-specific URL (homepage live-music calendar only) and the calendar shows no year; not billed as a New Year's Eve event, though the posted time runs to 1:30 AM. Year inferred from the calendar running continuously from 'Thursday December 17th' (today).",
+   "notes": "North Beach bar with nightly live music; 7-piece funk band plus DJ. Cover not stated.",
+   "evidence": [
+    {
+     "url": "https://www.tupelosf.com/",
+     "quote": "Thursday December 31st 9:00PM - 1:30AM II Funky Shus wit Nu Soles with DJ Kevvy Kev Super bad 7 piece Funk band. You'll be shaking that booty all night!!!"
+    }
+   ]
+  },
+  {
+   "venue_name": "Keys Jazz Bistro",
+   "title": "New Year's Eve at \"El Matador!\" with Lavay Smith and her Red Hot Skillet Lickers (11pm show)",
+   "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
+   "address": "498 Broadway, San Francisco, CA 94133",
+   "city": "San Francisco",
+   "start": "2026-12-31T23:00",
+   "end": null,
+   "price_text": "$50 per ticket, per show; $120 VIP (6pm reception + all three shows)",
+   "why_borderline": "No posted end time at or after midnight and no explicit countdown/toast on the venue page: the last of three shows starts at 11 PM and the page says 'Ring in the New Year', but the only end time (1:00 AM) comes from the OffbeatSF aggregator.",
+   "notes": "North Beach jazz club. Shows at 7pm, 9pm and 11pm sold separately at $50 each; $120 VIP ticket adds a 6pm champagne reception and all three shows. Only the 11pm show would cross midnight. First come, first served seating.",
+   "evidence": [
+    {
+     "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
+     "quote": "Thursday, December 31, 2026 @ 11pm"
+    },
+    {
+     "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
+     "quote": "Ring in the New Year like it’s 1959!"
+    },
+    {
+     "url": "https://keysjazzbistro.com/event/new-years-eve-at-el-matador-with-lavay-smith-and-her-red-hot-skillet-lickers/",
+     "quote": "Tickets: $50 per ticket, per show or purchase the 6pm VIP ticket ($120) for a champagne reception and all three shows!"
+    },
+    {
+     "url": "https://offbeatsf.com/event/lavay-smith-her-red-hot-skillet-lickers-5/2026-12-31/",
+     "quote": "start_date 2026-12-31 18:00:00, end_date 2027-01-01 01:00:00 (OffbeatSF events API)"
+    }
+   ]
+  },
+  {
+   "venue_name": "Astra at The St. Regis San Francisco",
+   "title": "New Year's Eve Dinner at Astra, The St. Regis San Francisco",
+   "url": "https://event.marriott.com/sfoxr-the-st-regis-san-francisco/events/san-francisco/new-years-eve-dinner",
+   "address": "125 Third Street, San Francisco, CA 94103",
+   "city": "San Francisco",
+   "start": "2026-12-31T19:00",
+   "end": "2027-01-01T00:30",
+   "price_text": null,
+   "why_borderline": "Seated prix-fixe hotel dinner (the task excludes dinner-only events), although it runs past midnight with live jazz and a midnight champagne sabrage. The official page is behind Cloudflare for curl and was read through the WebFetch tool; the SF Station listing gives a different start (5:30pm). Price not published ('Pricing N/A').",
+   "notes": "Live jazz (guitarist Terrence Brewer, pianist Tim Campbell), champagne-paired prix fixe menu, midnight sabrage. Reservations via OpenTable Experiences.",
+   "evidence": [
+    {
+     "url": "https://event.marriott.com/sfoxr-the-st-regis-san-francisco/events/san-francisco/new-years-eve-dinner",
+     "quote": "December 31, 2026 to January 01, 2027 ... 7:00 PM - 12:30 AM"
+    },
+    {
+     "url": "https://event.marriott.com/sfoxr-the-st-regis-san-francisco/events/san-francisco/new-years-eve-dinner",
+     "quote": "Celebrate New Year’s Eve at The St. Regis with an evening of live music and exquisite dining."
+    },
+    {
+     "url": "https://www.sfstation.com/celebrate-new-year-s-eve-at-the-st-regis-san-francisco-e15775397",
+     "quote": "Thu December 31, 2026 Celebrate New Year’s Eve at The St. Regis San Francisco at Astra at The St. Regis San Francisco ( 5:30pm-12:30am )"
+    },
+    {
+     "url": "https://www.sfstation.com/celebrate-new-year-s-eve-at-the-st-regis-san-francisco-e15775397",
+     "quote": "culminating in the midnight sabrage of Krug Grand Cuvée 170th Edition"
+    }
+   ]
+  }
+ ],
+ "considered_not_added": [
+  {
+   "venue": "Bardo Lounge & Supper Club",
+   "url": "https://www.visitoakland.com/event/bardo-nye-dinner/36287/",
+   "reason": "Dinner seating only as far as official pages show. Visit Oakland lists a $130 prix-fixe 'Bardo NYE Dinner', 5:00 PM to 1:00 AM, with the line 'Countdown for those joining us on the late side', and links to an OpenTable prepaid dinner booking. Bardo's own site (home, /welcome, /reserve, /menus, /events-1) does not mention New Year's Eve at all, so no public party or countdown is confirmed by the venue. The OpenTable page could not be read (timed out)."
+  },
+  {
+   "venue": "Bar Shiru",
+   "url": "https://www.barshiru.com/whats-on",
+   "reason": "'New Year's Eve'ning at Bar Shiru' runs 6:00 PM to 9:00 PM on Dec 31, 2026, described by the venue as 'an early evening, low-key' party; ends before midnight."
+  },
+  {
+   "venue": "Quinn's Lighthouse (Comedy Oakland NYE Special, Show #1)",
+   "url": "https://www.eventbrite.com/e/2005243978720",
+   "reason": "7 PM early comedy show; same series as the two Comedy Oakland rows marked remove."
+  },
+  {
+   "venue": "Fluid510 (Oakland's New Year's Eve Comedy Bash 2027)",
+   "url": "https://www.eventbrite.com/e/oaklands-new-years-eve-comedy-bash-2027-tickets-2005635027357",
+   "reason": "8:00 PM to 10:00 PM; ends before midnight. Fluid510's late party (Dark Masquerade) is already listed."
+  },
+  {
+   "venue": "Mesa Maguey (HellaSecret Oakland NYE Comedy + Cocktail Bash 2027)",
+   "url": "https://www.eventbrite.com/e/hellasecret-oakland-new-years-eve-comedy-cocktail-bash-2027-tickets-2006078659272",
+   "reason": "8:00 PM to 9:30 PM; ends before midnight. The 10 PM show at the same venue is already listed."
+  },
+  {
+   "venue": "The Sound Room (New Years Eve Blues Bash!)",
+   "url": "https://www.eventbrite.com/e/new-years-eve-blues-bash-tickets-2003583640604",
+   "reason": "7:30 PM to 9:30 PM early show; the 10 PM show is already listed."
+  },
+  {
+   "venue": "Que Rico Nightclub",
+   "url": "https://www.quericonightclub.com/",
+   "reason": "Its site promotes 'Club Papi and Valentino Presents New Years Eve' with the same Eventbrite link as the existing listing (shown there at Next Level Nightclub, 341 13th St). Already on the map."
+  }
+ ],
+ "nothing_posted": {
+  "San Francisco": [
+   {
+    "venue_name": "Lookout",
+    "url": "https://www.lookoutsf.com/events",
+    "note": "Castro. Event calendar lists December 2026 through Mon 21, then January 2027; no Dec 31 entry."
+   },
+   {
+    "venue_name": "Lone Star Saloon",
+    "url": "https://lonestarsf.com/",
+    "note": "SoMa. Calendar shows Dec 28, 2026 then Jan 4, 2027; no Dec 31 entry."
+   },
+   {
+    "venue_name": "Hotel Utah Saloon",
+    "url": "https://www.hotelutah.com/",
+    "note": "SoMa. Show calendar goes from Sat Dec 19 to Fri Jan 1; no Dec 31 show."
+   },
+   {
+    "venue_name": "Neck of the Woods",
+    "url": "https://www.neckofthewoodssf.com/",
+    "note": "Richmond. Calendar shows Dec 28, Dec 29, then Jan 4; no Dec 31 event."
+   },
+   {
+    "venue_name": "Sundance Saloon",
+    "url": "https://www.sundancesaloon.org/",
+    "note": "Site states: 'We will not host a New Year's Eve dance this year.' Closed Thursday, December 31."
+   },
+   {
+    "venue_name": "The Royale",
+    "url": "https://www.theroyalesf.com/calendar",
+    "note": "Calendar entry for Thursday, December 31, 2026: 'Closed for Private Event, Happy New Year!'"
+   },
+   {
+    "venue_name": "Presidio Bowl",
+    "url": "https://www.presidiobowl.com/",
+    "note": "Holiday hours: 'New Years Eve – December 31st – 1pm-9pm'; closes before midnight."
+   },
+   {
+    "venue_name": "Comstock Saloon",
+    "url": "https://www.comstocksaloon.com/",
+    "note": "North Beach. Regular Thursday music only (Katy Stephan, listed 8-11 PM on OffbeatSF); no NYE event posted."
+   },
+   {
+    "venue_name": "Pier 23 Cafe",
+    "url": "https://www.pier23cafe.com/music",
+    "note": "Music calendar has a Dec 30 'bring in the new year EARLY' DJ set (4-7 PM) and nothing on Dec 31."
+   },
+   {
+    "venue_name": "Beach Chalet / Park Chalet",
+    "url": "https://www.beachchalet.com/new-years-eve",
+    "note": "Sunset/Ocean Beach. Dinner only: 'Thursday, December 31, seatings 4 to 8 PM, with a live jazz quartet'."
+   },
+   {
+    "venue_name": "BATS Improv (Bayfront Theatre, Fort Mason)",
+    "url": "https://www.eventbrite.com/e/bats-improv-presents-noir-new-years-123126-sho-tickets-1999541033056",
+    "note": "Has a Dec 31, 2026 show (Noir New Year's) but it runs 8:00-10:00 PM; early show, excluded."
+   },
+   {
+    "venue_name": "Barbarossa Lounge",
+    "url": "https://www.barbarossalounge.com/",
+    "note": "Only last year's listing ('Dec 31 WED 8PM-2AM Champagne Soiree'); Dec 31, 2026 is a Thursday. Nothing for this year."
+   },
+   {
+    "venue_name": "Wayfare Tavern",
+    "url": "https://luma.com/1ztzabnl",
+    "note": "Luma page is an old sold-out event ('usher in 2025'); no 2026 NYE party found on the restaurant's site."
+   },
+   {
+    "venue_name": "Charmaine's (San Francisco Proper Hotel)",
+    "url": "https://www.properhotel.com/hotels/san-francisco/eat-drink/charmaines/",
+    "note": "Web search found only past-year NYE listings (2024, 2025); no Dec 31, 2026 event page found. Venue page itself not fetched."
+   },
+   {
+    "venue_name": "Rise Over Run (The LINE SF)",
+    "url": "https://www.thelinehotel.com/san-francisco/events/",
+    "note": "Only an old undated NYE promotion (promo code NYE23) turned up in search; the linked page now returns 404."
+   },
+   {
+    "venue_name": "Irish Center (United Irish Cultural Center)",
+    "url": "https://irishcentersf.org/events/",
+    "note": "Sunset. December 2026 events list shows nothing on Dec 31."
+   },
+   {
+    "venue_name": "Napper Tandy",
+    "url": "https://sf.funcheap.com/napper-tandy-irish-years-party-4p-balloon-drop-toast-sf",
+    "note": "Mission. Annual 'Irish New Year' party found only for past years (latest listing Dec 31, 2025); bar's own site did not load."
+   },
+   {
+    "venue_name": "Peña Pachamama",
+    "url": "https://www.sfstation.com/new-years-eve-at-pachamama-e2457017",
+    "note": "North Beach. Only the Dec 31, 2025 listing found; venue site did not load."
+   },
+   {
+    "venue_name": "Bissap Baobab",
+    "url": "https://www.sfstation.com/baobab-new-year-eve-party-e2476681",
+    "note": "Mission. Only a Dec 31, 2024 NYE listing found; a farewell party was listed for Dec 20, 2025."
+   },
+   {
+    "venue_name": "Powerhouse",
+    "url": "https://www.powerhousebar.com/events",
+    "note": "SoMa. No NYE mention in page HTML (calendar may load by script); OutXOut lists only its regular Thursday 'Underwear Party' on Dec 31, an auto-generated recurring entry."
+   },
+   {
+    "venue_name": "The Edge",
+    "url": "https://www.edgesf.com/",
+    "note": "Castro. No NYE mention in page HTML; OutXOut lists only the regular Thursday 'Monster Show' on Dec 31 (auto-generated recurring entry)."
+   },
+   {
+    "venue_name": "Midnight Sun",
+    "url": "https://www.midnightsunsf.com/",
+    "note": "Castro. No NYE mention in page HTML or web search (calendar not readable without JavaScript)."
+   },
+   {
+    "venue_name": "Hi Tops",
+    "url": "https://www.hitopsbar.com/events",
+    "note": "Castro. No NYE mention in page HTML or web search (calendar not readable without JavaScript)."
+   },
+   {
+    "venue_name": "Zeitgeist",
+    "url": "https://www.zeitgeistsf.com/events",
+    "note": "Mission. No NYE mention in page HTML or web search."
+   },
+   {
+    "venue_name": "Elixir",
+    "url": "https://www.elixirsf.com/",
+    "note": "Mission. No NYE mention in page HTML or web search."
+   },
+   {
+    "venue_name": "Brick & Mortar Music Hall",
+    "url": "https://www.brickandmortarmusic.com/",
+    "note": "Mission. No NYE mention in page HTML or web search (calendar loads by script)."
+   },
+   {
+    "venue_name": "Thee Parkside",
+    "url": "https://www.theeparkside.com/",
+    "note": "Potrero Hill. No NYE mention in page HTML or web search (calendar loads by script)."
+   },
+   {
+    "venue_name": "Cafe du Nord",
+    "url": "https://cafedunord.com/",
+    "note": "Castro/Upper Market. Listing shows January 2027 dates only; no Dec 31 show."
+   },
+   {
+    "venue_name": "Maggie McGarry's",
+    "url": "https://www.maggiemcgarrys.com/events",
+    "note": "North Beach. Events page returns 'No event found!'."
+   },
+   {
+    "venue_name": "Monroe",
+    "url": "https://www.monroesf.com/",
+    "note": "North Beach. No NYE mention in page HTML or web search."
+   },
+   {
+    "venue_name": "The Riptide",
+    "url": "https://www.riptidesf.com/",
+    "note": "Sunset. Site is a script-only app that could not be read; web search found only its New Year's Day plunge party."
+   },
+   {
+    "venue_name": "SPIN San Francisco",
+    "url": "https://wearespin.com/location/san-francisco/events/",
+    "note": "SoMa. No NYE event on the events page."
+   },
+   {
+    "venue_name": "Apéro Club (RA 'Local 500 [SF] presents: NYE')",
+    "url": "https://ra.co/events/2591052",
+    "note": "Listed under RA's San Francisco/Oakland region but the venue is in Santa Cruz ('make their Santa Cruz debut'); excluded."
+   },
+   {
+    "venue_name": "Luna Sea Lounge",
+    "url": "https://dothebay.com/events/2026/12/31/new-year-s-eve-party-with-dj-bfresh-tickets",
+    "note": "DoTheBay Dec 31 listing, but the venue is in Walnut Creek; excluded."
+   }
+  ],
+  "Oakland": [
+   {
+    "venue": "Eli's Mile High Club",
+    "url": "https://www.elismilehighclub.com/shows",
+    "note": "Rendered calendar ('The Month's Events', December 2026) is empty for every day, including Dec 31."
+   },
+   {
+    "venue": "Elbo Room Jack London",
+    "url": "https://www.elboroomjacklondon.com/upcoming-events",
+    "note": "Rendered calendar for December 2026 is empty for every day, including Dec 31."
+   },
+   {
+    "venue": "Crybaby",
+    "url": "https://crybaby.live/events/",
+    "note": "Page says 'There are currently no upcoming events.'; calendar feed for Dec 2026-Jan 2027 returned nothing."
+   },
+   {
+    "venue": "The New Parish",
+    "url": "https://thenewparish.com/",
+    "note": "Page says 'There are currently no upcoming events.'; calendar feed for Dec 2026-Jan 2027 returned nothing."
+   },
+   {
+    "venue": "Starline Social Club",
+    "url": "https://www.starlinesocialclub.com/calendar/",
+    "note": "Upcoming Events shows 'There were no results found.'"
+   },
+   {
+    "venue": "Low Bar",
+    "url": "https://www.lowbaroakland.com/new-year-s-at-low-bar",
+    "note": "A 'New Year's at Low Bar' page exists but has no content; nothing for Dec 31 on https://www.lowbaroakland.com/event-calendar."
+   },
+   {
+    "venue": "Viridian",
+    "url": "https://www.viridianbar.com/",
+    "note": "Only holiday notice is 'Closed Fri, Jan 1 for New Year's Day'; no NYE event posted."
+   },
+   {
+    "venue": "The Legionnaire Saloon",
+    "url": "https://legionnairesaloon.com/calendar",
+    "note": "Calendar shows only previous events (latest January 2025; the last NYE entry is the Dec 31, 2024 Karaoke Ball)."
+   },
+   {
+    "venue": "Friends and Family",
+    "url": "https://www.friendsandfamilybar.com/",
+    "note": "No events or NYE mention on the site."
+   },
+   {
+    "venue": "Heinold's First and Last Chance Saloon",
+    "url": "https://www.heinoldsfirstandlastchance.com/",
+    "note": "No events section or NYE mention."
+   },
+   {
+    "venue": "Brix 581",
+    "url": "https://brix581.com/",
+    "note": "No NYE mention on the homepage."
+   },
+   {
+    "venue": "Paramount Theatre",
+    "url": "https://www.paramountoakland.org/events",
+    "note": "Nothing between The Nutcracker (Dec 20, 2026) and Jan 17, 2027."
+   },
+   {
+    "venue": "Oakland Arena",
+    "url": "https://www.theoaklandarena.com/events",
+    "note": "Nothing between Dec 19, 2026 and Jan 24, 2027."
+   },
+   {
+    "venue": "Night Heron",
+    "url": "https://www.nightheronoakland.com/events.html",
+    "note": "Events page lists no events (points to a Linktree)."
+   },
+   {
+    "venue": "Cafe Van Kleef",
+    "url": "https://cafevankleef.com/",
+    "note": "No NYE mention."
+   },
+   {
+    "venue": "Oakland Secret",
+    "url": "https://www.oaklandsecret.com/recent-events",
+    "note": "No NYE mention."
+   },
+   {
+    "venue": "Scott's Seafood (Jack London Square)",
+    "url": "https://www.scottsjls.com/events",
+    "note": "Events page is private-event booking only."
+   },
+   {
+    "venue": "Eve's Waterfront",
+    "url": "https://www.eveswaterfront.com/",
+    "note": "No NYE event; site says weekend brunch is closed for the rest of December."
+   },
+   {
+    "venue": "Lake Chalet",
+    "url": "https://www.thelakechalet.com/",
+    "note": "'Open for holiday celebrations on Christmas Eve, New Year's Eve' - regular dining and prix fixe only, no party or countdown posted."
+   }
+  ]
+ },
+ "lead_sources_checked": [
+  {
+   "source": "mothersf.com event page",
+   "result": "verified, added"
+  },
+  {
+   "source": "Funcheap NYE category (4 pages) and Dec 31 day page",
+   "result": "all SF items already on the map or not qualifying (early/outside SF); no additions"
+  },
+  {
+   "source": "SF Station Dec 31, 2026 calendar (3 pages)",
+   "result": "Waterbar added; St. Regis dinner borderline"
+  },
+  {
+   "source": "DoTheBay Dec 31, 2026 calendar (5 pages)",
+   "result": "Cheaper Than Therapy late show added; rest already listed or outside SF"
+  },
+  {
+   "source": "SF Queer (sfqueer.com) public Google Calendar feed",
+   "result": "no entries for Dec 31, 2026 (feed's latest December date is Dec 19)"
+  },
+  {
+   "source": "7x7 NYE roundup",
+   "result": "only the 2025 and 2024 editions were found in search; no 2026 roundup located"
+  },
+  {
+   "source": "Partiful SF explore page",
+   "result": "Decentered house party added; Savoy Tivoli and Blackbird borderline; Temple NO BASIC already listed"
+  },
+  {
+   "source": "DICE (web search of dice.fm)",
+   "result": "Kilowatt, Bella, Knockout, Halcyon, Castle Rave: all already listed"
+  },
+  {
+   "source": "Posh (web search of posh.vip)",
+   "result": "no San Francisco NYE listings surfaced beyond the 3 already on the map; Posh explore page is script-only"
+  },
+  {
+   "source": "Tixr (web search of tixr.com)",
+   "result": "only Public Works BOOF (already listed) for this year; site blocks direct fetch (403)"
+  },
+  {
+   "source": "Shotgun (web search of shotgun.live)",
+   "result": "BOOF (already listed); 'Break-A-Leg x 6speed' is at Transmission in Washington DC; site rate-limited direct fetch (429)"
+  },
+  {
+   "source": "Luma (web search)",
+   "result": "Wayfare Tavern and Bar Jamon pages are last year's; nothing dated Dec 31, 2026 that is public"
+  },
+  {
+   "source": "OutXOut SF Dec 31 list",
+   "result": "Stud, Jolene's, SF Eagle already listed; other two are auto-generated weekly entries"
+  },
+  {
+   "source": "OffbeatSF live-music events API (Dec 31)",
+   "result": "The Deluxe added; Keys Jazz Bistro borderline; others end before midnight"
+  },
+  {
+   "source": "Techno Airlines SF/Oakland December list",
+   "result": "all SF items already listed; Apero Club is Santa Cruz"
+  },
+  {
+   "source": "SF Tourism Tips, KQED, BARTable, SF Examiner roundups",
+   "result": "KQED confirmed Cheaper Than Therapy; BARTable and Examiner pages are the 2025 editions"
+  },
+  {
+   "source": "Direct venue-site scan (about 130 URLs)",
+   "result": "Boom Boom Room, Biscuits and Blues, Tonga Room added; Plough and Stars, Tupelo borderline"
+  }
+ ]
+}

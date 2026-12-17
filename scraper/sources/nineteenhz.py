@@ -4,7 +4,7 @@ import re
 import sys
 
 from ..http import fetch
-from ..model import door_signal, make_event, parse_price_text
+from ..model import make_event, parse_price_text
 
 URL = "https://19hz.info/eventlisting_BayArea.php"
 ROW = re.compile(r"<tr>(.*?)</tr>", re.S)
@@ -52,7 +52,9 @@ def collect():
             start=f"2026-12-31T{t}", price_min=mn, price_max=mx, price_text=price or None,
             is_free=free, status="unknown",
             genres=[g.strip() for g in _text(cells[2]).split(",") if g.strip()],
-            extra={"door": door_signal(price) or bool(re.search(r"\bpre\b|b4|before", price, re.I)),
+            # 19hz prices like "$20 pre / $30 door" list a door price, but say nothing about whether the door
+            # opens once presale sells out, so they never mark an event as having door tickets.
+            extra={"door": False,
                    "age": price_age.split("|")[1].strip() if "|" in price_age else None,
                    "organizer": _text(cells[4]) if len(cells) > 4 else None}))
     print(f"  19hz: {len(events)} events", file=sys.stderr)
