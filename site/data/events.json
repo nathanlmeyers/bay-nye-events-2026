@@ -1,12 +1,10 @@
 {
  "meta": {
-  "last_updated": "2026-12-17T19:36:57+00:00",
+  "last_updated": "2026-12-17T19:40:34+00:00",
   "sources": {
    "eventbrite": {
-    "ok": false,
-    "error": "0 events returned",
-    "count": 126,
-    "reused_previous": true
+    "ok": true,
+    "count": 134
    },
    "ra": {
     "ok": true,
@@ -28,11 +26,11 @@
     "Oakland": 39
    },
    "by_status": {
-    "available": 160,
+    "available": 159,
     "door_only": 5,
     "free_rsvp": 5,
     "sold_out": 5,
-    "sold_out_door": 1,
+    "sold_out_door": 2,
     "unknown": 15
    },
    "with_price": 177,
@@ -40,9 +38,9 @@
     "eventbrite": 125,
     "ra": 19,
     "19hz": 34,
-    "manual": 161
+    "manual": 158
    },
-   "rejected": 14
+   "rejected": 16
   }
  },
  "events": [
@@ -92,7 +90,7 @@
     "door": true,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003962839799",
@@ -160,11 +158,9 @@
    },
    "merged_ids": [
     "eventbrite:2003962839799",
-    "manual:5ead4b7d282c",
     "manual:5ead4b7d282c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005773637945",
@@ -223,11 +219,9 @@
    },
    "merged_ids": [
     "eventbrite:2005773637945",
-    "manual:f15d26f43373",
     "manual:f15d26f43373"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004692581476",
@@ -285,8 +279,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2002476479054",
@@ -355,11 +348,9 @@
    },
    "merged_ids": [
     "eventbrite:2002476479054",
-    "manual:b065c4f2d44c",
     "manual:b065c4f2d44c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006823276442",
@@ -405,7 +396,7 @@
     "party",
     "r&b"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172369697%2F2953715958711%2F1%2Foriginal.20251205-053411?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=af409e53233039858c1aab1614ef4d21",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172369697%2F2953715958711%2F1%2Foriginal.20251205-053411?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3aee1e37c87366433dbbda807c772599",
    "tags": [],
    "extra": {
     "summary": "Ring in 2027 at Bubbles & Beats, Lucy Blue’s exclusive New Year’s Eve celebration in the heart of Oakland.",
@@ -415,11 +406,9 @@
    },
    "merged_ids": [
     "eventbrite:2006823276442",
-    "manual:e53fb4ce1abd",
     "manual:e53fb4ce1abd"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:f1b182db46f5",
@@ -466,7 +455,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005578276614",
@@ -506,7 +495,7 @@
     "bay area rap",
     "hip hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199229514%2F3022509662176%2F1%2Foriginal.20261204-233042?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ff864eacc763ee2c0ca6362ef80a1cd",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199229514%2F3022509662176%2F1%2Foriginal.20261204-233042?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2a2bbbbd8f02937fc73941c5262c9ee3",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -528,11 +517,9 @@
    },
    "merged_ids": [
     "eventbrite:2005578276614",
-    "manual:d43d8f8b818a",
     "manual:d43d8f8b818a"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004610760748",
@@ -597,11 +584,9 @@
    },
    "merged_ids": [
     "eventbrite:2004610760748",
-    "manual:d752b4f0bcc4",
     "manual:d752b4f0bcc4"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:48099e086078",
@@ -650,7 +635,7 @@
     "door": true,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:879b7840412d",
@@ -696,7 +681,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006820257412",
@@ -732,7 +717,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199950014%2F20454905012%2F1%2Foriginal.20261217-035136?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e2aaced6e82c5d0dfd9cb9c36d201744",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199950014%2F20454905012%2F1%2Foriginal.20261217-035136?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=794c87faf8e600e2e1b67708e726a1a2",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -754,8 +739,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1997442105106",
@@ -816,11 +800,9 @@
    },
    "merged_ids": [
     "eventbrite:1997442105106",
-    "manual:1346326d7112",
     "manual:1346326d7112"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:8febabeca276",
@@ -868,7 +850,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005498675525",
@@ -922,7 +904,7 @@
     "edm",
     "variety show"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198731282%2F148131310193%2F1%2Foriginal.20261126-094533?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9759f337f1ad7f49751dd93caf4c7bc2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198731282%2F148131310193%2F1%2Foriginal.20261126-094533?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=37aab489d5baddfdc4acd8d37be524cf",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -946,12 +928,9 @@
    "merged_ids": [
     "eventbrite:2005498675525",
     "manual:5f83d2a431bd",
-    "19hz:fluid510-dark-masquerade-nye-circus-variety-show-party",
-    "manual:5f83d2a431bd",
     "19hz:fluid510-dark-masquerade-nye-circus-variety-show-party"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004570118185",
@@ -1017,11 +996,9 @@
    },
    "merged_ids": [
     "eventbrite:2004570118185",
-    "manual:f60496beaa5f",
     "manual:f60496beaa5f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:6eaca11e4d53",
@@ -1068,7 +1045,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:c7569c0b1090",
@@ -1117,7 +1094,7 @@
     "midnight": true,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2598992",
@@ -1174,7 +1151,7 @@
     "ra:2598992",
     "19hz:there-there-nsfw-nye-euphemia-estrella-oshe"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006881209722",
@@ -1215,7 +1192,7 @@
     "pop",
     "throwbacks"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199857544%2F201382707796%2F1%2Foriginal.20261215-201239?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1bcb5c6b9127c7d9ef482d8ed6531baa",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199857544%2F201382707796%2F1%2Foriginal.20261215-201239?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d56dc8e970d513e1db9b65c245c93c57",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -1234,11 +1211,9 @@
    },
    "merged_ids": [
     "eventbrite:2006881209722",
-    "manual:0493872ba143",
     "manual:0493872ba143"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006810613567",
@@ -1278,7 +1253,7 @@
     "dj",
     "party"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199797820%2F2140340071873%2F1%2Foriginal.20261215-000717?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.493&fp-y=0.039&s=421c7ba6de89f879b0e6c3b1ef0b2368",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199797820%2F2140340071873%2F1%2Foriginal.20261215-000717?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.493&fp-y=0.039&s=a5fca0f699fdce11fe4ed93cdbb884a0",
    "tags": [
     "Food",
     "Food & Drink",
@@ -1299,11 +1274,9 @@
    },
    "merged_ids": [
     "eventbrite:2006810613567",
-    "manual:7819feddd36e",
     "manual:7819feddd36e"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006366551365",
@@ -1348,7 +1321,7 @@
     "jersey club",
     "soca"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199956102%2F69410529231%2F1%2Foriginal.20261217-071717?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.243&s=ee4603e1ea4105d20fd6b828111ba41d",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199956102%2F69410529231%2F1%2Foriginal.20261217-071717?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.243&s=ceefa4dd1c36f976eaff0c30f2be50a7",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -1371,11 +1344,9 @@
    },
    "merged_ids": [
     "eventbrite:2006366551365",
-    "manual:de9740628bad",
     "manual:de9740628bad"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:172c923b6ebd",
@@ -1423,7 +1394,7 @@
     "midnight": true,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:b504b928a8fa",
@@ -1471,7 +1442,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:a8c994d3db13",
@@ -1519,7 +1490,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "19hz:7th-west-recreation-14-ft-jordnmoody-khariszma-bing2bong-ratchael-beats-b2b-ekle",
@@ -1566,7 +1537,7 @@
     "organizer": "Sounds of the Soil",
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005018354873",
@@ -1637,11 +1608,9 @@
    },
    "merged_ids": [
     "eventbrite:2005018354873",
-    "manual:62443c50c9d1",
     "manual:62443c50c9d1"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006367821163",
@@ -1682,7 +1651,7 @@
     "dj",
     "queer"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199537255%2F335729438683%2F1%2Foriginal.20261210-084315?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=549316f177449963daaf6876fd152773",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199537255%2F335729438683%2F1%2Foriginal.20261210-084315?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bc0a31f3a05402b7509b387241da0c91",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -1706,11 +1675,9 @@
    },
    "merged_ids": [
     "eventbrite:2006367821163",
-    "manual:c5c3012e8e86",
     "manual:c5c3012e8e86"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005347146297",
@@ -1775,11 +1742,9 @@
    },
    "merged_ids": [
     "eventbrite:2005347146297",
-    "manual:c46c5ab50e01",
     "manual:c46c5ab50e01"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004845093644",
@@ -1837,8 +1802,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005728190009",
@@ -1897,11 +1861,9 @@
    },
    "merged_ids": [
     "eventbrite:2005728190009",
-    "manual:5d4ddab13df5",
     "manual:5d4ddab13df5"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004871649072",
@@ -1964,11 +1926,9 @@
    },
    "merged_ids": [
     "eventbrite:2004871649072",
-    "manual:964d97852002",
     "manual:964d97852002"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:4bd66cf0879d",
@@ -2015,7 +1975,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:537704465152",
@@ -2074,7 +2034,7 @@
     "manual:537704465152",
     "19hz:continental-club-form-nye"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006367841223",
@@ -2113,7 +2073,7 @@
    "genres": [
     "latin house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199541526%2F403922707321%2F1%2Foriginal.20261210-102100?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.558&fp-y=0.208&s=c862f42fe0cf189459bb91b397a94884",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199541526%2F403922707321%2F1%2Foriginal.20261210-102100?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.558&fp-y=0.208&s=4d7a5da984301dd1d3eff99f9f0b0780",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -2133,11 +2093,9 @@
    },
    "merged_ids": [
     "eventbrite:2006367841223",
-    "manual:b59d01cef6e8",
     "manual:b59d01cef6e8"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006476611558",
@@ -2173,7 +2131,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199602336%2F273705222228%2F1%2Foriginal.20261211-054812?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9e4b494ab3d27e1ba01d5ff4cfece1e7",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199602336%2F273705222228%2F1%2Foriginal.20261211-054812?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=02b4fc40c28f49e35d29e64b80df35ef",
    "tags": [
     "EDM / Electronic",
     "Music",
@@ -2191,8 +2149,7 @@
     "midnight": false,
     "time_corrected": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004357180282",
@@ -2256,11 +2213,9 @@
    },
    "merged_ids": [
     "eventbrite:2004357180282",
-    "manual:cbbbfc447c55",
     "manual:cbbbfc447c55"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003584159155",
@@ -2312,8 +2267,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:84150dfd6c8f",
@@ -2362,7 +2316,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:ce21054767cc",
@@ -2409,7 +2363,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:302ade856b29",
@@ -2457,7 +2411,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:4cf737c01788",
@@ -2506,7 +2460,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005818429919",
@@ -2567,11 +2521,9 @@
    },
    "merged_ids": [
     "eventbrite:2005818429919",
-    "manual:eb56c8a99e01",
     "manual:eb56c8a99e01"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005654300002",
@@ -2642,11 +2594,9 @@
    },
    "merged_ids": [
     "eventbrite:2005654300002",
-    "manual:1286213e3668",
     "manual:1286213e3668"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006008108252",
@@ -2714,11 +2664,9 @@
    },
    "merged_ids": [
     "eventbrite:2006008108252",
-    "manual:09fe037476e2",
     "manual:09fe037476e2"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:92a7e4129159",
@@ -2764,7 +2712,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005821890269",
@@ -2835,11 +2783,9 @@
    },
    "merged_ids": [
     "eventbrite:2005821890269",
-    "manual:d0c396976def",
     "manual:d0c396976def"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2001898571517",
@@ -2913,12 +2859,9 @@
    "merged_ids": [
     "eventbrite:2001898571517",
     "manual:af84df20b7c7",
-    "manual:d2022c59cd92",
-    "manual:af84df20b7c7",
     "manual:d2022c59cd92"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1999071967067",
@@ -2959,7 +2902,7 @@
     "dj",
     "live band"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311988%2F242704999118%2F1%2Foriginal.20261207-035708?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.545&fp-y=0.479&s=c40e9379ecc09907155ddfc54b754b1d",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311988%2F242704999118%2F1%2Foriginal.20261207-035708?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.545&fp-y=0.479&s=cdfd6c7acacbdcf1c6219139a40520c9",
    "tags": [
     "Alternative",
     "Music",
@@ -2978,11 +2921,9 @@
    },
    "merged_ids": [
     "eventbrite:1999071967067",
-    "manual:7369a514d81b",
     "manual:7369a514d81b"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1985360864791",
@@ -3036,7 +2977,7 @@
    "genres": [
     "bar crawl"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180026965%2F412671342061%2F1%2Foriginal.20260317-101043?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72db582c6106a682eceb8d74596c27f2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180026965%2F412671342061%2F1%2Foriginal.20260317-101043?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2428d3a992c34698e823e4b07ce7640",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -3062,13 +3003,9 @@
     "eventbrite:1985360864791",
     "manual:83b430382f08",
     "manual:d54ba5d88026",
-    "manual:1367373cc9aa",
-    "manual:83b430382f08",
-    "manual:d54ba5d88026",
     "manual:1367373cc9aa"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005833451850",
@@ -3104,7 +3041,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199532862%2F3013727011983%2F1%2Foriginal.20261210-054225?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=04e11b05f6b225c7091ab3488d8bee3e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199532862%2F3013727011983%2F1%2Foriginal.20261210-054225?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd70be58a58aad02b59c4502e9688c1d",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -3120,8 +3057,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004625288200",
@@ -3175,11 +3111,9 @@
    },
    "merged_ids": [
     "eventbrite:2004625288200",
-    "manual:923ece387a3e",
     "manual:923ece387a3e"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005830164016",
@@ -3244,11 +3178,9 @@
    },
    "merged_ids": [
     "eventbrite:2005830164016",
-    "manual:d887e14ad74c",
     "manual:d887e14ad74c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:d89324d03c72",
@@ -3295,7 +3227,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006625573106",
@@ -3341,7 +3273,7 @@
     "live band",
     "salsa"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199684723%2F149684996395%2F1%2Foriginal.20261212-203725?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f56abc5d4bfdbdf5d382756deda6c9b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199684723%2F149684996395%2F1%2Foriginal.20261212-203725?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bda25ff7dfb607eeabd8cfce08fc24e1",
    "tags": [
     "Latin",
     "Music",
@@ -3365,11 +3297,9 @@
    },
    "merged_ids": [
     "eventbrite:2006625573106",
-    "manual:17c3c07a0c2f",
     "manual:17c3c07a0c2f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004690603560",
@@ -3437,11 +3367,9 @@
    },
    "merged_ids": [
     "eventbrite:2004690603560",
-    "manual:15b4b7668cdd",
     "manual:15b4b7668cdd"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005428046271",
@@ -3477,7 +3405,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198647871%2F146401415103%2F1%2Foriginal.20261124-231055?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=87b5a4614ff84b6e622589b18ab0ab87",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198647871%2F146401415103%2F1%2Foriginal.20261124-231055?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e2411df838c7abb895169e217023dca5",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -3499,8 +3427,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003858512754",
@@ -3565,11 +3492,9 @@
    },
    "merged_ids": [
     "eventbrite:2003858512754",
-    "manual:a52157b6d9d1",
     "manual:a52157b6d9d1"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2552124",
@@ -3634,7 +3559,7 @@
     "manual:621dce963a08",
     "19hz:1015-folsom-above-beyond"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:a182b30f90a4",
@@ -3682,7 +3607,7 @@
     "midnight": false,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006015813298",
@@ -3746,11 +3671,9 @@
    },
    "merged_ids": [
     "eventbrite:2006015813298",
-    "manual:be630b1cdb72",
     "manual:be630b1cdb72"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004939328503",
@@ -3776,16 +3699,6 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/2006477849260",
      "origin": "manual"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-tickets-2006890922774",
-     "origin": "eventbrite"
     }
    ],
    "sources": [
@@ -3819,7 +3732,7 @@
     "open format",
     "reggaeton"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198851240%2F319442407985%2F1%2Foriginal.20261129-045201?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8601de98d5663a5fa700f746fd75a077",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198851240%2F319442407985%2F1%2Foriginal.20261129-045201?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e374b3f6747ad9b05365e2eaded3f81",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -3846,16 +3759,9 @@
     "manual:cec104afdf47",
     "manual:ec8108556a6d",
     "manual:97c769855125",
-    "19hz:the-valencia-room-steal-the-show-baytvn-is-that-jerel-countdown-new-year-s-eve",
-    "eventbrite:2006477849260",
-    "eventbrite:2006890922774",
-    "manual:cec104afdf47",
-    "manual:ec8108556a6d",
-    "manual:97c769855125",
     "19hz:the-valencia-room-steal-the-show-baytvn-is-that-jerel-countdown-new-year-s-eve"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:6e1a9518b0da",
@@ -3904,7 +3810,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005831286373",
@@ -3984,12 +3890,9 @@
    "merged_ids": [
     "eventbrite:2005831286373",
     "manual:90635623f5e2",
-    "19hz:make-out-room-disco-plastique-dj-2shy-shy-dj-melt-w-u",
-    "manual:90635623f5e2",
     "19hz:make-out-room-disco-plastique-dj-2shy-shy-dj-melt-w-u"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004088997139",
@@ -4029,7 +3932,7 @@
     "dance",
     "gala"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197351998%2F2762726495901%2F1%2Foriginal.20261105-153843?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8a36d46f62526315972806dba7c61927",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197351998%2F2762726495901%2F1%2Foriginal.20261105-153843?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1487fd8b746d3f5f69028e5061aa7e3a",
    "tags": [
     "R&B",
     "Music",
@@ -4053,11 +3956,9 @@
    },
    "merged_ids": [
     "eventbrite:2004088997139",
-    "manual:b0e14c4994aa",
     "manual:b0e14c4994aa"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006093247907",
@@ -4123,12 +4024,76 @@
    "merged_ids": [
     "eventbrite:2006093247907",
     "manual:b7ebf0b03fa2",
-    "19hz:gold-bar-distillery-dayfall-nocturna-natasha-diggs-miguel-migs-mr-v-jasmine-infi",
-    "manual:b7ebf0b03fa2",
     "19hz:gold-bar-distillery-dayfall-nocturna-natasha-diggs-miguel-migs-mr-v-jasmine-infi"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
+  },
+  {
+   "id": "eventbrite:2006477849260",
+   "title": "El Ultimo Perreo NYE 2027: Reggaeton + Dembow at The Valencia Room SF",
+   "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-tickets-2006890922774",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "venue": {
+    "name": "The Valencia Room",
+    "address": "647 Valencia Street, San Francisco, CA 94110",
+    "city": "San Francisco",
+    "lat": 37.762314044588,
+    "lng": -122.421563944322,
+    "type": "club",
+    "geo": "curated"
+   },
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 0.0,
+    "max": 74.84,
+    "text": "$0–$74.84",
+    "is_free": false,
+    "display": "Free–$75"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199603132%2F25592225275%2F1%2Foriginal.20261211-061618?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=49d10371d61892af13b45f4dd9300a47",
+   "tags": [
+    "Latin",
+    "Music",
+    "Party or Social Gathering",
+    "dance",
+    "party",
+    "latin",
+    "nightlife",
+    "reggaeton",
+    "dembow",
+    "sanfrancisco",
+    "latinmusic",
+    "nye",
+    "socialsf"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 with reggaeton, dembow and Latin hits at The Valencia Room SF. Thursday Dec 31, doors 8PM. NYE party in the Mission.",
+    "organizer": null,
+    "door": false,
+    "midnight": true
+   },
+   "merged_ids": [
+    "eventbrite:2006477849260",
+    "eventbrite:2006890922774"
+   ],
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006902949747",
@@ -4164,7 +4129,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881644%2F171723859036%2F1%2Foriginal.20261216-034224?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2edce884dc4f1d2646c8ecb71a4692ba",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881644%2F171723859036%2F1%2Foriginal.20261216-034224?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3f1b0d38b075e7563ad9d6d9d58e69af",
    "tags": [
     "R&B",
     "Music",
@@ -4181,8 +4146,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:477e0c68d5b0",
@@ -4229,7 +4193,7 @@
     "midnight": true,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:ec7f28fe609d",
@@ -4289,7 +4253,7 @@
     "manual:ec7f28fe609d",
     "19hz:bill-graham-civic-auditorium-illenium"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:85cd236283ce",
@@ -4338,7 +4302,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "19hz:shed-a-at-pier-48-jamie-xx-w-honey-dijon-3kelves-b2b-dylan-c-greene",
@@ -4397,7 +4361,7 @@
     "19hz:shed-a-at-pier-48-jamie-xx-w-honey-dijon-3kelves-b2b-dylan-c-greene",
     "ra:2575318"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1990021896061",
@@ -4455,8 +4419,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005391790830",
@@ -4492,7 +4455,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198604002%2F2520547960411%2F1%2Foriginal.20261124-123624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dc56b8b3f5268641da8e43c5ee207c86",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198604002%2F2520547960411%2F1%2Foriginal.20261124-123624?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2c469fda4fa73bcd9aa26ae52ddbbbb",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -4509,8 +4472,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2007038992655",
@@ -4568,8 +4530,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005226150395",
@@ -4616,14 +4577,14 @@
     "is_free": false,
     "display": "$23–$535"
    },
-   "status": "available",
+   "status": "sold_out_door",
    "genres": [
     "Disco",
     "House",
     "disco",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198494065%2F2991694243706%2F1%2Foriginal.20261122-203026?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.527&fp-y=0.07&s=f81d79a8b4be3479658744c25c108961",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198494065%2F2991694243706%2F1%2Foriginal.20261122-203026?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.527&fp-y=0.07&s=fce7bd3987595d4d3833ad5df17cd9af",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -4646,13 +4607,9 @@
     "eventbrite:2005226150395",
     "ra:2590908",
     "manual:01e1c1678932",
-    "19hz:madrone-art-bar-let-s-go-disco-motel-club",
-    "ra:2590908",
-    "manual:01e1c1678932",
     "19hz:madrone-art-bar-let-s-go-disco-motel-club"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006222483454",
@@ -4698,7 +4655,7 @@
     "dance",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199802152%2F83860562333%2F1%2Foriginal.20261215-013542?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.11&s=6047708fff18ac080854e07818ca3db5",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199802152%2F83860562333%2F1%2Foriginal.20261215-013542?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.11&s=d9f2e33c599f6432140cf64553a794ca",
    "tags": [
     "Pop",
     "Music",
@@ -4721,11 +4678,9 @@
    },
    "merged_ids": [
     "eventbrite:2006222483454",
-    "manual:b62a0104ab23",
     "manual:b62a0104ab23"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005822776921",
@@ -4761,7 +4716,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199094662%2F104000318639%2F1%2Foriginal.20261202-221212?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b8e9b4e8e40b0b020a3f95b4304b6272",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199094662%2F104000318639%2F1%2Foriginal.20261202-221212?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=66b7bcb2f3e07df144b8b7b186d66d16",
    "tags": [
     "Spirits",
     "Food & Drink",
@@ -4783,8 +4738,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006890705123",
@@ -4829,7 +4783,7 @@
     "DJ",
     "open bar"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199889049%2F326117098029%2F1%2Foriginal.20261216-080741?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a43e3ea57c9509a826161235662c4ecb",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199889049%2F326117098029%2F1%2Foriginal.20261216-080741?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e21e36d079a5476131d533cbad2326f0",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -4846,11 +4800,9 @@
    },
    "merged_ids": [
     "eventbrite:2006890705123",
-    "manual:79ad428ccc22",
     "manual:79ad428ccc22"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:878a05fa1452",
@@ -4899,7 +4851,7 @@
     "midnight": false,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005934511121",
@@ -4945,7 +4897,7 @@
     "live music",
     "swing"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199170447%2F1598640181423%2F1%2Foriginal.20261203-235747?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d8cc31d7cd61464e229053e2247701ce",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199170447%2F1598640181423%2F1%2Foriginal.20261203-235747?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=23637af73a5cd1bbe4389ff3c205ff41",
    "tags": [
     "Blues & Jazz",
     "Music",
@@ -4969,11 +4921,9 @@
    },
    "merged_ids": [
     "eventbrite:2005934511121",
-    "manual:e4859b84b13f",
     "manual:e4859b84b13f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006101103403",
@@ -5021,7 +4971,7 @@
     "house",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379195%2F176579663386%2F1%2Foriginal.20261208-012834?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.16&s=bbabd33ac03017ba93807fa4bbbd3c2e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379195%2F176579663386%2F1%2Foriginal.20261208-012834?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.16&s=e56f0995c1657bbcaf0826c663b31408",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5045,11 +4995,9 @@
    },
    "merged_ids": [
     "eventbrite:2006101103403",
-    "manual:960b1c3e93d8",
     "manual:960b1c3e93d8"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1999615794670",
@@ -5117,11 +5065,9 @@
    },
    "merged_ids": [
     "eventbrite:1999615794670",
-    "manual:5e968ba4c630",
     "manual:5e968ba4c630"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005528989194",
@@ -5165,7 +5111,7 @@
    "genres": [
     "party"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198775624%2F2985791431246%2F1%2Foriginal.20261127-093359?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7438096c84933f898be6eb3feeaa84a8",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198775624%2F2985791431246%2F1%2Foriginal.20261127-093359?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c13a8d53f364e17cdca34175b35bd83a",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5184,11 +5130,9 @@
    },
    "merged_ids": [
     "eventbrite:2005528989194",
-    "manual:e143877df08b",
     "manual:e143877df08b"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005667938796",
@@ -5224,7 +5168,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199098493%2F156025579951%2F1%2Foriginal.20261202-231658?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e34a1111c1f93443b1cf468e11fae26e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199098493%2F156025579951%2F1%2Foriginal.20261202-231658?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=154cd7f73093ad6bd464539b9a71a9ea",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5246,8 +5190,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005183989290",
@@ -5291,7 +5234,7 @@
    "genres": [
     "R&B"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441489%2F171723859036%2F1%2Foriginal.20261121-100325?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e83834235f8586bbb2f403ede9ce18e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441489%2F171723859036%2F1%2Foriginal.20261121-100325?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76500ca99394a2bcb2d3b57254499e6b",
    "tags": [
     "R&B",
     "Music",
@@ -5309,11 +5252,9 @@
    },
    "merged_ids": [
     "eventbrite:2005183989290",
-    "manual:79c3ff09527c",
     "manual:79c3ff09527c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006443939836",
@@ -5357,7 +5298,7 @@
    "genres": [
     "DJ"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199577100%2F3001078740540%2F1%2Foriginal.20261210-202708?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=774d47eea0a50807b0626713f690c630",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199577100%2F3001078740540%2F1%2Foriginal.20261210-202708?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eac99a9832c906523c54e8980f6ca0e5",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5376,11 +5317,9 @@
    },
    "merged_ids": [
     "eventbrite:2006443939836",
-    "manual:248dec423ea3",
     "manual:248dec423ea3"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:1a6fdd851bb5",
@@ -5440,7 +5379,7 @@
     "manual:1a6fdd851bb5",
     "manual:dd5ab335fe72"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005566371004",
@@ -5486,7 +5425,7 @@
     "disco",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165805%2F285611811989%2F1%2Foriginal.20261203-222351?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.108&fp-y=0.515&s=e92a89bd6fd7c934ead285a0094e9517",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165805%2F285611811989%2F1%2Foriginal.20261203-222351?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.108&fp-y=0.515&s=a374f2c0d2503c29e4aaeef418134b54",
    "tags": [
     "Mental health",
     "Health & Wellness",
@@ -5510,11 +5449,9 @@
    },
    "merged_ids": [
     "eventbrite:2005566371004",
-    "manual:20eaf4a8bbaf",
     "manual:20eaf4a8bbaf"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:7470ce2bcf66",
@@ -5567,7 +5504,7 @@
     "manual:7470ce2bcf66",
     "manual:7470ce2bcf66"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:21640af0d763",
@@ -5615,7 +5552,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005423789539",
@@ -5660,7 +5597,7 @@
     "DJ",
     "open bar"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F904921773%2F66814450%2F1%2Foriginal.20241122-222715?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=139e7d8417e6934c6753205d3461b955",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F904921773%2F66814450%2F1%2Foriginal.20241122-222715?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fa9d1a5eefd1d2a104139792d8d13a6a",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5684,11 +5621,9 @@
    },
    "merged_ids": [
     "eventbrite:2005423789539",
-    "manual:961efe403363",
     "manual:961efe403363"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:647ee569ba97",
@@ -5745,7 +5680,7 @@
     "manual:647ee569ba97",
     "19hz:the-warfield-deltron-3030-prince-paul-souls-of-mischief"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2600972",
@@ -5800,7 +5735,7 @@
     "ra:2600972",
     "19hz:the-sea-star-house-music-thursday-dj-lilyfield"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003320597836",
@@ -5863,11 +5798,9 @@
    },
    "merged_ids": [
     "eventbrite:2003320597836",
-    "manual:ef7b6c940f93",
     "manual:ef7b6c940f93"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004148652570",
@@ -5927,11 +5860,9 @@
    },
    "merged_ids": [
     "eventbrite:2004148652570",
-    "manual:19ca25a93683",
     "manual:19ca25a93683"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1985351659257",
@@ -5976,7 +5907,7 @@
     "dance",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180020233%2F412671342061%2F1%2Foriginal.20260317-064714?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e6daaf56824e8ddcb507a9e5595cd912",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180020233%2F412671342061%2F1%2Foriginal.20260317-064714?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1496fb470f8f761b45b4100ec7ce9294",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6001,11 +5932,9 @@
    "merged_ids": [
     "eventbrite:1985351659257",
     "eventbrite:2004723986409",
-    "manual:552ccc36be23",
     "manual:552ccc36be23"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1985354057430",
@@ -6051,7 +5980,7 @@
     "dance",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198582403%2F401761721573%2F1%2Foriginal.20261124-024818?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.864&fp-y=0.154&s=2de915ab9ea4986d633aceabb46328ff",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198582403%2F401761721573%2F1%2Foriginal.20261124-024818?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.864&fp-y=0.154&s=8c4a14f2f8db4287c41190f59b50e58b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6076,11 +6005,9 @@
    "merged_ids": [
     "eventbrite:1985354057430",
     "eventbrite:2001697236318",
-    "manual:0affc2bf6c4c",
     "manual:0affc2bf6c4c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005345353936",
@@ -6116,7 +6043,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198587939%2F119584624457%2F1%2Foriginal.20261124-052845?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.182&s=666c8313f83a4e1b12ddc3bf5bcc6c50",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198587939%2F119584624457%2F1%2Foriginal.20261124-052845?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.182&s=3b144ab57fd34f67ebfcf81dd15c91a3",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6138,8 +6065,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:0ef718d9d282",
@@ -6186,7 +6112,7 @@
     "midnight": true,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006599153083",
@@ -6238,7 +6164,7 @@
     "house",
     "middle eastern"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693760%2F155763085261%2F1%2Foriginal.20261213-014136?crop=focalpoint&fit=crop&w=267&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.083&fp-y=0.509&s=a9f71c8ed8c4b81e3ea11ec4c2a0e204",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693760%2F155763085261%2F1%2Foriginal.20261213-014136?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.083&fp-y=0.509&s=efe0d49d08865fde7aaa31e52b7101f2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6263,12 +6189,9 @@
    "merged_ids": [
     "eventbrite:2006599153083",
     "manual:e214bbde91a0",
-    "manual:eda74e5f5c9e",
-    "manual:e214bbde91a0",
     "manual:eda74e5f5c9e"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006910238548",
@@ -6312,7 +6235,7 @@
    "genres": [
     "DJ"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199884155%2F49110586414%2F1%2Foriginal.20261216-045334?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1c8a6046e71bf6e1b4c70901ce85dd3b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199884155%2F49110586414%2F1%2Foriginal.20261216-045334?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7518424068dac7f0495da937b411758d",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6334,11 +6257,9 @@
    },
    "merged_ids": [
     "eventbrite:2006910238548",
-    "manual:c50c3797f46c",
     "manual:c50c3797f46c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2603631",
@@ -6398,7 +6319,7 @@
     "ra:2603631",
     "19hz:bar-part-time-amor-digital"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006076500816",
@@ -6434,7 +6355,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199383316%2F2174285306763%2F1%2Foriginal.20261208-030124?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c1b861671bb4d7e865a93535fb740e0a",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199383316%2F2174285306763%2F1%2Foriginal.20261208-030124?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6df6f03c2a012c36decd9fc203dcb0d9",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -6450,23 +6371,94 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
-   "id": "eventbrite:2005063482852",
-   "title": "BOOF x Dreamhouse: New Year's Eve ft. Lushious Massacr",
-   "url": "https://www.eventbrite.com/e/boof-x-dreamhouse-new-years-eve-ft-lushious-massacr-tickets-2005063482852",
+   "id": "eventbrite:1998337077994",
+   "title": "BLACK TIE NEW YEARS EVE 2027 AT THE HISTORIC HOTEL W/ MASSIVE BALLOON DROP",
+   "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
    "links": [
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/boof-x-dreamhouse-new-years-eve-ft-lushious-massacr-tickets-2005063482852",
+     "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
      "origin": "eventbrite"
     },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "venue": {
+    "name": "The Clift Royal Sonesta Hotel",
+    "address": "495 Geary Street, San Francisco, CA 94102",
+    "city": "San Francisco",
+    "lat": 37.7867167,
+    "lng": -122.4111737,
+    "type": "hotel",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 23.18,
+    "max": 321.96,
+    "text": "$23.18–$321.96",
+    "is_free": false,
+    "display": "$23–$322"
+   },
+   "status": "available",
+   "genres": [
+    "house",
+    "top 40"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191306666%2F321786891287%2F1%2Foriginal.20260818-041944?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dfa8849070f4a83c911173c546d04f72",
+   "tags": [
+    "Halloween/Haunt",
+    "Seasonal & Holiday",
+    "Concert or Performance",
+    "free",
+    "party",
+    "dj",
+    "nightlife",
+    "bayarea",
+    "sanfrancisco",
+    "october",
+    "september",
+    "fleetweek",
+    "nye2027"
+   ],
+   "extra": {
+    "summary": "Black Tie New Years Eve 2027 at  Historic Clift Hotel with Massive Balloon Drop",
+    "organizer": null,
+    "door": false,
+    "midnight": false
+   },
+   "merged_ids": [
+    "eventbrite:1998337077994",
+    "eventbrite:2003103660972",
+    "manual:f2631de694c6"
+   ],
+   "last_checked": "2026-12-17T19:40:34+00:00"
+  },
+  {
+   "id": "ra:2577948",
+   "title": "BOOF x Dreamhouse: NYE ft. Lushious Massacr",
+   "url": "https://ra.co/events/2577948",
+   "links": [
     {
      "source": "ra",
      "url": "https://ra.co/events/2577948",
      "origin": "ra"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/boof-x-dreamhouse-new-years-eve-ft-lushious-massacr-tickets-2005063482852",
+     "origin": "eventbrite"
     },
     {
      "source": "tixr",
@@ -6487,7 +6479,7 @@
    ],
    "venue": {
     "name": "Public Works",
-    "address": "161 Erie Street, San Francisco, CA 94103",
+    "address": "161 Erie Street, San Francisco, CA 94103, United States",
     "city": "San Francisco",
     "lat": 37.769018504563,
     "lng": -122.419579917855,
@@ -6497,11 +6489,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T03:00",
    "price": {
-    "min": 50.45,
-    "max": 79.91,
-    "text": "$50.45–$79.91",
+    "min": 79.79,
+    "max": 89.89,
+    "text": "$59-90",
     "is_free": false,
-    "display": "$50–$80"
+    "display": "$80–$90"
    },
    "status": "available",
    "genres": [
@@ -6518,34 +6510,18 @@
     "trance"
    ],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198292059%2F674591041103%2F1%2Foriginal.20261119-020024?w=356&auto=format%2Ccompress&q=75&sharp=10&s=753823288e856975570a697c28fa2e0f",
-   "tags": [
-    "Music",
-    "Concert or Performance",
-    "lgbtq",
-    "queer",
-    "nightlife",
-    "club",
-    "techno",
-    "pop",
-    "nye"
-   ],
+   "tags": [],
    "extra": {
-    "summary": "Auld lang slay! BOOF x Dreamhouse present NYE with Lushious Massacr and more @ Public Works.",
-    "organizer": null,
     "door": false,
     "midnight": true
    },
    "merged_ids": [
+    "ra:2577948",
     "eventbrite:2005063482852",
-    "ra:2577948",
-    "manual:de5597d4d80a",
-    "19hz:public-works-boof-lushious-massacr-naomi-smalls-fashion-b2b-dangerous-rose-cali-",
-    "ra:2577948",
     "manual:de5597d4d80a",
     "19hz:public-works-boof-lushious-massacr-naomi-smalls-fashion-b2b-dangerous-rose-cali-"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "19hz:phonobar-boogie-nye-discoesq-on-the-rocks",
@@ -6594,7 +6570,7 @@
     "organizer": "",
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003951859958",
@@ -6668,12 +6644,9 @@
    "merged_ids": [
     "eventbrite:2003951859958",
     "manual:48c662eebf86",
-    "19hz:the-foundry-breakbot-irfane-never-dull",
-    "manual:48c662eebf86",
     "19hz:the-foundry-breakbot-irfane-never-dull"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005983750397",
@@ -6733,11 +6706,9 @@
    },
    "merged_ids": [
     "eventbrite:2005983750397",
-    "manual:ea20a4a8d2ce",
     "manual:ea20a4a8d2ce"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003637686256",
@@ -6821,14 +6792,9 @@
     "ra:2585593",
     "manual:24352e33591b",
     "manual:8007856f0a8a",
-    "19hz:bella-daft-disko-new-years-eve",
-    "ra:2585593",
-    "manual:24352e33591b",
-    "manual:8007856f0a8a",
     "19hz:bella-daft-disko-new-years-eve"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2000197643997",
@@ -6877,7 +6843,7 @@
     "disco",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193685685%2F320113360001%2F1%2Foriginal.20260916-192050?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=924128fc41e0065e4b0c60f7e3654ce7",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193685685%2F320113360001%2F1%2Foriginal.20260916-192050?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82f3a459442c3880a7f9b1c23145dd5e",
    "tags": [
     "Music",
     "Concert or Performance",
@@ -6900,13 +6866,9 @@
     "eventbrite:2000197643997",
     "ra:2532348",
     "manual:adacb67d3cd2",
-    "19hz:the-great-northern-dancing-queen-abba-glitter-disco-nye-extravaganza",
-    "ra:2532348",
-    "manual:adacb67d3cd2",
     "19hz:the-great-northern-dancing-queen-abba-glitter-disco-nye-extravaganza"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:629f3a92af2e",
@@ -6954,7 +6916,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004043369666",
@@ -7010,11 +6972,9 @@
    },
    "merged_ids": [
     "eventbrite:2004043369666",
-    "manual:ea21b5e68038",
     "manual:ea21b5e68038"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005733948232",
@@ -7085,12 +7045,9 @@
    "merged_ids": [
     "eventbrite:2005733948232",
     "manual:3cfda29e8a6e",
-    "19hz:underground-ew-year-s-eve-s4m23-oso-feo",
-    "manual:3cfda29e8a6e",
     "19hz:underground-ew-year-s-eve-s4m23-oso-feo"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1996652226558",
@@ -7131,7 +7088,7 @@
     "open format",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190294239%2F20368589%2F1%2Foriginal.20260804-155641?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5af9a311982f6031fac831cff58a0b24",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190294239%2F20368589%2F1%2Foriginal.20260804-155641?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c596d4dcdc33ff23cca91d9fabf11272",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7155,11 +7112,9 @@
    },
    "merged_ids": [
     "eventbrite:1996652226558",
-    "manual:97b0c539caa9",
     "manual:97b0c539caa9"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2007032444068",
@@ -7195,7 +7150,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199936500%2F3010576605434%2F1%2Foriginal.20261216-223458?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.289&s=573a6c603705f85bd445ae70c1ad969c",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199936500%2F3010576605434%2F1%2Foriginal.20261216-223458?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.289&s=97059cba4718e38fd367faae6bd62e0d",
    "tags": [
     "Latin",
     "Music",
@@ -7217,8 +7172,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:627fab3fdd97",
@@ -7266,7 +7220,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:1c23bae4d556",
@@ -7314,7 +7268,7 @@
     "midnight": true,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1999888987798",
@@ -7368,7 +7322,7 @@
     "pop",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192803605%2F25592225275%2F1%2Foriginal.20260906-045430?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.502&fp-y=0.131&s=e840de290a436470a7c4a00672403af6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192803605%2F25592225275%2F1%2Foriginal.20260906-045430?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.502&fp-y=0.131&s=3ff237841dd6b087a632176db958df7d",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7393,12 +7347,9 @@
    "merged_ids": [
     "eventbrite:1999888987798",
     "manual:ae7b04635f58",
-    "19hz:the-regency-ballroom-moany-new-years-eve-2027",
-    "manual:ae7b04635f58",
     "19hz:the-regency-ballroom-moany-new-years-eve-2027"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004044417801",
@@ -7443,7 +7394,7 @@
     "dj",
     "live band"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196816244%2F1175811394503%2F1%2Foriginal.20261028-233120?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bbe410c22a62ed30c1a725cff186aad6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196816244%2F1175811394503%2F1%2Foriginal.20261028-233120?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=29bf49a7362e871aec4b205e43d0c92b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7467,11 +7418,9 @@
    },
    "merged_ids": [
     "eventbrite:2004044417801",
-    "manual:e01cc7af3fd8",
     "manual:e01cc7af3fd8"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004687184333",
@@ -7507,7 +7456,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197729835%2F3020951517985%2F1%2Foriginal.20261110-235205?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.508&fp-y=0.258&s=d68dfb1df0c9500fde33e22de894cb9f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197729835%2F3020951517985%2F1%2Foriginal.20261110-235205?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.508&fp-y=0.258&s=e8c305f89617a64758053f89ae1e3c8c",
    "tags": [],
    "extra": {
     "summary": "The most exclusive NYE party in the Bay Area!  Join el Tenor Tequila for our debut gathering at Vita Brevis Club. Feat. Arturo Chacón-Cruz.",
@@ -7515,8 +7464,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004963638214",
@@ -7575,7 +7523,7 @@
     "house",
     "latin club"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180369%2F2342731624493%2F1%2Foriginal.20261117-181638?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b2e28f1c9cb7459a6b1fdb6273c9dff2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198180369%2F2342731624493%2F1%2Foriginal.20261117-181638?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4ffbb56e04f55052e56547e45a2ecefb",
    "tags": [
     "Music",
     "Concert or Performance"
@@ -7590,13 +7538,9 @@
     "eventbrite:2004963638214",
     "ra:2539051",
     "manual:9286c20cf104",
-    "19hz:monarch-mostly-cloudy-new-year-s-eve-w-madam-x-x3butterfly-flotussin-julia-rose-",
-    "ra:2539051",
-    "manual:9286c20cf104",
     "19hz:monarch-mostly-cloudy-new-year-s-eve-w-madam-x-x3butterfly-flotussin-julia-rose-"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1994285288984",
@@ -7659,85 +7603,9 @@
    },
    "merged_ids": [
     "eventbrite:1994285288984",
-    "manual:132e2d22b02f",
     "manual:132e2d22b02f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
-  },
-  {
-   "id": "eventbrite:2003103660972",
-   "title": "NEW YEARS EVE 2027 BLACK TIE @ HISTORIC CLIFT HOTEL W/ MASSIVE BALLOON DROP",
-   "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "venue": {
-    "name": "THE CLIFT Royal Sonesta HOTEL",
-    "address": "495 GEARY STREET, San Francisco, CA 94102",
-    "city": "San Francisco",
-    "lat": 37.7867731,
-    "lng": -122.4112871,
-    "type": "hotel",
-    "geo": "source"
-   },
-   "start": "2026-12-31T21:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 23.18,
-    "max": 321.96,
-    "text": "$23.18–$321.96",
-    "is_free": false,
-    "display": "$23–$322"
-   },
-   "status": "available",
-   "genres": [
-    "house",
-    "top 40"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1195350118%2F155763085261%2F1%2Foriginal.20261008-090140?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6cfccb5172d859bca11f4225c23101f8",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "halloween",
-    "free",
-    "party",
-    "event",
-    "holiday",
-    "christmas",
-    "bayarea",
-    "sanfrancisco",
-    "newyearseve",
-    "sanfranciscoevents"
-   ],
-   "extra": {
-    "summary": "BLACK TIE NEW YEARS EVE 2027 @ THE HISTORIC  REDWOOD ROOM inside THE CLIFT HOTEL W/ MASSIVE BALLOON DROP",
-    "organizer": null,
-    "door": false,
-    "midnight": false
-   },
-   "merged_ids": [
-    "eventbrite:2003103660972",
-    "eventbrite:1998337077994",
-    "manual:f2631de694c6",
-    "manual:f2631de694c6"
-   ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004100377177",
@@ -7783,7 +7651,7 @@
     "emo",
     "pop punk"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196899628%2F13572248321%2F1%2Foriginal.20261030-003753?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e8b8819ccaf5ad5c0f1cf9dcd80d923",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196899628%2F13572248321%2F1%2Foriginal.20261030-003753?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ce3c70b34905da554efc1be9173591b3",
    "tags": [
     "Alternative",
     "Music",
@@ -7807,11 +7675,9 @@
    },
    "merged_ids": [
     "eventbrite:2004100377177",
-    "manual:3b6f1983915a",
     "manual:3b6f1983915a"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:d84b990650b9",
@@ -7859,7 +7725,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005676284759",
@@ -7913,7 +7779,7 @@
     "tech house",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270437%2F106679522699%2F1%2Foriginal.20261206-023823?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d89faaab7dd28fea9d7f048f35f138f8",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199270437%2F106679522699%2F1%2Foriginal.20261206-023823?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f556f28182b39a88c782ce029b556bf",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -7937,12 +7803,9 @@
    "merged_ids": [
     "eventbrite:2005676284759",
     "manual:986af78daa77",
-    "19hz:hawthorn-deco-decadence-matt-meyer-k-razor-special-guests",
-    "manual:986af78daa77",
     "19hz:hawthorn-deco-decadence-matt-meyer-k-razor-special-guests"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004471567417",
@@ -7992,7 +7855,7 @@
     "latin",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197545623%2F3002118097464%2F1%2Foriginal.20261108-195847?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=288d3b2e0410f176ddf617566becfe3f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197545623%2F3002118097464%2F1%2Foriginal.20261108-195847?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=927333a3ab3f1e2b4a8020e80295e9d7",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -8016,12 +7879,9 @@
    "merged_ids": [
     "eventbrite:2004471567417",
     "manual:eaf508df1665",
-    "19hz:715-harrison-city-nights-club-x-ritmo-latino",
-    "manual:eaf508df1665",
     "19hz:715-harrison-city-nights-club-x-ritmo-latino"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:943b95721d2e",
@@ -8079,7 +7939,7 @@
     "manual:943b95721d2e",
     "manual:0290a32d8e7f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003364530239",
@@ -8160,13 +8020,9 @@
     "eventbrite:2003364530239",
     "ra:2560526",
     "manual:b13731838867",
-    "19hz:hotel-via-le-youth-maj",
-    "ra:2560526",
-    "manual:b13731838867",
     "19hz:hotel-via-le-youth-maj"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004497075713",
@@ -8226,7 +8082,7 @@
     "tech house",
     "techno"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198363167%2F236983077089%2F1%2Foriginal.20261120-003238?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=00401551c7a04de6d56b1d7bae220f27",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198363167%2F236983077089%2F1%2Foriginal.20261120-003238?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6eefbaf943d6d16dd5e819928c03279e",
    "tags": [
     "EDM / Electronic",
     "Music",
@@ -8252,13 +8108,9 @@
     "eventbrite:2004497075713",
     "ra:2606695",
     "manual:488e309c62bd",
-    "19hz:the-san-francisco-mint-new-bohemia-casmalia-syd-gris-amprs-nd-cat-liu-luke-shedd",
-    "ra:2606695",
-    "manual:488e309c62bd",
     "19hz:the-san-francisco-mint-new-bohemia-casmalia-syd-gris-amprs-nd-cat-liu-luke-shedd"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006827913311",
@@ -8302,8 +8154,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006473447093",
@@ -8348,7 +8199,7 @@
     "DJ",
     "open format"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199597850%2F4116614993%2F1%2Foriginal.20261211-033225?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=13e2e6599f41fba71104c1cb8ed945f6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199597850%2F4116614993%2F1%2Foriginal.20261211-033225?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0c3b4d9cee46220742898478efb0a8df",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -8370,11 +8221,9 @@
    },
    "merged_ids": [
     "eventbrite:2006473447093",
-    "manual:59b433219072",
     "manual:59b433219072"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004002567626",
@@ -8440,11 +8289,9 @@
    },
    "merged_ids": [
     "eventbrite:2004002567626",
-    "manual:98307b0f3700",
     "manual:98307b0f3700"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006673427239",
@@ -8489,7 +8336,7 @@
     "hip-hop",
     "open format"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199724715%2F3023035261798%2F1%2Foriginal.20261213-221312?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b28d3af60a1adf13146eed6b3a47fa8d",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199724715%2F3023035261798%2F1%2Foriginal.20261213-221312?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=485c13449b23ecca24786237afc3a207",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -8513,11 +8360,9 @@
    },
    "merged_ids": [
     "eventbrite:2006673427239",
-    "manual:dd907e5fe2ca",
     "manual:dd907e5fe2ca"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:423d45ce6b60",
@@ -8567,7 +8412,7 @@
     "door": true,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:9834329373c1",
@@ -8614,7 +8459,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006232861495",
@@ -8659,7 +8504,7 @@
     "dj",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199524330%2F790616966833%2F1%2Foriginal.20261210-013903?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.307&s=e6a8668f589fa807ae33d82792937f19",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199524330%2F790616966833%2F1%2Foriginal.20261210-013903?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.506&fp-y=0.307&s=8daccf553354509cfc1c79d243c33d3a",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -8680,11 +8525,9 @@
    },
    "merged_ids": [
     "eventbrite:2006232861495",
-    "manual:1c19b15324e0",
     "manual:1c19b15324e0"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004902610679",
@@ -8724,7 +8567,7 @@
     "dj",
     "party"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197270065%2F2219988324003%2F1%2Foriginal.20261104-162131?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f7cbfed7447e900ece7e9d68685105ee",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197270065%2F2219988324003%2F1%2Foriginal.20261104-162131?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9bf548059acd5f669ebd1cb83a5ffa21",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -8748,11 +8591,9 @@
    },
    "merged_ids": [
     "eventbrite:2004902610679",
-    "manual:97e99ec7a3e9",
     "manual:97e99ec7a3e9"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:0ce9a05c79e7",
@@ -8806,7 +8647,7 @@
     "manual:0ce9a05c79e7",
     "manual:0ce9a05c79e7"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:d34ec20cff61",
@@ -8855,7 +8696,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:cbb053d897e4",
@@ -8923,7 +8764,7 @@
     "ra:2590390",
     "19hz:the-castro-theatre-horsegiirl"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:2074438f3463",
@@ -8972,7 +8813,7 @@
     "midnight": true,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1999882304809",
@@ -9019,7 +8860,7 @@
     "reggaeton",
     "throwbacks"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192799177%2F1812878958133%2F1%2Foriginal.20260906-014637?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.956&fp-y=0.471&s=7bc012a8b2c61a43e06da3c899b3527e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192799177%2F1812878958133%2F1%2Foriginal.20260906-014637?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.956&fp-y=0.471&s=aebeb24be9e13bbfc1dd1d805ac33c18",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -9043,11 +8884,9 @@
    },
    "merged_ids": [
     "eventbrite:1999882304809",
-    "manual:7ae722b00f62",
     "manual:7ae722b00f62"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004507126776",
@@ -9100,8 +8939,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006089172718",
@@ -9146,7 +8984,7 @@
     "hip-hop",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199364881%2F377844448461%2F1%2Foriginal.20261207-213201?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d3b75471bca9a7620178638619c696b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199364881%2F377844448461%2F1%2Foriginal.20261207-213201?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63522cf9f915a9a1c0b6930ec8093947",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -9170,11 +9008,9 @@
    },
    "merged_ids": [
     "eventbrite:2006089172718",
-    "manual:b2238c56317c",
     "manual:b2238c56317c"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005597903318",
@@ -9220,7 +9056,7 @@
     "latin",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198871554%2F128653219349%2F1%2Foriginal.20261129-195847?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=95cc5ad94f23529e4d1268503addaa27",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198871554%2F128653219349%2F1%2Foriginal.20261129-195847?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2fa67bbd82da2f1dcf3d65be5d39f12",
    "tags": [
     "Alternative",
     "Music",
@@ -9244,11 +9080,9 @@
    },
    "merged_ids": [
     "eventbrite:2005597903318",
-    "manual:c8cc55744628",
     "manual:c8cc55744628"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2523147",
@@ -9312,7 +9146,7 @@
     "manual:207bc3cc25ad",
     "19hz:f8-1192-folsom-divinity-casska-alliey-xo-dj-nita-egodeath-endx-gizmo-frailty-plu"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:3ca3b8fb6624",
@@ -9359,7 +9193,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2007044835130",
@@ -9406,7 +9240,7 @@
     "house",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199948825%2F166228047780%2F1%2Foriginal.20261217-031455?crop=focalpoint&fit=crop&w=508&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2f2f2859a1e9616109fd6de4a3005ff7",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199948825%2F166228047780%2F1%2Foriginal.20261217-031455?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=786059c9d9698efd4b2477268cb7686d",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -9424,11 +9258,9 @@
    },
    "merged_ids": [
     "eventbrite:2007044835130",
-    "manual:a7a3cbe4bb08",
     "manual:a7a3cbe4bb08"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005671421212",
@@ -9486,8 +9318,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:798b8b456e5b",
@@ -9555,7 +9386,7 @@
     "ra:2576550",
     "19hz:the-independent-thievery-corporation"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:735e799fe3f9",
@@ -9605,7 +9436,7 @@
     "midnight": false,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:b12aeddb2426",
@@ -9652,7 +9483,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006087021283",
@@ -9699,7 +9530,7 @@
     "pop",
     "throwback"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199360803%2F226178495764%2F1%2Foriginal.20261207-203505?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9142942380f98d861e2097a0a62c8347",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199360803%2F226178495764%2F1%2Foriginal.20261207-203505?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=597795299fa4e626fc9e2ab47d4cd7ee",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -9717,11 +9548,9 @@
    },
    "merged_ids": [
     "eventbrite:2006087021283",
-    "manual:9e186af0d3b6",
     "manual:9e186af0d3b6"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:486a30eecb62",
@@ -9770,7 +9599,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:870659444837",
@@ -9781,16 +9610,10 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/celebrate-nye-2027-on-san-francisco-bay-with-a-fireworks-cruise-tickets-870659444837",
      "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/san-francisco-new-years-eve-speakeasy-party-cruise-2027-tickets-1983316396732",
-     "origin": "manual"
     }
    ],
    "sources": [
-    "eventbrite",
-    "manual"
+    "eventbrite"
    ],
    "venue": {
     "name": "Pier 40",
@@ -9811,11 +9634,7 @@
     "display": "$146–$225"
    },
    "status": "available",
-   "genres": [
-    "dance",
-    "jazz",
-    "speakeasy"
-   ],
+   "genres": [],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196515506%2F2766446512%2F1%2Foriginal.20261024-203913?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aba0560448675b28323d7e5e30ee2b37",
    "tags": [
     "New Years Eve",
@@ -9835,12 +9654,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true,
-   "merged_ids": [
-    "eventbrite:870659444837",
-    "manual:dcc84c4f303d"
-   ]
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:cb4363e1ebc6",
@@ -9887,7 +9701,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005948117819",
@@ -9933,7 +9747,7 @@
     "house",
     "party edits"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199181456%2F157487556649%2F1%2Foriginal.20261204-044939?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4e321d900dd79d5984e0b2337893edbf",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199181456%2F157487556649%2F1%2Foriginal.20261204-044939?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bdf201a5f06c53a4de118b849c55b0e2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -9954,11 +9768,9 @@
    },
    "merged_ids": [
     "eventbrite:2005948117819",
-    "manual:2c4d1dc9683a",
     "manual:2c4d1dc9683a"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:1696997e95e8",
@@ -10006,7 +9818,7 @@
     "midnight": false,
     "door": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005174351463",
@@ -10042,7 +9854,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198431583%2F393783973529%2F1%2Foriginal.20261121-022158?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=51d6856b9dc7803ef56f1fa09e9859a4",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198431583%2F393783973529%2F1%2Foriginal.20261121-022158?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2006c6794c513988f538bceaf555283f",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -10064,8 +9876,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005934523157",
@@ -10129,11 +9940,9 @@
    },
    "merged_ids": [
     "eventbrite:2005934523157",
-    "manual:7c6d7041305f",
     "manual:7c6d7041305f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003083343201",
@@ -10208,13 +10017,9 @@
     "eventbrite:2003083343201",
     "ra:2556052",
     "manual:976a566cee46",
-    "19hz:audio-snakehips-que-lindo",
-    "ra:2556052",
-    "manual:976a566cee46",
     "19hz:audio-snakehips-que-lindo"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004871159608",
@@ -10260,7 +10065,7 @@
     "dance",
     "drag"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198042422%2F375279996079%2F1%2Foriginal.20261116-010850?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9a3379acbde5d450046e0dc28c4f4236",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198042422%2F375279996079%2F1%2Foriginal.20261116-010850?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ee917b5c55abf46683c4e9c5c03315c3",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -10284,11 +10089,9 @@
    },
    "merged_ids": [
     "eventbrite:2004871159608",
-    "manual:feab10cae4ad",
     "manual:feab10cae4ad"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1987617910676",
@@ -10358,11 +10161,9 @@
    },
    "merged_ids": [
     "eventbrite:1987617910676",
-    "manual:f69cac391495",
     "manual:f69cac391495"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2601844",
@@ -10414,7 +10215,7 @@
     "ra:2601844",
     "19hz:arcana-no-tomorrow-chuck-gunn-milli-meng-subfeels"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1983316396732",
@@ -10481,8 +10282,7 @@
     "eventbrite:1983316396732",
     "manual:dcc84c4f303d"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:c1b41ae2a22a",
@@ -10529,7 +10329,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004333432251",
@@ -10569,7 +10369,7 @@
     "R&B",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197224361%2F893605758%2F1%2Foriginal.20261104-010012?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0fcb8dd3a3fcda5842eaf04b11652deb",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197224361%2F893605758%2F1%2Foriginal.20261104-010012?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=45562bba5997d8c521565814f638cb57",
    "tags": [
     "R&B",
     "Music",
@@ -10591,11 +10391,9 @@
    },
    "merged_ids": [
     "eventbrite:2004333432251",
-    "manual:3c3c8898d997",
     "manual:3c3c8898d997"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2003594084843",
@@ -10643,7 +10441,7 @@
     "progressive house",
     "tech house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196078844%2F247025701794%2F1%2Foriginal.20261019-091306?crop=focalpoint&fit=crop&w=454&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.022&fp-y=0.974&s=4a2f40650e4e872b2eb4184496e2cd26",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196078844%2F247025701794%2F1%2Foriginal.20261019-091306?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.022&fp-y=0.974&s=f60f02a3238c5f0bdfdc5e90056f3e67",
    "tags": [
     "LGBT",
     "Community & Culture",
@@ -10663,12 +10461,9 @@
    "merged_ids": [
     "eventbrite:2003594084843",
     "manual:23a58a077a4e",
-    "19hz:space-550-afterglow-new-year-2027",
-    "manual:23a58a077a4e",
     "19hz:space-550-afterglow-new-year-2027"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006011861478",
@@ -10733,11 +10528,9 @@
    },
    "merged_ids": [
     "eventbrite:2006011861478",
-    "manual:6f4ab66031c9",
     "manual:6f4ab66031c9"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:0b58449c8edb",
@@ -10784,7 +10577,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:824b9bf894fc",
@@ -10833,7 +10626,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005726233156",
@@ -10894,11 +10687,9 @@
    },
    "merged_ids": [
     "eventbrite:2005726233156",
-    "manual:ed550a8683f6",
     "manual:ed550a8683f6"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:f58eea25ed9d",
@@ -10946,7 +10737,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2599932",
@@ -11012,7 +10803,7 @@
     "manual:b5822aff20b2",
     "19hz:the-midway-feral-start-w-jstjr-extended-set-"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004941294383",
@@ -11076,11 +10867,9 @@
    },
    "merged_ids": [
     "eventbrite:2004941294383",
-    "manual:8f5908488c59",
     "manual:8f5908488c59"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004796524372",
@@ -11129,7 +10918,7 @@
     "industrial",
     "queer"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198210906%2F87293634789%2F1%2Foriginal.20261118-014320?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.249&s=cbfe0da5aaff1059ca374b752c95ae99",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198210906%2F87293634789%2F1%2Foriginal.20261118-014320?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.249&s=d62fee2bb55a23aceea6699c9660faed",
    "tags": [
     "Alternative",
     "Music",
@@ -11150,11 +10939,9 @@
    },
    "merged_ids": [
     "eventbrite:2004796524372",
-    "manual:3d1258c3884f",
     "manual:3d1258c3884f"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004721702578",
@@ -11168,8 +10955,7 @@
     }
    ],
    "sources": [
-    "eventbrite",
-    "manual"
+    "eventbrite"
    ],
    "venue": {
     "name": "Columbus Cafe",
@@ -11190,11 +10976,8 @@
     "display": "$29"
    },
    "status": "available",
-   "genres": [
-    "R&B",
-    "hip-hop"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198035989%2F85974847449%2F1%2Foriginal.20261115-222521?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1b004757191f431b93d876ff66264c00",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198035989%2F85974847449%2F1%2Foriginal.20261115-222521?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d56517e910a5402664501d06b596a681",
    "tags": [
     "R&B",
     "Music",
@@ -11211,12 +10994,7 @@
     "door": false,
     "midnight": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true,
-   "merged_ids": [
-    "eventbrite:2004721702578",
-    "manual:295e5b94e5bb"
-   ]
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2005798928590",
@@ -11286,12 +11064,9 @@
    "merged_ids": [
     "eventbrite:2005798928590",
     "manual:c6a6a05bca2f",
-    "manual:cecd6bfeb936",
-    "manual:c6a6a05bca2f",
     "manual:cecd6bfeb936"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006612909228",
@@ -11336,7 +11111,7 @@
     "DJ",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199662515%2F2987401841758%2F1%2Foriginal.20261212-063854?crop=focalpoint&fit=crop&w=448&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8f732086940c75c4b01c966f447bc60e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199662515%2F2987401841758%2F1%2Foriginal.20261212-063854?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=18d8194e9110fde128933464aef25ada",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -11355,11 +11130,9 @@
    },
    "merged_ids": [
     "eventbrite:2006612909228",
-    "manual:479561ce4c9d",
     "manual:479561ce4c9d"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2000666826334",
@@ -11375,6 +11148,11 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
      "origin": "eventbrite"
+    },
+    {
+     "source": "sfstation/eventbrite",
+     "url": "https://www.eventbrite.com/e/hella-rb-strictly-sexy-rb-dance-party-2027-with-hella-free-giveaways-tickets-2004721702578",
+     "origin": "manual"
     },
     {
      "source": "eventbrite",
@@ -11412,7 +11190,8 @@
    "status": "available",
    "genres": [
     "90s hip-hop",
-    "R&B"
+    "R&B",
+    "hip-hop"
    ],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198036467%2F85974847449%2F1%2Foriginal.20261115-223725?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f08c89d4a97337f0356a4146cba10e16",
    "tags": [
@@ -11429,13 +11208,11 @@
    "merged_ids": [
     "eventbrite:2000666826334",
     "eventbrite:2005633405506",
-    "manual:6e6b59b02ffe",
-    "manual:a7fe3d9f8cf3",
+    "manual:295e5b94e5bb",
     "manual:6e6b59b02ffe",
     "manual:a7fe3d9f8cf3"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1984830094242",
@@ -11480,7 +11257,7 @@
     "90s hip-hop",
     "R&B"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170822650%2F65667335013%2F1%2Foriginal.20251112-205712?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b171e8e38124792f4599f52ae8c0101b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170822650%2F65667335013%2F1%2Foriginal.20251112-205712?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=db651f35b3a7244754c2c88791ef22f6",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -11494,25 +11271,23 @@
    },
    "merged_ids": [
     "eventbrite:1984830094242",
-    "manual:a72731d327f3",
     "manual:a72731d327f3"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
-   "id": "eventbrite:948425394887",
-   "title": "Safaera Thursdays PERREO. REGGAETON. LATIN HITS",
-   "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
+   "id": "eventbrite:769056738407",
+   "title": "Safaera Thursdays PERREO. REGGAETON. HIPHOP.",
+   "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
    "links": [
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
      "origin": "eventbrite"
     },
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
      "origin": "eventbrite"
     }
    ],
@@ -11532,14 +11307,14 @@
    "end": "2027-01-01T02:00",
    "price": {
     "min": 0.0,
-    "max": 0.0,
-    "text": "Free",
-    "is_free": true,
-    "display": "Free"
+    "max": 22.85,
+    "text": "$0–$22.85",
+    "is_free": false,
+    "display": "Free–$23"
    },
    "status": "sold_out",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F872073609%2F27117626861%2F1%2Foriginal.20241011-015613?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=57871e490e4c69cabf0b51d4a2fc0829",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F580121819%2F27117626861%2F1%2Foriginal.20230822-003945?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=15%2C0%2C1140%2C570&s=db1a1c2aa932384e9e9474c552658d93",
    "tags": [
     "Spirits",
     "Food & Drink",
@@ -11556,17 +11331,16 @@
     "sfnightlife"
    ],
    "extra": {
-    "summary": "SAFAERA THURSDAYS - Reggaeton. Dembow. Perreo. Latin hits",
+    "summary": "SAFAERA THURSDAYS - Reggaeton. Dembow. Perreo. Hiphop",
     "organizer": null,
     "door": false,
     "midnight": false
    },
    "merged_ids": [
-    "eventbrite:948425394887",
-    "eventbrite:769056738407"
+    "eventbrite:769056738407",
+    "eventbrite:948425394887"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "ra:2571294",
@@ -11634,7 +11408,7 @@
     "manual:0a1cdd4f4b95",
     "19hz:halcyon-sarah-de-warren-tara-elvin-love"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2004986506614",
@@ -11687,8 +11461,7 @@
     "door": false,
     "midnight": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:1984829099266",
@@ -11733,7 +11506,7 @@
     "R&B",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171292734%2F65667335013%2F1%2Foriginal.20251119-001843?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6a1ae5131974e0d540287644fe0b08b2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171292734%2F65667335013%2F1%2Foriginal.20251119-001843?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=25144173405cd7424f0e5af855811943",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -11752,11 +11525,9 @@
    },
    "merged_ids": [
     "eventbrite:1984829099266",
-    "manual:f170487cb1e7",
     "manual:f170487cb1e7"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "eventbrite:2006041144063",
@@ -11826,11 +11597,9 @@
    },
    "merged_ids": [
     "eventbrite:2006041144063",
-    "manual:c70347941a0d",
     "manual:c70347941a0d"
    ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:9319ca4c2ebe",
@@ -11878,7 +11647,7 @@
     "midnight": false,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:4d3758114b11",
@@ -11925,75 +11694,7 @@
     "midnight": true,
     "door": false
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
-  },
-  {
-   "id": "eventbrite:2002765512561",
-   "title": "Cheaper Than Therapy, Stand-up Comedy: New Year's Eve 2026 @ 10:30 PM",
-   "url": "https://www.eventbrite.com/e/cheaper-than-therapy-stand-up-comedy-new-years-eve-2026-1030-pm-tickets-2002765512561",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/cheaper-than-therapy-stand-up-comedy-new-years-eve-2026-1030-pm-tickets-2002765512561",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/cheaper-than-therapy-stand-up-comedy-new-years-eve-2026-8-pm-tickets-2002765488489",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "cttcomedy / dothebay",
-     "url": "https://tickets.cttcomedy.com/events/2676/cheaper-than-therapy-stand-up-comedy-new-year-s-eve-2026-10-30-pm/",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "venue": {
-    "name": "Cheaper Than Therapy",
-    "address": "533 Sutter Street, San Francisco, CA 94102",
-    "city": "San Francisco",
-    "lat": 37.7890249,
-    "lng": -122.4091439,
-    "type": "other",
-    "geo": "source"
-   },
-   "start": "2026-12-31T22:30",
-   "end": "2027-01-01T00:00",
-   "price": {
-    "min": 75.0,
-    "max": 75.0,
-    "text": "$75",
-    "is_free": false,
-    "display": "$75"
-   },
-   "status": "available",
-   "genres": [
-    "comedy"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F610503349%2F116914461243%2F1%2Foriginal.20211126-173239?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C2%2C1590%2C795&s=78f2b2b311f3eb54f32d64960ec03c90",
-   "tags": [
-    "Comedy",
-    "Performing & Visual Arts",
-    "Concert or Performance"
-   ],
-   "extra": {
-    "summary": "Ring in 2027 laughing with a room full of friends you haven't met yet, then toast at midnight with champagne.",
-    "organizer": null,
-    "door": false,
-    "midnight": true
-   },
-   "merged_ids": [
-    "eventbrite:2002765512561",
-    "eventbrite:2002765488489",
-    "manual:76518aa8e112",
-    "manual:76518aa8e112"
-   ],
-   "last_checked": "2026-12-17T19:36:57+00:00",
-   "stale": true
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:2c37fe1a156d",
@@ -12042,7 +11743,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   },
   {
    "id": "manual:5b1475ddefff",
@@ -12089,7 +11790,7 @@
     "door": false,
     "end_unknown": true
    },
-   "last_checked": "2026-12-17T19:36:57+00:00"
+   "last_checked": "2026-12-17T19:40:34+00:00"
   }
  ]
 }
