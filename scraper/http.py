@@ -96,9 +96,10 @@ def fetch(url, data=None, headers=None, retries=4, timeout=30):
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             err = e
             code = getattr(e, "code", None)
-            if code and 400 <= code < 500 and code != 429:
+            blocked = code in (403, 405, 429)
+            if code and 400 <= code < 500 and not blocked:
                 break
-            if code == 429 and data is None and FIRECRAWL_OK:
+            if blocked and data is None and FIRECRAWL_OK:
                 try:
                     text = _firecrawl(url)
                     if cp:
@@ -107,6 +108,8 @@ def fetch(url, data=None, headers=None, retries=4, timeout=30):
                     return text
                 except Exception as fe:  # noqa: BLE001
                     err = fe
+            if code in (403, 405):
+                break  # bot wall (e.g. Eventbrite vs. datacenter IPs); retrying won't help
             time.sleep(30 * (attempt + 1) if code == 429 else 2 * (attempt + 1))
     raise RuntimeError(f"fetch failed {url}: {err}")
 
