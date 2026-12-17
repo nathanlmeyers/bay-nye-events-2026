@@ -94,11 +94,39 @@ def _status(t, urgency):
     return "available"
 
 
+def _previous_ids():
+    """Eventbrite ids from the last published build (used when search pages are blocked)."""
+    import os
+    import re
+    path = os.path.join(os.path.dirname(__file__), "..", "..", "site", "data", "events.json")
+    try:
+        with open(path) as f:
+            evs = json.load(f)["events"]
+    except (OSError, ValueError, KeyError):
+        return []
+    ids = set()
+    for e in evs:
+        for l in e.get("links", []):
+            m = re.search(r"eventbrite\.[a-z.]+/e/(?:.*-)?(\d{9,})", l.get("url", ""))
+            if m:
+                ids.add(m.group(1))
+    return sorted(ids)
+
+
 def collect():
     raw = {}
     for place, query, bbox in SEARCHES:
         raw.update(_search(place, query, bbox))
     raw = {k: v for k, v in raw.items() if v.get("start_date") == DATE and not v.get("is_online_event")}
+    if not raw:
+        # Search pages blocked (Eventbrite rejects some datacenter IPs). Still refresh price + sold-out for every
+        # event we already know about via the batch API, which returns the full event objects.
+        ids = _previous_ids()
+        print(f"  eventbrite: search blocked; refreshing {len(ids)} known events via API", file=sys.stderr)
+        det = _details(ids)
+        raw = {k: v for k, v in det.items() if v.get("start_date") == DATE and not v.get("is_online_event")}
+        if not raw:
+            return []
     print(f"  eventbrite: {len(raw)} unique Dec 31 in-person events; fetching ticket info", file=sys.stderr)
     det = _details(raw.keys())
     events = []
