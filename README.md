@@ -36,6 +36,10 @@ Eventbrite blocks its search pages from GitHub's servers, so the scheduled build
 
 Data: [Eventbrite](https://www.eventbrite.com/), [Resident Advisor](https://ra.co/), [19hz](https://19hz.info/eventlisting_BayArea.php), [DICE](https://dice.fm/), [Posh](https://posh.vip/), venue websites and other ticket sellers. This project isn't affiliated with any of them; prices and availability can be out of date, so check the event page before you buy.
 
-Map: [Esri](https://www.esri.com/) Dark Gray Canvas tiles with [OpenStreetMap](https://www.openstreetmap.org/copyright) data, drawn with [Leaflet](https://leafletjs.com/) and [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster). Type: [JetBrains Mono](https://www.jetbrains.com/lp/mono/).
+Map: [Esri](https://www.esri.com/) Dark Gray Canvas tiles with [OpenStreetMap](https://www.openstreetmap.org/copyright) data, drawn with [Leaflet](https://leafletjs.com/) and [Leaflet.markercluster](https://github.com/Leaflet/Leaflet.markercluster), both bundled in `site/vendor/` with their licences. Type: [JetBrains Mono](https://www.jetbrains.com/lp/mono/).
 
 Design inspiration: [19hz.info](https://19hz.info/eventlisting_BayArea.php), [MapSCII](https://github.com/rastapasta/mapscii) and terminal UIs.
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The listings in `site/data/` and `scraper/data/` come from the sources credited above and stay theirs; the licence doesn't cover them.
