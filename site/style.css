@@ -70,8 +70,9 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
 .card.active { background: var(--surface); }
 .card.active::before { content: ">"; position: absolute; left: 7px; top: 8px; color: var(--purple); font-weight: 700; }
 .card h3 { margin: 0; font-size: 12px; font-weight: 700; line-height: 1.4; grid-column: 1; }
+.card .ttl { grid-column: 1; font-size: 11px; color: var(--ink); opacity: .85; }
 .card .meta { grid-column: 1; color: var(--muted); font-size: 11px; }
-.card .right { grid-column: 2; grid-row: 1 / span 2; text-align: right; }
+.card .right { grid-column: 2; grid-row: 1 / span 3; text-align: right; }
 .price { white-space: nowrap; color: var(--purple); }
 .badge { display: block; font-size: 11px; white-space: nowrap; color: var(--muted); }
 .g-few .badge, .g-door .badge { color: var(--purple-hi); }
@@ -118,7 +119,8 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
 .leaflet-container a.leaflet-popup-close-button { color: var(--muted); font: 14px/20px var(--mono); }
 .leaflet-container a.leaflet-popup-close-button:hover { color: var(--purple); background: none; text-decoration: none; }
 .pop img { width: 100%; max-height: 120px; object-fit: cover; margin-bottom: 8px; display: block; filter: grayscale(1) contrast(1.1); }
-.pop h4 { margin: 0 0 4px; font-size: 13px; line-height: 1.35; }
+.pop h4 { margin: 0 0 2px; font-size: 13px; line-height: 1.35; }
+.pop .ttl { margin-bottom: 4px; }
 .pop .venue { color: var(--muted); margin-bottom: 8px; }
 .pop .pr { display: flex; gap: 10px; align-items: baseline; margin-bottom: 8px; flex-wrap: wrap; }
 .pop .badge { display: inline; font-size: 12px; }
@@ -133,7 +135,7 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
 @media (hover: hover) { .lnk:hover { color: var(--purple-hi); text-decoration: underline; } }
 /* A listing with no pin opens its details inside the list. */
 .card .detail { grid-column: 1 / -1; margin-top: 8px; padding: 10px 0 2px; border-top: 1px dashed var(--line); cursor: auto; }
-.card .detail .pop h4, .card .detail .pop img { display: none; }
+.card .detail .pop h4, .card .detail .pop .ttl, .card .detail .pop img { display: none; }
 
 /* Map chrome */
 .leaflet-bar { border: 1px solid var(--line) !important; border-radius: 0 !important; box-shadow: none !important; }
@@ -176,7 +178,7 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
   .card { padding-top: 12px; padding-bottom: 12px; }
   .card.active::before { left: 4px; top: 12px; }
   .card h3 { font-size: 13px; }
-  .card .meta, .badge { font-size: 12px; }
+  .card .ttl, .card .meta, .badge { font-size: 12px; }
   .foot, .count { font-size: 12px; }
   .foot .ask, .foot summary { padding: 6px 0; }
   .legend { font-size: 11px; padding: 6px 8px; }

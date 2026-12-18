@@ -3,8 +3,8 @@
   "use strict";
 
   const TYPE_LABELS = {
-    club: "clubs", bar: "bars", concert_venue: "venues", hotel: "hotels",
-    boat: "boats", restaurant: "restaurants", other: "other",
+    club: "clubs", bar: "bars", concert_venue: "venues", comedy: "comedy", event_space: "event spaces",
+    hotel: "hotels", boat: "boats", restaurant: "restaurants", other: "other",
   };
   const STATUS_LABELS = {
     available: "on sale", few_left: "few left", sold_out: "sold out", waitlist: "waitlist",
@@ -95,6 +95,9 @@
     return FEEDBACK_URL + "?title=" + encodeURIComponent("Correction: " + e.title) + "&body=" + encodeURIComponent(body);
   }
   // Links keep working when a rebuild merges a listing into another: old ids stay in merged_ids.
+  // The venue leads; the title says what the night is, unless it only says "New Year's Eve".
+  const GENERIC_TITLE = /^(?:new year'?s eve|nye)(?: (?:party|celebration))?(?: 20\d\d)?!?$/i;
+  const subtitle = (e) => (GENERIC_TITLE.test(e.title.trim()) ? "" : e.title);
   const findEvent = (id) => events.find((e) => e.id === id) || events.find((e) => (e.merged_ids || []).includes(id));
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "#");
@@ -107,7 +110,8 @@
   }
 
   // ---- Map ----
-  const map = L.map("map", { zoomControl: false, attributionControl: true }).setView([37.785, -122.33], 12);
+  // Quarter-step zoom, so the first view can fit the parties snugly instead of rounding down a whole level.
+  const map = L.map("map", { zoomControl: false, attributionControl: true, zoomSnap: 0.25 }).setView([37.785, -122.33], 12);
   L.control.zoom({ position: "topright" }).addTo(map);
   map.attributionControl.setPrefix('<a href="https://leafletjs.com/" target="_blank" rel="noopener">Leaflet</a>');
   const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/";
@@ -140,8 +144,9 @@
     const quote = (e.extra || {}).door_quote;
     return `<div class="pop g-${group(e)}">
       ${e.image ? `<img src="${esc(safeUrl(e.image))}" alt="" loading="lazy" onerror="this.remove()">` : ""}
-      <h4>${esc(e.title)}</h4>
-      <div class="venue">${esc(e.venue.name)} · ${esc(e.venue.address ? e.venue.address.replace(/, (CA|California).*$/, "") : e.venue.city)}<br>${esc(timeRange(e))}</div>
+      <h4>${esc(e.venue.name)}</h4>
+      ${subtitle(e) ? `<div class="ttl">${esc(subtitle(e))}</div>` : ""}
+      <div class="venue">${esc(e.venue.address ? e.venue.address.replace(/, (CA|California).*$/, "") : e.venue.city)} · ${esc(timeRange(e))}</div>
       <div class="pr"><span class="price">${esc(e.price.display || "price tba")}</span>
         <span class="badge">${esc(statusLabel(e))}</span></div>
       ${e.status === "sold_out_door" ? `<div class="note door">sold out online · ${quote ? `listing says “${esc(quote.toLowerCase())}”` : "door tickets reported"} · arrive early</div>` : ""}
@@ -162,12 +167,25 @@
         className: "pin-wrap", iconSize: [0, 0],
         html: `<div class="pin g-${group(e)}" data-id="${esc(e.id)}">${esc(pinLabel(e))}</div>`,
       });
-      const m = L.marker([e.venue.lat, e.venue.lng], { icon, title: e.title, riseOnHover: true });
+      const m = L.marker([e.venue.lat, e.venue.lng], { icon, title: `${e.venue.name}: ${e.title}`, riseOnHover: true });
       m.bindPopup(() => popupHtml(e), { maxWidth: 320, autoPanPadding: phone.matches ? [12, 12] : [40, 40] });
       m.on("popupopen", () => { highlight(e.id, true); setHash(e.id); });
       m.on("popupclose", () => { if (activeId === e.id) setHash(null); });
       markers.set(e.id, m);
     });
+  }
+
+  // First view: where most of the parties are. Fitting every pin let a few outliers (Ocean Beach, the far end of
+  // Oakland) zoom a phone out to Richmond. Dropping the outer 2% on each side keeps downtown SF and Oakland in view.
+  // Picking a city fits that city the same way.
+  function fitCore(city) {
+    const pts = events.filter((e) => e.venue.lat != null && (!city || city === "all" || e.venue.city === city));
+    if (!pts.length) return;
+    const q = (arr, p) => arr[Math.min(arr.length - 1, Math.max(0, Math.round(p * (arr.length - 1))))];
+    const lats = pts.map((e) => e.venue.lat).sort((a, b) => a - b), lngs = pts.map((e) => e.venue.lng).sort((a, b) => a - b);
+    const lo = pts.length > 40 ? 0.02 : 0, hi = 1 - lo;
+    map.fitBounds([[q(lats, lo), q(lngs, lo)], [q(lats, hi), q(lngs, hi)]],
+      { padding: phone.matches ? [16, 16] : [40, 40], paddingBottomRight: phone.matches ? [16, 70] : [40, 40], maxZoom: 14 });
   }
 
   // ---- Filters / list ----
@@ -177,7 +195,7 @@
     if (state.types.size && !state.types.has(e.venue.type || "other")) return false;
     if (state.hideSold && isSold(e)) return false;
     if (state.q) {
-      const hay = [e.title, e.venue.name, e.venue.address, (e.genres || []).join(" "), e.venue.city].join(" ").toLowerCase();
+      const hay = [e.title, e.title_original, e.venue.name, e.venue.address, (e.genres || []).join(" "), e.venue.city].join(" ").toLowerCase();
       if (!state.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -209,8 +227,9 @@
       const tag = e.status === "available" ? "" : statusLabel(e);
       const unpinned = e.venue.lat == null;
       return `<li class="card g-${group(e)} ${e.id === activeId ? "active" : ""}" data-id="${esc(e.id)}" tabindex="0">
-        <h3>${esc(e.title)}</h3>
-        <div class="meta">${esc(e.venue.name)} · ${e.venue.city === "San Francisco" ? "sf" : "oak"} · ${esc(timeRange(e))}${unpinned ? " · no pin" : ""}</div>
+        <h3>${esc(e.venue.name)}</h3>
+        ${subtitle(e) ? `<div class="ttl">${esc(subtitle(e))}</div>` : ""}
+        <div class="meta">${e.venue.city === "San Francisco" ? "sf" : "oak"} · ${esc(timeRange(e))}${unpinned ? " · no pin" : ""}</div>
         <div class="right"><span class="price">${esc(e.price.display || "tba")}</span>
         ${tag ? `<span class="badge">${esc(tag)}</span>` : ""}</div>
         ${unpinned && e.id === openId ? `<div class="detail">${popupHtml(e)}</div>` : ""}</li>`;
@@ -300,6 +319,8 @@
       state.city = b.dataset.city;
       document.querySelectorAll("[data-city]").forEach((x) => x.classList.toggle("on", x === b));
       render();
+      map.closePopup();
+      fitCore(state.city);
     }));
     document.querySelectorAll("[data-price]").forEach((b) => b.addEventListener("click", () => {
       state.price = b.dataset.price;
@@ -384,8 +405,7 @@
     typeChips();
     wire();
     render();
-    const pts = events.filter((e) => e.venue.lat != null).map((e) => [e.venue.lat, e.venue.lng]);
-    if (pts.length) map.fitBounds(pts, { padding: [30, 30], maxZoom: 13 });
+    fitCore();
     openFromHash();
   }).catch((err) => {
     document.getElementById("summary").textContent = "couldn't load events: " + err;

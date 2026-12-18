@@ -15,6 +15,7 @@ from . import geo
 from .dedupe import dedupe, venue_key
 from .scope import classify_venue, in_scope
 from .sources import eventbrite, manual, nineteenhz, ra
+from .titles import clean_title
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE_DATA = os.path.join(ROOT, "site", "data")
@@ -40,6 +41,11 @@ def _previous():
 def _reused(ev):
     """A record taken from the last build instead of a source: nothing was re-read, so it keeps that build's dates."""
     ev.setdefault("checked", {s: ev.get("last_checked") for s in ev.get("sources", [])})
+    # Merge against fresh records with the names as the sources wrote them; tidy_names() runs again at the end.
+    if ev.get("title_original"):
+        ev["title"] = ev.pop("title_original")
+    if ev["venue"].get("name_original"):
+        ev["venue"]["name"] = ev["venue"].pop("name_original")
     if ev.get("last_checked"):
         ev["status_checked"] = ev["last_checked"]
     return ev
@@ -113,7 +119,7 @@ def locate(events):
             continue
         v["geo"] = v.get("geo") or "source"  # a reused record keeps how its pin was found (address, borrowed, ...)
         st = re.search(r",\s*([A-Z]{2})\s+\d{5}", v.get("address") or "")
-        if st and st.group(1) != "CA":
+        if (st and st.group(1) != "CA") or FOREIGN_ADDRESS.search(v.get("address") or ""):
             v["city"] = None  # Eventbrite promoted results sometimes carry placeholder SF coords
             continue
         cur = curated.get(key)
@@ -147,6 +153,30 @@ def locate(events):
             v["lat"] = v["lng"] = None
             v["geo"] = "unlisted"
     geo.save_cache()
+
+
+# A Canadian postcode or a country name: some promoters list one show in several cities with SF coordinates.
+FOREIGN_ADDRESS = re.compile(r"\b[A-Z]\d[A-Z] ?\d[A-Z]\d\b|\b(Canada|Mexico|United Kingdom|Australia|Québec|Quebec)\b")
+
+
+def tidy_names(ev):
+    """Display clean-up, after merging so dedupe compared the names as the sources wrote them.
+
+    Venue names that came with the address glued on ("ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA")
+    lose the address, the title is recased and stripped of repeats (titles.py), and a venue the name alone left as
+    "other" is classified again with the event title as a hint (a comedy show, a bar crawl).
+    """
+    v = ev["venue"]
+    name = v.get("name") or ""
+    head, _, rest = name.partition(", ")
+    if rest and head.count("(") == head.count(")") and re.search(r"\d|\b(CA|USA|San Francisco|Oakland)\b", rest):
+        v["name_original"], v["name"] = name, head.strip()
+    if (v.get("type") or "other") == "other":
+        v["type"] = classify_venue(v["name"], ev["title"])
+    cleaned = clean_title(ev["title"], v["name"])
+    if cleaned and cleaned != ev["title"]:
+        ev["title_original"] = ev["title"]
+        ev["title"] = cleaned
 
 
 def apply_overrides(events):
@@ -298,6 +328,7 @@ def main():
             ev["status"] = "sold_out_door"
         merged.append(ev)
     for ev in merged:
+        tidy_names(ev)
         ev["price"]["display"] = price_display(ev["price"])
         freshness(ev)
     merged.sort(key=lambda e: (e["venue"]["city"], e["start"] or "", e["title"]))
@@ -314,6 +345,7 @@ def main():
         "oldest_manual_check": min((e["last_checked"] for e in merged if e["refresh"] == "manual" and e["last_checked"]),
                                    default=None),
         "unpinned": sum(e["venue"]["lat"] is None for e in merged),
+        "by_type": {t: sum(e["venue"]["type"] == t for e in merged) for t in sorted({e["venue"]["type"] for e in merged})},
         "rejected": len(rejected),
     }
     meta = {"last_updated": now, "sources": health, "stats": stats}

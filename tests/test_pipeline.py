@@ -272,5 +272,63 @@ class LocateTest(unittest.TestCase):
         self.assertEqual((one["refresh"], one["last_checked"]), ("stale", "2026-12-17T19:40:34+00:00"))
 
 
+class TidyTest(unittest.TestCase):
+    def test_titles(self):
+        from scraper.titles import clean_title
+        cases = [
+            ("NEW YEAR'S EVE 2027 - LIVE FIREWORKS ON THE EMBARCADERO - OPEN BAR", "Sens",
+             "New Year's Eve 2027 - Live Fireworks on the Embarcadero - Open Bar"),
+            ("CHAMPAGNE LIFE NEW YEAR'S EVE 2027 @ M2 MIMOSA ON GRAND OAKLAND", "M2 Mimosa On Grand",
+             "Champagne Life New Year's Eve 2027"),
+            ("New Year's Eve 2027 at Privé San Francisco | NYE in SoMa", "Prive San Francisco", "New Year's Eve 2027"),
+            ("NYE Double Venue Countdown - New Year's Eve 2027 - 12/31/2026", "Skylark",
+             "NYE Double Venue Countdown - New Year's Eve 2027"),
+            ("Oakland New Year's Eve Bar Crawl 2027 | NYE Party | The Countdown Crawl", "811 Oakland",
+             "Oakland New Year's Eve Bar Crawl 2027 | The Countdown Crawl"),
+            ("BEFORE THE CLOCK STRIKES: New Year's Eve at Meski SF with DJ SM", "Meski",
+             "Before the Clock Strikes: New Year's Eve at Meski SF with DJ SM"),
+            ("AFRO HOUSE NEW YEARS EVE 2027 - DARNA w/ RONY [MoBLACK]", "Madarae",
+             "Afro House New Years Eve 2027 - Darna w/ Rony [MoBLACK]"),
+            ("HellaSecret New Year's Eve 2027", "Columbus Cafe", "HellaSecret New Year's Eve 2027"),
+            ("NSFW: NYE", "There/There", "NSFW: NYE"),
+        ]
+        for title, venue, want in cases:
+            self.assertEqual(clean_title(title, venue), want, title)
+
+    def test_venue_types(self):
+        from scraper.scope import classify_venue
+        self.assertEqual(classify_venue("Cobb's Comedy Club"), "comedy")
+        self.assertEqual(classify_venue("Sessions on 15th", "Laugh City"), "comedy")
+        self.assertEqual(classify_venue("It’s Your Move Games", "Stand Up Comedy"), "comedy")
+        self.assertEqual(classify_venue("Pier 80 Warehouse"), "event_space")
+        self.assertEqual(classify_venue("Klamath (Historic Ship)"), "boat")
+        self.assertEqual(classify_venue("Bourbon & Branch"), "bar")
+        self.assertEqual(classify_venue("Somewhere Unknown", "NYE San Francisco Experience Crawl"), "bar")
+        self.assertEqual(classify_venue("Somewhere Unknown", "A party"), "other")
+
+    def test_tidy_names_keeps_originals_and_strips_glued_addresses(self):
+        e = ev("eventbrite", "1", "NEW YEAR'S EVE 2027 | ZOË SF", "https://x/1",
+               venue="ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA")
+        e["venue"]["type"] = "other"
+        build.tidy_names(e)
+        self.assertEqual(e["venue"]["name"], "ZOE Cocktail Bar")
+        self.assertEqual(e["venue"]["type"], "bar")
+        self.assertEqual(e["title"], "New Year's Eve 2027 | Zoë SF")
+        self.assertEqual(e["title_original"], "NEW YEAR'S EVE 2027 | ZOË SF")
+        # A record reused from the last build merges under the names its source used.
+        build._reused(e)
+        self.assertEqual(e["title"], "NEW YEAR'S EVE 2027 | ZOË SF")
+        self.assertEqual(e["venue"]["name"], "ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA")
+
+    def test_parenthesised_venue_name_is_not_cut(self):
+        e = ev("manual", "2", "NYE", "https://x/2", venue="Starlite (Beacon Grand Hotel, 21st floor)")
+        build.tidy_names(e)
+        self.assertEqual(e["venue"]["name"], "Starlite (Beacon Grand Hotel, 21st floor)")
+
+    def test_foreign_address(self):
+        self.assertTrue(build.FOREIGN_ADDRESS.search("1449 Rue Crescent, Montréal, QC H3G 2B9, Canada"))
+        self.assertFalse(build.FOREIGN_ADDRESS.search("444 Battery St, San Francisco, CA 94111"))
+
+
 if __name__ == "__main__":
     unittest.main()

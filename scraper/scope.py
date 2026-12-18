@@ -26,8 +26,29 @@ EXCLUDE_TITLE_RE = re.compile(r"speed ?dating|\bsingles\b|dating event|kirtan|br
 # Excluded only when the event has no NYE signal of its own.
 EXCLUDE_UNLESS_NYE_RE = re.compile(r"kwanzaa|christmas|book signing|exhibit", re.I)
 
+# Venues whose names don't say what they are. Keys are lowercase names as the sources spell them; the type was
+# read from the venue's own description in the listing, or is a well-known room (a speakeasy, a comedy club).
+KNOWN_VENUES = {
+    "bourbon & branch": "bar", "the devil's acre": "bar", "local edition": "bar", "skylark": "bar", "qbar": "bar",
+    "novela": "bar", "long weekend": "bar", "rick & roxy's": "bar", "golden rule": "bar", "the brixton": "bar",
+    "rockwell": "bar", "emporium san francisco": "bar", "hello stranger": "bar", "sobre mesa": "bar",
+    "kaiyō rooftop": "bar", "kaiyo rooftop": "bar", "2389 mission st": "bar",
+    "vanity san francisco": "club", "prive san francisco": "club", "privé san francisco": "club",
+    "city nights": "club", "the grand": "club", "333 11th st": "club", "roccapulco": "club", "madarae": "club",
+    "chotto matte san francisco": "restaurant", "sens": "restaurant", "m2 mimosa on grand": "restaurant",
+    "palm house": "restaurant",
+    "cobb's comedy club": "comedy", "punch line san francisco": "comedy", "cheaper than therapy": "comedy",
+    "sessions on 15th": "comedy", "it's your move games": "comedy",
+    "club fugazi": "concert_venue", "vogue theatre": "concert_venue",
+    "the san francisco mint": "event_space", "the hibernia": "event_space", "811 oakland": "event_space",
+    "811 oakland event venue": "event_space", "701 clay st": "event_space", "geoffreys inner circle": "event_space",
+    "lake merritt veterans memorial building": "event_space", "church of 8 wheels": "event_space",
+    "secret castle": "event_space", "rm 212": "event_space", "rooftop": "event_space",
+}
+
 VENUE_TYPES = [
-    ("boat", r"yacht|cruise|hornblower|city experiences|\bspirit\b|ferry|\bboat\b|vessel|sailing"),
+    ("comedy", r"comedy|punch ?line|cobb'?s|laugh factory|improv\b"),
+    ("boat", r"yacht|cruise|hornblower|city experiences|\bspirit\b|ferry|\bboat\b|vessel|sailing|\bship\b"),
     ("hotel", r"hotel|marriott|hilton|hyatt|fairmont|ritz|clift|palace|westin|intercontinental|st\.? regis|"
               r"four seasons|\bw san francisco|proper\b|kimpton|sonesta|omni|sheraton|mark hopkins|"
               r"top of the mark|cityscape|hotel via|1 hotel|nikko|le meridien|claremont|waterfront"),
@@ -40,21 +61,33 @@ VENUE_TYPES = [
              r"cat club|endup|space 550|715 harrison|foundry|\bbella\b|valencia room|ap[eé]ro|arcana|"
              r"there/there|continental club|fluid ?510|7th west|club 1220|oasis|beaux|the stud|dna lounge|"
              r"power exchange|audio sf|madrone|club|nightclub|discotheque|disco"),
-    ("restaurant", r"restaurant|kitchen|grill|steakhouse|bistro|trattoria|osteria|brasserie|eatery|"
+    ("event_space", r"warehouse|\bstudios?\b|event (venue|space|center)|memorial building|veterans|gallery|"
+                    r"\bloft\b|\bmint\b|castle|armory|pavilion|exploratorium|academy of sciences|museum"),
+    ("restaurant", r"restaurant|kitchen|grill|steak|bistro|trattoria|osteria|brasserie|eatery|"
                    r"supper|dining|taqueria|ristorante"),
     ("bar", r"\bbar\b|lounge|pub\b|tavern|saloon|cocktail|taproom|brew|speakeasy|\binn\b|cantina|"
             r"wine|distillery|social|alehouse|tiki|cafe|caf[eé]|room|hideaway|club"),
 ]
+# What the event is, for venues whose name gives nothing away.
+TITLE_TYPES = [
+    ("comedy", r"comedy|stand[- ]?up|comedian"),
+    ("bar", r"\bcrawl\b"),
+    ("club", r"nightclub"),
+]
 
 
 def classify_venue(name, title=""):
-    n = (name or "").lower()
+    n = (name or "").lower().replace("’", "'")
+    base = n.split(",")[0].strip()
+    if base in KNOWN_VENUES:
+        return KNOWN_VENUES[base]
     for vtype, pat in VENUE_TYPES:
         if re.search(pat, n):
             return vtype
     t = (title or "").lower()
-    if re.search(VENUE_TYPES[0][1], t):
-        return "boat"
+    for vtype, pat in [VENUE_TYPES[1]] + TITLE_TYPES:
+        if re.search(pat, t):
+            return vtype
     return "other"
 
 
