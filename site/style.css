@@ -126,6 +126,7 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
 .pop .badge { display: inline; font-size: 12px; }
 .pop .cta { display: block; color: var(--purple); font-weight: 700; }
 .pop .cta.sold { color: var(--muted); }
+.pop .vq { margin: -2px 0 8px; font-size: 11px; color: var(--muted); }
 .pop .alts, .pop .note { margin-top: 6px; font-size: 11px; color: var(--muted); }
 .pop .note.door { color: var(--purple-hi); margin: 0 0 8px; }
 .pop .note.warn::before { content: "! "; color: var(--purple); }
