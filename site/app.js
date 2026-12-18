@@ -155,7 +155,7 @@
     const primarySrc = ((e.links && e.links[0] && (SOURCE_LABELS[e.links[0].source] || e.links[0].source)) || "event page").toLowerCase();
     const quote = (e.extra || {}).door_quote;
     return `<div class="pop g-${group(e)}">
-      ${e.image ? `<img src="${esc(safeUrl(e.image))}" alt="" loading="lazy" onerror="this.remove()">` : ""}
+      ${e.image ? `<img src="${esc(safeUrl(e.image))}" alt="" loading="lazy">` : ""}
       <h4>${esc(e.venue.name)}</h4>
       ${subtitle(e) ? `<div class="ttl">${esc(subtitle(e))}</div>` : ""}
       <div class="venue">${esc(e.venue.address ? e.venue.address.replace(/, (CA|California).*$/, "") : e.venue.city)} · ${esc(timeRange(e))}</div>
@@ -384,6 +384,10 @@
       if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(shareUrl(e)).then(() => done(true), viaField);
       else viaField();
     });
+    // A popup image that fails to load is dropped. Error events don't bubble, so catch them on the way down.
+    document.addEventListener("error", (ev) => {
+      if (ev.target.tagName === "IMG" && ev.target.closest(".pop")) ev.target.remove();
+    }, true);
     window.addEventListener("hashchange", openFromHash);
     document.getElementById("openPanel").addEventListener("click", () =>
       (document.body.classList.contains("panel-open") ? closePanel() : openPanel()));
