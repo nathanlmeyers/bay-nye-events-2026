@@ -1,5 +1,7 @@
 # NYE 2026 map: San Francisco + Oakland
 
+**Live map: <https://nathanlmeyers.github.io/bay-nye-events-2026/>**
+
 A public map of New Year's Eve (Dec 31, 2026) parties at clubs, bars, lounges, hotel bars, concert venues and party boats in San Francisco and Oakland. Only events that run **until midnight or later** are included. Each pin is labelled with the **lowest ticket price** and styled by **ticket availability**, and links to the ticket page.
 
 The page uses one accent colour. Purple means you can still get in; grey means you can't, or it isn't known.
