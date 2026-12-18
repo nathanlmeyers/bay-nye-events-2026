@@ -20,28 +20,28 @@
    }
   },
   "stats": {
-   "total": 194,
+   "total": 192,
    "by_city": {
-    "San Francisco": 158,
+    "San Francisco": 156,
     "Oakland": 36
    },
    "by_status": {
-    "available": 162,
+    "available": 161,
     "door_only": 4,
     "free_rsvp": 6,
-    "sold_out": 7,
+    "sold_out": 6,
     "sold_out_door": 1,
     "unknown": 14
    },
-   "with_price": 181,
+   "with_price": 179,
    "by_source": {
-    "eventbrite": 130,
+    "eventbrite": 128,
     "ra": 19,
     "19hz": 34,
-    "manual": 164
+    "manual": 163
    },
    "by_refresh": {
-    "auto": 135,
+    "auto": 133,
     "manual": 59,
     "stale": 0
    },
@@ -50,7 +50,7 @@
    "by_type": {
     "bar": 59,
     "boat": 9,
-    "club": 54,
+    "club": 52,
     "comedy": 6,
     "concert_venue": 19,
     "event_space": 14,
@@ -2813,6 +2813,16 @@
      "source": "discotech",
      "url": "https://app.discotech.me/events/38323399-2027-san-francisco-new-years-eve-bar-crawl-party-at-bar-crawls",
      "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/san-francisco-new-years-eve-pub-crawl-party-2027-tickets-1985360864791",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "discotech",
+     "url": "https://app.discotech.me/events/38160874-san-francisco-new-years-eve-pub-crawl-party-2027-at-bar-crawls",
+     "origin": "manual"
     }
    ],
    "sources": [
@@ -2832,11 +2842,11 @@
    "start": "2026-12-31T18:00",
    "end": "2027-01-01T02:00",
    "price": {
-    "min": 41.08,
-    "max": 52.38,
-    "text": "$41.08–$52.38",
+    "min": 24.1,
+    "max": 41.07,
+    "text": "$24.1–$41.07",
     "is_free": false,
-    "display": "$41–$52"
+    "display": "$24–$41"
    },
    "status": "available",
    "genres": [
@@ -2875,7 +2885,9 @@
     "eventbrite:2005156804981",
     "manual:83b430382f08",
     "manual:d54ba5d88026",
-    "manual:92a7e4129159"
+    "manual:92a7e4129159",
+    "eventbrite:1985360864791",
+    "manual:1367373cc9aa"
    ],
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto"
@@ -3115,85 +3127,6 @@
    "merged_ids": [
     "eventbrite:1999071967067",
     "manual:7369a514d81b"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto"
-  },
-  {
-   "id": "eventbrite:1985360864791",
-   "title": "San Francisco New Years Eve Pub Crawl Party 2027",
-   "url": "https://www.eventbrite.com/e/san-francisco-new-years-eve-pub-crawl-party-2027-tickets-1985360864791",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/san-francisco-new-years-eve-pub-crawl-party-2027-tickets-1985360864791",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "discotech",
-     "url": "https://app.discotech.me/events/38160874-san-francisco-new-years-eve-pub-crawl-party-2027-at-bar-crawls",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "Comet Club SF",
-    "address": "3111 Fillmore St, San Francisco, CA 94123",
-    "city": "San Francisco",
-    "lat": 37.7982121,
-    "lng": -122.4359692,
-    "type": "club",
-    "geo": "source"
-   },
-   "start": "2026-12-31T18:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 24.1,
-    "max": 41.07,
-    "text": "$24.1–$41.07",
-    "is_free": false,
-    "display": "$24–$41"
-   },
-   "status": "available",
-   "genres": [
-    "bar crawl"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180026965%2F412671342061%2F1%2Foriginal.20260317-101043?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2428d3a992c34698e823e4b07ce7640",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "party",
-    "bayarea",
-    "nye",
-    "sanfranciscoevents",
-    "san_francisco",
-    "bar_crawl",
-    "new_years_eve",
-    "pub_crawl",
-    "december_events",
-    "december_31"
-   ],
-   "extra": {
-    "summary": "The ultimate New Years Eve night out with drink specials at the biggest & best Pub Crawl San Francisco has to offer this New Years Eve 2027.",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false,
-    "via": "discotech",
-    "notes": "Sister listing of the VIPnightlife bar crawl (same organizer/check-in). Eventbrite: https://www.eventbrite.com/e/1985360864791"
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:1985360864791",
-    "manual:1367373cc9aa"
    ],
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto"
@@ -13232,6 +13165,11 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
      "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
+     "origin": "eventbrite"
     }
    ],
    "sources": [
@@ -13286,72 +13224,11 @@
    },
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto",
+   "merged_ids": [
+    "eventbrite:769056738407",
+    "eventbrite:948425394887"
+   ],
    "title_original": "Safaera Thursdays PERREO. REGGAETON. HIPHOP."
-  },
-  {
-   "id": "eventbrite:948425394887",
-   "title": "Safaera Thursdays Perreo. Reggaeton. Latin Hits",
-   "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The Valencia Room",
-    "address": "647 Valencia Street, San Francisco, CA 94110",
-    "city": "San Francisco",
-    "lat": 37.762314044588,
-    "lng": -122.421563944322,
-    "type": "club",
-    "geo": "curated"
-   },
-   "start": "2026-12-31T22:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 0.0,
-    "max": 0.0,
-    "text": "Free",
-    "is_free": true,
-    "display": "Free"
-   },
-   "status": "sold_out",
-   "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F872073609%2F27117626861%2F1%2Foriginal.20241011-015613?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=57871e490e4c69cabf0b51d4a2fc0829",
-   "tags": [
-    "Spirits",
-    "Food & Drink",
-    "Party or Social Gathering",
-    "hiphop",
-    "nightlife",
-    "sfbayarea",
-    "reggaeton",
-    "mission",
-    "nightclubs",
-    "sanfrancisco",
-    "sf",
-    "badbunny",
-    "sfnightlife"
-   ],
-   "extra": {
-    "summary": "SAFAERA THURSDAYS - Reggaeton. Dembow. Perreo. Latin hits",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false
-   },
-   "checked": {
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "Safaera Thursdays PERREO. REGGAETON. LATIN HITS"
   },
   {
    "id": "ra:2571294",

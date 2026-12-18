@@ -12,7 +12,7 @@ import sys
 import traceback
 
 from . import geo
-from .dedupe import dedupe, venue_key
+from .dedupe import dedupe, merge, venue_key
 from .scope import classify_venue, in_scope
 from .sources import eventbrite, manual, nineteenhz, ra
 from .titles import clean_title
@@ -179,12 +179,36 @@ def tidy_names(ev):
         ev["title"] = cleaned
 
 
+def merge_same(events, groups):
+    """Fold together listings a person has confirmed are one party (overrides.json "same": [[id, id, ...], ...]).
+
+    For a party listed twice on one ticket site under different titles, which dedupe keeps apart on purpose.
+    """
+    for group in groups:
+        group = set(group)
+        hits = [i for i, ev in enumerate(events) if group & (set(ev.get("merged_ids", [ev["id"]])) | {ev["url"]})]
+        if len(hits) < 2:
+            continue
+        one = events[hits[0]]
+        for i in hits[1:]:
+            one = merge(one, events[i])
+        # One party, so the pin shows its cheapest ticket on any of the listings.
+        prices = [events[i]["price"] for i in hits if events[i]["price"]["min"] is not None]
+        if prices:
+            one["price"] = dict(min(prices, key=lambda p: p["min"]))
+        events[hits[0]] = one
+        for i in reversed(hits[1:]):
+            del events[i]
+    return events
+
+
 def apply_overrides(events):
     try:
         with open(OVERRIDES) as f:
             ov = json.load(f)
     except FileNotFoundError:
         return events
+    events = merge_same(events, ov.get("same", []))
     remove = set(ov.get("remove", []))
     patch = ov.get("patch", {})
     out = []
