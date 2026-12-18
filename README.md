@@ -20,7 +20,7 @@ Spotted a mistake or a missing party? Use the `[ fix ]` link on a listing or the
 
 Sources: Eventbrite, Resident Advisor, 19hz.info, and listings entered by hand in `scraper/data/manual_*.json` (venue sites, DICE, Posh, Tixr and others). Hand-entered rows carry a `checked` date, and the map flags any that are more than five days old. Manual corrections go in `scraper/data/overrides.json`.
 
-`.github/workflows/refresh.yml` rebuilds every 3 hours (hourly on Dec 30–31) and deploys `site/` to GitHub Pages.
+`.github/workflows/refresh.yml` rebuilds once a day through Jan 1, 2027 and deploys `site/` to GitHub Pages.
 
 ## Run locally
 
