@@ -2,9 +2,8 @@ name: Refresh events & deploy map
 
 on:
   schedule:
-    - cron: "17 */3 * * *"        # every 3 hours (UTC)
-    - cron: "47 * 30,31 12 *"     # hourly on Dec 30-31 (UTC) when sell-outs move fastest
-    - cron: "47 0-9 1 1 *"        # hourly until ~1am Pacific on Jan 1
+    - cron: "17 20 * 12 *"        # once a day at 12:17pm Pacific (20:17 UTC) in December
+    - cron: "17 20 1 1 *"         # last run on Jan 1
   workflow_dispatch:
   push:
     branches: [main]
@@ -39,7 +38,12 @@ jobs:
       - name: Scrape & build
         # On code pushes just redeploy the committed data; scheduled/manual runs re-scrape.
         if: ${{ github.event_name != 'push' }}
-        run: python -m scraper.build
+        run: |
+          # The schedule ends after Jan 1, 2027; later scheduled runs only redeploy the last data.
+          if [ "${{ github.event_name }}" = "schedule" ] && [ "$(date -u +%Y%m%d)" -gt 20270101 ]; then
+            echo "Past Jan 1, 2027: skipping scrape."; exit 0
+          fi
+          python -m scraper.build
 
       - name: Commit refreshed data
         if: ${{ github.event_name != 'push' }}
