@@ -41,8 +41,10 @@
       <button id="closePanel" class="txt-btn mobile-only" aria-label="Show map">[ map ]</button>
     </header>
 
-    <section class="filters">
+    <section class="filters" id="filters">
       <label class="prompt"><span aria-hidden="true">&gt;</span><input id="q" type="search" placeholder="search" aria-label="Search party, venue or genre" autocomplete="off" spellcheck="false"></label>
+      <button type="button" id="filterToggle" class="lnk ftoggle" aria-expanded="false" aria-controls="filterBody">[+] filters</button>
+      <div class="fbody" id="filterBody">
       <div class="row" role="group" aria-label="City">
         <button class="chip on" data-city="all">all</button>
         <button class="chip" data-city="San Francisco">sf <span class="n" id="nSf"></span></button>
@@ -58,6 +60,7 @@
         <button class="chip" data-price="tba">tba</button>
       </div>
       <div class="row" role="group" aria-label="Venue type" id="typeChips"></div>
+      <div class="row" role="group" aria-label="Music" id="genreChips"></div>
       <div class="row between">
         <label class="toggle"><input type="checkbox" id="hideSold"><span>hide sold out</span></label>
         <select id="sort" aria-label="Sort">
@@ -67,6 +70,7 @@
           <option value="price-desc">sort: price ↓</option>
           <option value="name">sort: venue</option>
         </select>
+      </div>
       </div>
     </section>
 

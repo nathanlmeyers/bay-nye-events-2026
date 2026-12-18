@@ -42,6 +42,8 @@ a:hover { color: var(--purple-hi); text-decoration: underline; }
 #q { flex: 1; min-width: 0; background: none; border: 0; padding: 2px 0; outline: none; color: var(--ink); caret-color: var(--purple); }
 #q::placeholder { color: var(--muted); }
 #q::-webkit-search-cancel-button { -webkit-appearance: none; }
+.fbody { display: grid; gap: 8px; }
+.ftoggle { display: none; text-align: left; }
 .row { display: flex; flex-wrap: wrap; gap: 2px 6px; }
 .row.between { justify-content: space-between; align-items: center; }
 /* Chips are bracket toggles: the brackets are always there, only visible when on. */
@@ -170,6 +172,10 @@ select { appearance: none; -webkit-appearance: none; background: var(--bg); bord
   .brand { padding-top: max(16px, env(safe-area-inset-top)); }
   /* On a phone the filters scroll away with the header instead of pinning a third of the screen. */
   .filters { position: static; gap: 6px; }
+  /* Chips stay behind the toggle so the list starts near the top. */
+  .ftoggle { display: block; padding: 5px 0; }
+  .fbody { gap: 6px; }
+  .filters:not(.open) .fbody { display: none; }
   .row { gap: 0 14px; }
   .chip, .toggle { padding: 7px 0; }
   select { padding: 7px 0; }
