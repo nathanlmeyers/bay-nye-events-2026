@@ -130,6 +130,18 @@
   };
   legend.addTo(map);
 
+  // Google Maps search link for the venue (no API key needed) and RA's "attending" count when the event is listed there.
+  function venueLine(e) {
+    const v = e.venue, x = e.extra || {}, out = [];
+    if (v.name && v.lat != null && !/\b(tba|tbd|secret|undisclosed)\b/i.test(v.name)) {
+      const q = [v.name, v.address || v.city].filter(Boolean).join(", ");
+      out.push(`<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}" target="_blank" rel="noopener">[ google reviews ]</a>`);
+    }
+    const ra = (e.links || []).find((l) => l.source === "ra");
+    if (x.ra_attending > 0) out.push(ra ? `<a href="${esc(safeUrl(ra.url))}" target="_blank" rel="noopener">${x.ra_attending} going on ra</a>` : `${x.ra_attending} going on ra`);
+    return out.length ? `<div class="vq">${out.join(" · ")}</div>` : "";
+  }
+
   function popupHtml(e) {
     const sold = isSold(e), noBuy = sold || e.status === "sold_out_door";
     const alts = (e.links || []).slice(1).map((l) => `<a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc((SOURCE_LABELS[l.source] || l.source).toLowerCase())}</a>`).join(" · ");
@@ -139,6 +151,7 @@
       ${e.image ? `<img src="${esc(safeUrl(e.image))}" alt="" loading="lazy" onerror="this.remove()">` : ""}
       <h4>${esc(e.title)}</h4>
       <div class="venue">${esc(e.venue.name)} · ${esc(e.venue.address ? e.venue.address.replace(/, (CA|California).*$/, "") : e.venue.city)}<br>${esc(timeRange(e))}</div>
+      ${venueLine(e)}
       <div class="pr"><span class="price">${esc(e.price.display || "price tba")}</span>
         <span class="badge">${esc(statusLabel(e))}</span></div>
       ${e.status === "sold_out_door" ? `<div class="note door">sold out online · ${quote ? `listing says “${esc(quote.toLowerCase())}”` : "door tickets reported"} · arrive early</div>` : ""}

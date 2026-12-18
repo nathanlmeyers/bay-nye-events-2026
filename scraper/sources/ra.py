@@ -11,7 +11,7 @@ AREA = 218  # "San Francisco/Oakland"
 LIST_Q = """query Q($filters: FilterInputDtoInput, $pageSize: Int, $page: Int) {
   eventListings(filters: $filters, pageSize: $pageSize, page: $page) {
     totalResults
-    data { event { id title date startTime endTime contentUrl cost isTicketed flyerFront
+    data { event { id title date startTime endTime contentUrl cost attending isTicketed flyerFront
       genres { name }
       venue { name address area { name } location { latitude longitude } } } } } }"""
 
@@ -77,6 +77,8 @@ def collect():
             end=(e.get("endTime") or "")[:16] or None,
             price_min=mn, price_max=mx, price_text=ptext, is_free=free, status=status,
             genres=[g["name"] for g in e.get("genres") or []], image=e.get("flyerFront"),
-            venue_type="club", extra={"door": bool(door_quote), "door_quote": door_quote}))
+            venue_type="club", extra={"door": bool(door_quote), "door_quote": door_quote,
+                   # People who marked "attending" on RA: a rough popularity signal shown in the popup.
+                   "ra_attending": e.get("attending") or None}))
     print(f"  ra: {len(events)} events", file=sys.stderr)
     return events
