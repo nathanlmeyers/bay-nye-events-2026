@@ -18,6 +18,8 @@ A listing whose organizer hasn't announced the location has no pin. It stays in 
 
 Every listing has its own link (`#e=<id>`, the `[ copy link ]` button in its popup), and a `[ fix ]` link that opens a pre-filled correction. The footer has a link to suggest a missing event. Both go to this repository's issues; to send them somewhere else, change `FEEDBACK_URL` in `site/app.js` and the footer link in `site/index.html`.
 
+Under the venue, the popup links to the venue on Google Maps (`[ google reviews ]`, a plain search link, no API key) and, for events listed on Resident Advisor, shows how many people marked themselves as going there.
+
 The popup also says what isn't certain: no posted end time, a listed end that looks like a placeholder, an AM start shown as PM, an age-restricted price, and how old a hand-checked listing is.
 
 ## How it works
@@ -27,7 +29,7 @@ The popup also says what isn't certain: no posted end time, a listed end that lo
 | Source | How | Price | Sold out |
 |---|---|---|---|
 | Eventbrite | Search pages filtered by date and bbox (embedded `__SERVER_DATA__`), then `api/v3/destination/events` | min/max ticket price | `is_sold_out`, waitlist, low remaining capacity |
-| Resident Advisor | `ra.co/graphql` listings for area 218, plus per-event ticket tiers | tier prices | all tiers `SOLDOUT` |
+| Resident Advisor | `ra.co/graphql` listings for area 218 (with the `attending` count), plus per-event ticket tiers | tier prices | all tiers `SOLDOUT` |
 | 19hz.info | Bay Area listing table | price text | — |
 | Manual research | `scraper/data/manual_*.json` (venue sites, DICE, Posh, Tixr, Ticketmaster, AXS…) | as listed | as listed |
 
