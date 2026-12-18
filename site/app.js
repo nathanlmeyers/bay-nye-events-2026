@@ -25,6 +25,7 @@
   // Where "suggest an event / report a correction" goes. Swap for a form URL to take reports without a GitHub login.
   const FEEDBACK_URL = "https://github.com/nathanlmeyers/bay-nye-events-2026/issues/new";
   const STALE_DAYS = 5; // hand-checked listings older than this are flagged
+  const phone = window.matchMedia("(max-width: 820px)");
 
   const state = { city: "all", price: "all", types: new Set(), hideSold: false, sort: "random", q: "" };
   let events = [];
@@ -124,8 +125,10 @@
   const legend = L.control({ position: "bottomright" });
   legend.onAdd = () => {
     const d = L.DomUtil.create("div", "legend");
-    d.innerHTML = ["onsale", "few", "door", "sold", "unknown"]
-      .map((g) => `<div><span class="key g-${g}">${GROUP_KEY[g]}</span>${GROUP_LABEL[g]}</div>`).join("");
+    // Folded on phones, where the open key would cover a fifth of the map.
+    d.innerHTML = `<details${phone.matches ? "" : " open"}><summary>[ key ]</summary>` + ["onsale", "few", "door", "sold", "unknown"]
+      .map((g) => `<div><span class="key g-${g}">${GROUP_KEY[g]}</span>${GROUP_LABEL[g]}</div>`).join("") + "</details>";
+    L.DomEvent.disableClickPropagation(d);
     return d;
   };
   legend.addTo(map);
@@ -147,7 +150,7 @@
       ${e.price.text && e.price.text !== e.price.display ? `<div class="note">listed: ${esc(e.price.text)}</div>` : ""}
       ${caveats(e).map((c) => `<div class="note warn">${esc(c)}</div>`).join("")}
       <div class="note tools"><span>${esc(checkedLine(e))}</span>
-        <span><button type="button" class="lnk" data-copy="${esc(e.id)}">[ copy link ]</button>
+        <span><button type="button" class="lnk" data-copy="${esc(e.id)}">[ ${navigator.share ? "share" : "copy link"} ]</button>
         <a href="${esc(reportUrl(e))}" target="_blank" rel="noopener">[ fix ]</a></span></div>
     </div>`;
   }
@@ -160,7 +163,7 @@
         html: `<div class="pin g-${group(e)}" data-id="${esc(e.id)}">${esc(pinLabel(e))}</div>`,
       });
       const m = L.marker([e.venue.lat, e.venue.lng], { icon, title: e.title, riseOnHover: true });
-      m.bindPopup(() => popupHtml(e), { maxWidth: 320, autoPanPadding: [40, 40] });
+      m.bindPopup(() => popupHtml(e), { maxWidth: 320, autoPanPadding: phone.matches ? [12, 12] : [40, 40] });
       m.on("popupopen", () => { highlight(e.id, true); setHash(e.id); });
       m.on("popupclose", () => { if (activeId === e.id) setHash(null); });
       markers.set(e.id, m);
@@ -227,13 +230,38 @@
   // The address bar always points at the open listing, so it can be copied or shared as is.
   function setHash(id) {
     const want = id ? "#e=" + encodeURIComponent(id) : "";
-    if (location.hash !== want) history.replaceState(null, "", want || location.pathname + location.search);
+    if (location.hash !== want) history.replaceState(history.state, "", want || location.pathname + location.search);
   }
   function openFromHash() {
     const m = /^#e=(.+)$/.exec(location.hash);
     const e = m && findEvent(decodeURIComponent(m[1]));
     if (e) focusEvent(e.id);
   }
+
+  // On a phone the list is a sheet over the map. Opening it adds a history entry, so the back button closes it.
+  let afterClose = null;
+  function setPanel(open) {
+    document.body.classList.toggle("panel-open", open);
+    const fab = document.getElementById("openPanel");
+    fab.textContent = open ? "[ map ]" : "[ list ]";
+    fab.setAttribute("aria-expanded", String(open));
+  }
+  function openPanel() {
+    if (document.body.classList.contains("panel-open")) return;
+    setPanel(true);
+    if (phone.matches) history.pushState({ panel: true }, "", location.href);
+  }
+  function closePanel(then) {
+    if (history.state && history.state.panel) { afterClose = then || null; history.back(); return; }
+    setPanel(false);
+    if (then) then();
+  }
+  if (history.state && history.state.panel) history.replaceState(null, "", location.href); // reloaded with the list open
+  window.addEventListener("popstate", () => {
+    setPanel(!!(history.state && history.state.panel));
+    const f = afterClose; afterClose = null;
+    if (f) f();
+  });
 
   function highlight(id, fromMap) {
     activeId = id;
@@ -255,7 +283,7 @@
       openId = openId === id ? null : id;
       if (openId && !events.filter(matches).some((e) => e.id === id)) clearFilters();
       map.closePopup();
-      document.body.classList.add("panel-open");
+      openPanel();
       render();
       highlight(id, true);
       setHash(openId);
@@ -263,8 +291,8 @@
     }
     openId = null;
     if (!cluster.hasLayer(m)) clearFilters(); // a shared link must open even if a filter is hiding the listing
-    document.body.classList.remove("panel-open");
-    cluster.zoomToShowLayer(m, () => { m.openPopup(); highlight(id, false); });
+    // Wait for the back navigation to land, so the popup's address replaces the map entry, not the list one.
+    closePanel(() => cluster.zoomToShowLayer(m, () => { m.openPopup(); highlight(id, false); }));
   }
 
   function wire() {
@@ -300,8 +328,15 @@
       const b = ev.target.closest("[data-copy]");
       if (!b) return;
       const e = findEvent(b.dataset.copy);
-      const done = (ok) => { b.textContent = ok ? "[ copied ]" : "[ copy failed ]"; setTimeout(() => { b.textContent = "[ copy link ]"; }, 1600); };
+      const label = b.textContent;
+      const done = (ok) => { b.textContent = ok ? "[ copied ]" : "[ copy failed ]"; setTimeout(() => { b.textContent = label; }, 1600); };
       if (!e) return done(false);
+      // Phones get the system share sheet; cancelling it is not a failure.
+      if (navigator.share) {
+        navigator.share({ title: e.title, text: `${e.title} @ ${e.venue.name} · NYE`, url: shareUrl(e) })
+          .catch((err) => { if (err && err.name !== "AbortError") done(false); });
+        return;
+      }
       // In-app browsers often refuse the clipboard API, so fall back to copying from a hidden field.
       const viaField = () => {
         const t = document.createElement("textarea");
@@ -316,8 +351,9 @@
       else viaField();
     });
     window.addEventListener("hashchange", openFromHash);
-    document.getElementById("openPanel").addEventListener("click", () => document.body.classList.add("panel-open"));
-    document.getElementById("closePanel").addEventListener("click", () => document.body.classList.remove("panel-open"));
+    document.getElementById("openPanel").addEventListener("click", () =>
+      (document.body.classList.contains("panel-open") ? closePanel() : openPanel()));
+    document.getElementById("closePanel").addEventListener("click", () => closePanel());
   }
 
   function typeChips() {
