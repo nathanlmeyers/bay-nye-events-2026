@@ -194,7 +194,7 @@ class OverrideTest(unittest.TestCase):
         one = self.patched({"end": "2027-01-01T02:00", "extra": {"age": "21+"}}, status="available")
         self.assertEqual((one["refresh"], one["last_checked"]), ("auto", self.NOW))
 
-    def test_listings_marked_same_become_one_with_the_cheapest_price(self):
+    def test_listings_marked_same_become_one_named_by_the_first_with_the_cheapest_price(self):
         a = ev("eventbrite", "2005156804981", "SF NYE Bar Crawl Party", "https://www.eventbrite.com/e/2005156804981",
                venue="Comet Club", price_min=41, price_max=52, status="available")
         b = ev("eventbrite", "1985360864791", "SF NYE Pub Crawl", "https://www.eventbrite.com/e/1985360864791",
@@ -204,6 +204,8 @@ class OverrideTest(unittest.TestCase):
         self.assertEqual([e["title"] for e in out], ["SF NYE Bar Crawl Party", "Something else"])
         self.assertEqual(out[0]["price"]["min"], 24)
         self.assertEqual(len(out[0]["links"]), 2)
+        led, _ = build.merge_same([dict(a), other, dict(b)], [[b["id"], a["id"]]])
+        self.assertEqual((led["title"], led["url"]), (b["title"], b["url"]))  # the first id names the party
 
     def test_every_ticket_override_in_the_repo_says_when_it_was_checked(self):
         with open(build.OVERRIDES) as f:

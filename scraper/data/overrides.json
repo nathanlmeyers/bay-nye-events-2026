@@ -1,13 +1,28 @@
 {
- "_help": "same: list of id groups that are one party listed more than once (merged, every ticket link kept). remove: list of event ids (e.g. 'eventbrite:123') or URLs to drop. patch: {id or url: {field: value}} e.g. {'ra:2552124': {'status': 'sold_out', 'checked': '2026-12-20'}}. A patch that sets status or price needs 'checked': 'YYYY-MM-DD', the day someone read the ticket page; the map then shows the listing as checked by hand on that day, because a rebuild does not re-read it. Update the date on every re-check. Hand-added events go in manual_*.json.",
+ "_help": "same: list of id groups that are one party listed more than once (merged, every ticket link kept; the first id's title is shown). remove: list of event ids (e.g. 'eventbrite:123') or URLs to drop. patch: {id or url: {field: value}} e.g. {'ra:2552124': {'status': 'sold_out', 'checked': '2026-12-20'}}. A patch that sets status or price needs 'checked': 'YYYY-MM-DD', the day someone read the ticket page; the map then shows the listing as checked by hand on that day, because a rebuild does not re-read it. Update the date on every re-check. Hand-added events go in manual_*.json.",
  "same": [
   [
    "eventbrite:2005156804981",
    "eventbrite:1985360864791"
   ],
   [
+   "eventbrite:2004939328503",
+   "eventbrite:2006477849260",
    "eventbrite:769056738407",
    "eventbrite:948425394887"
+  ],
+  [
+   "eventbrite:2000666826334",
+   "eventbrite:2005633405506",
+   "eventbrite:2004721702578"
+  ],
+  [
+   "eventbrite:2004333432251",
+   "eventbrite:1984830094242"
+  ],
+  [
+   "eventbrite:2005934523157",
+   "eventbrite:1990021896061"
   ]
  ],
  "remove": [],

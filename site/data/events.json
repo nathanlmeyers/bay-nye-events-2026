@@ -20,37 +20,37 @@
    }
   },
   "stats": {
-   "total": 192,
+   "total": 186,
    "by_city": {
-    "San Francisco": 156,
+    "San Francisco": 150,
     "Oakland": 36
    },
    "by_status": {
-    "available": 161,
+    "available": 156,
     "door_only": 4,
     "free_rsvp": 6,
-    "sold_out": 6,
+    "sold_out": 5,
     "sold_out_door": 1,
     "unknown": 14
    },
-   "with_price": 179,
+   "with_price": 173,
    "by_source": {
-    "eventbrite": 128,
+    "eventbrite": 122,
     "ra": 19,
     "19hz": 34,
-    "manual": 163
+    "manual": 159
    },
    "by_refresh": {
-    "auto": 133,
+    "auto": 127,
     "manual": 59,
     "stale": 0
    },
    "oldest_manual_check": "2026-12-17",
    "unpinned": 3,
    "by_type": {
-    "bar": 59,
+    "bar": 56,
     "boat": 9,
-    "club": 52,
+    "club": 49,
     "comedy": 6,
     "concert_venue": 19,
     "event_space": 14,
@@ -4115,6 +4115,36 @@
      "source": "sfstation/eventbrite",
      "url": "https://www.eventbrite.com/e/2004939328503",
      "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-tickets-2006890922774",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "posh",
+     "url": "https://posh.vip/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf",
+     "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/2006477849260",
+     "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
+     "origin": "eventbrite"
     }
    ],
    "sources": [
@@ -4143,9 +4173,11 @@
    },
    "status": "available",
    "genres": [
+    "dembow",
     "hip-hop",
     "latin",
-    "open format"
+    "open format",
+    "reggaeton"
    ],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198851240%2F319442407985%2F1%2Foriginal.20261129-045201?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e374b3f6747ad9b05365e2eaded3f81",
    "tags": [
@@ -4174,14 +4206,20 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-18T01:25:40+00:00",
+    "eventbrite": "2026-12-18T01:25:40+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
+    "19hz": "2026-12-18T01:25:40+00:00"
    },
    "merged_ids": [
     "eventbrite:2004939328503",
     "manual:ec8108556a6d",
-    "19hz:the-valencia-room-steal-the-show-baytvn-is-that-jerel-countdown-new-year-s-eve"
+    "19hz:the-valencia-room-steal-the-show-baytvn-is-that-jerel-countdown-new-year-s-eve",
+    "eventbrite:2006477849260",
+    "eventbrite:2006890922774",
+    "manual:cec104afdf47",
+    "manual:97c769855125",
+    "eventbrite:769056738407",
+    "eventbrite:948425394887"
    ],
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto",
@@ -4561,100 +4599,6 @@
    "title_original": "DISCO Plastique! ~ NEW YEAR'S EVE 2027 ~ DJ 2shy-shy + DJ melt w/U"
   },
   {
-   "id": "eventbrite:2006477849260",
-   "title": "El Ultimo Perreo NYE 2027: Reggaeton + Dembow",
-   "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2006477849260",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-tickets-2006890922774",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "posh",
-     "url": "https://posh.vip/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf",
-     "origin": "manual"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2006477849260",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The Valencia Room",
-    "address": "647 Valencia Street, San Francisco, CA 94110",
-    "city": "San Francisco",
-    "lat": 37.762314044588,
-    "lng": -122.421563944322,
-    "type": "club",
-    "geo": "curated"
-   },
-   "start": "2026-12-31T20:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 0.0,
-    "max": 74.84,
-    "text": "$0–$74.84",
-    "is_free": false,
-    "display": "Free–$75"
-   },
-   "status": "available",
-   "genres": [
-    "dembow",
-    "latin",
-    "reggaeton"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199603132%2F25592225275%2F1%2Foriginal.20261211-061618?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=49d10371d61892af13b45f4dd9300a47",
-   "tags": [
-    "Latin",
-    "Music",
-    "Party or Social Gathering",
-    "dance",
-    "party",
-    "latin",
-    "nightlife",
-    "reggaeton",
-    "dembow",
-    "sanfrancisco",
-    "latinmusic",
-    "nye",
-    "socialsf"
-   ],
-   "extra": {
-    "summary": "Ring in 2027 with reggaeton, dembow and Latin hits at The Valencia Room SF. Thursday Dec 31, doors 8PM. NYE party in the Mission.",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": true,
-    "via": "posh",
-    "notes": "21+. Doors 8pm. Hosted by SocialSF."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:2006477849260",
-    "eventbrite:2006890922774",
-    "manual:cec104afdf47",
-    "manual:97c769855125"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "El Ultimo Perreo NYE 2027: Reggaeton + Dembow at The Valencia Room SF"
-  },
-  {
    "id": "eventbrite:2006902949747",
    "title": "Fade to Black: New Year's Eve 2027 at W San Francisco",
    "url": "https://www.eventbrite.com/e/fade-to-black-new-years-eve-2027-at-w-san-francisco-tickets-2006902949747",
@@ -4903,72 +4847,6 @@
    "last_checked": "2026-12-17",
    "refresh": "manual",
    "title_original": "It's A Kumbia Dark New Years Eve Show & Dance Party!!"
-  },
-  {
-   "id": "eventbrite:1990021896061",
-   "title": "Karaoke & Beats: BOGO Drink Special w/ rsvp!",
-   "url": "https://www.eventbrite.com/e/karaoke-beats-bogo-drink-special-w-rsvp-tickets-1990021896061",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/karaoke-beats-bogo-drink-special-w-rsvp-tickets-1990021896061",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "ZOE Cocktail Bar",
-    "address": "579 Howard Street, San Francisco, CA 94105",
-    "city": "San Francisco",
-    "lat": 37.7870655,
-    "lng": -122.3974916,
-    "type": "bar",
-    "geo": "source",
-    "name_original": "ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA"
-   },
-   "start": "2026-12-31T20:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 0.0,
-    "max": 0.0,
-    "text": "Free",
-    "is_free": true,
-    "display": "Free"
-   },
-   "status": "free_rsvp",
-   "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190323154%2F2492954710331%2F1%2Foriginal.20260804-211854?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3e5305f158fbe50f5444877b4ae61c10",
-   "tags": [
-    "Top 40",
-    "Music",
-    "Party or Social Gathering",
-    "dance",
-    "free",
-    "food",
-    "hiphop",
-    "singles",
-    "karaoke",
-    "sanfrancisco",
-    "sing",
-    "singles_events",
-    "girls_night_out"
-   ],
-   "extra": {
-    "summary": "Join us every Thursday night for KARAOKE & BEATS w/ Karaoke mixed with DJ sets spinning hip hop, rnb, and hits to dance to!",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false
-   },
-   "checked": {
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "KARAOKE & BEATS:  BOGO Drink Special w/ rsvp!"
   },
   {
    "id": "eventbrite:2005391790830",
@@ -5407,6 +5285,93 @@
    "last_checked": "2026-12-17",
    "refresh": "manual",
    "title_original": "NEW YEAR’S EVE 2027 Let’s Go Disco"
+  },
+  {
+   "id": "eventbrite:1990021896061",
+   "title": "New Year's Eve 2027 | Zoë SF",
+   "url": "https://www.eventbrite.com/e/new-years-eve-2027-zoe-sf-tickets-2005934523157",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/karaoke-beats-bogo-drink-special-w-rsvp-tickets-1990021896061",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-zoe-sf-tickets-2005934523157",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/2005934523157",
+     "origin": "manual"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "ZOE Cocktail Bar",
+    "address": "579 Howard Street, San Francisco, CA 94105",
+    "city": "San Francisco",
+    "lat": 37.7870655,
+    "lng": -122.3974916,
+    "type": "bar",
+    "geo": "source",
+    "name_original": "ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA"
+   },
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "text": "Free",
+    "is_free": true,
+    "display": "Free"
+   },
+   "status": "free_rsvp",
+   "genres": [
+    "DJ"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1190323154%2F2492954710331%2F1%2Foriginal.20260804-211854?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3e5305f158fbe50f5444877b4ae61c10",
+   "tags": [
+    "Top 40",
+    "Music",
+    "Party or Social Gathering",
+    "dance",
+    "free",
+    "food",
+    "hiphop",
+    "singles",
+    "karaoke",
+    "sanfrancisco",
+    "sing",
+    "singles_events",
+    "girls_night_out"
+   ],
+   "extra": {
+    "summary": "Join us every Thursday night for KARAOKE & BEATS w/ Karaoke mixed with DJ sets spinning hip hop, rnb, and hits to dance to!",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false,
+    "via": "eventbrite",
+    "notes": "SoMa cocktail bar/lounge."
+   },
+   "checked": {
+    "manual": "2026-12-17",
+    "eventbrite": "2026-12-18T01:25:40+00:00"
+   },
+   "last_checked": "2026-12-18T01:25:40+00:00",
+   "refresh": "auto",
+   "merged_ids": [
+    "eventbrite:1990021896061",
+    "eventbrite:2005934523157",
+    "manual:7c6d7041305f"
+   ],
+   "title_original": "NEW YEAR'S EVE 2027 | ZOË SF"
   },
   {
    "id": "manual:c9bf16591208",
@@ -11547,83 +11512,6 @@
    "title_original": "NYE at OASIS 2027"
   },
   {
-   "id": "eventbrite:2005934523157",
-   "title": "New Year's Eve 2027 | Zoë SF",
-   "url": "https://www.eventbrite.com/e/new-years-eve-2027-zoe-sf-tickets-2005934523157",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/new-years-eve-2027-zoe-sf-tickets-2005934523157",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2005934523157",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "ZOE Cocktail Bar",
-    "address": "579 Howard Street, San Francisco, CA 94105",
-    "city": "San Francisco",
-    "lat": 37.7870655,
-    "lng": -122.3974916,
-    "type": "bar",
-    "geo": "source",
-    "name_original": "ZOE Cocktail Bar, 579 Howard Street, San Francisco, CA, USA"
-   },
-   "start": "2026-12-31T21:30",
-   "end": "2027-01-01T02:30",
-   "price": {
-    "min": 0.0,
-    "max": 7.18,
-    "text": "$0–$7.18",
-    "is_free": false,
-    "display": "Free–$7"
-   },
-   "status": "available",
-   "genres": [
-    "DJ"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199228085%2F2492954710331%2F1%2Foriginal.20261204-225542?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e4760e5e5d7e45af3485ea2fef13f5e9",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "nyecelebration",
-    "sanfrancisconye",
-    "sfnewyearseve",
-    "newyearseve2027",
-    "zoesfparty",
-    "zoesf2027"
-   ],
-   "extra": {
-    "summary": "Celebrate NYE 2027 at ZOË! Enjoy cocktails, music by UNDRCNTRL, and a night of unforgettable celebration in downtown SF. Free RSVP!",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false,
-    "via": "eventbrite",
-    "notes": "SoMa cocktail bar/lounge."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:2005934523157",
-    "manual:7c6d7041305f"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "NEW YEAR'S EVE 2027 | ZOË SF"
-  },
-  {
    "id": "eventbrite:2005174351463",
    "title": "New Year's Eve 2027: Two Latin Dance Floors",
    "url": "https://www.eventbrite.com/e/new-years-eve-2027-two-latin-dance-floors-san-francisco-tickets-2005174351463",
@@ -11971,6 +11859,16 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/drunk-n-love-sfs-ultimate-rb-nye-party-free-midnight-toast-202627-tickets-2004333432251",
      "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/no-scrubs-new-years-eve-90s-hip-hop-and-rb-dance-party-champagne-toast-tickets-1984830094242",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/1984830094242",
+     "origin": "manual"
     }
    ],
    "sources": [
@@ -11998,6 +11896,7 @@
    },
    "status": "available",
    "genres": [
+    "90s hip-hop",
     "R&B",
     "hip-hop"
    ],
@@ -12030,7 +11929,9 @@
    },
    "merged_ids": [
     "eventbrite:2004333432251",
-    "manual:3c3c8898d997"
+    "manual:3c3c8898d997",
+    "eventbrite:1984830094242",
+    "manual:a72731d327f3"
    ],
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto",
@@ -12460,156 +12361,6 @@
    "refresh": "auto"
   },
   {
-   "id": "eventbrite:2004721702578",
-   "title": "Hella R&B: Strictly Sexy R&B Dance Party 2027 (with hella Free giveaways)!",
-   "url": "https://www.eventbrite.com/e/hella-rb-strictly-sexy-rb-dance-party-2027-with-hella-free-giveaways-tickets-2004721702578",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/hella-rb-strictly-sexy-rb-dance-party-2027-with-hella-free-giveaways-tickets-2004721702578",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "Columbus Cafe",
-    "address": "562 Green Street, San Francisco, CA 94133",
-    "city": "San Francisco",
-    "lat": 37.7997881,
-    "lng": -122.4084354,
-    "type": "bar",
-    "geo": "source"
-   },
-   "start": "2026-12-31T22:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 28.52,
-    "max": 39.19,
-    "text": "$28.52–$39.19",
-    "is_free": false,
-    "display": "$29–$39"
-   },
-   "status": "available",
-   "genres": [
-    "R&B",
-    "hip-hop"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198035989%2F85974847449%2F1%2Foriginal.20261115-222521?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d56517e910a5402664501d06b596a681",
-   "tags": [
-    "R&B",
-    "Music",
-    "Party or Social Gathering",
-    "rnbdanceparty",
-    "rnb_night",
-    "sexyvibesonly",
-    "hella_rnb",
-    "strictly_sexy"
-   ],
-   "extra": {
-    "summary": "This Will Literally Sell Out",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false,
-    "via": "sfstation/eventbrite",
-    "notes": "Preceded by HellaFuNYE comedy show 8:30pm (separate ticket, includes free after-party)."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:2004721702578",
-    "manual:295e5b94e5bb"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "Hella R&B: Strictly Sexy R&B Dance Party 2027 (with hella FREE giveaways)!"
-  },
-  {
-   "id": "eventbrite:2005633405506",
-   "title": "HellaSecret New Year's Eve 2027: '90s Hip-Hop & R&B Dance Party (SF)",
-   "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2005633405506",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "Columbus Cafe",
-    "address": "562 Green Street, San Francisco, CA 94133",
-    "city": "San Francisco",
-    "lat": 37.7997881,
-    "lng": -122.4084354,
-    "type": "bar",
-    "geo": "source"
-   },
-   "start": "2026-12-31T22:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 20.0,
-    "max": 108.55,
-    "text": "$20–$108.55",
-    "is_free": false,
-    "display": "$20–$109"
-   },
-   "status": "available",
-   "genres": [
-    "90s hip-hop",
-    "R&B"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198911267%2F893605758%2F1%2Foriginal.20261130-134734?crop=focalpoint&fit=crop&w=259&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9afc0eafc3a67acfcb356bf79def4084",
-   "tags": [
-    "Hip Hop / Rap",
-    "Music",
-    "Party or Social Gathering",
-    "dj",
-    "sanfrancisco",
-    "nye",
-    "newyearseve",
-    "newyearseveparty",
-    "nye2026",
-    "newyearseve2027",
-    "nye2027"
-   ],
-   "extra": {
-    "summary": "Two Floors  ·  Last year sold out · Only 1,000 tickets · ’90s hip-hop & R&B · Free candy  · Secret North Beach bar",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false,
-    "via": "eventbrite",
-    "notes": "Presented by Funcheap. Possibly overlaps with other Columbus Cafe NYE listings."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:2005633405506",
-    "manual:a7fe3d9f8cf3"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "title_original": "HellaSecret New Year’s Eve 2027: ’90s Hip-Hop & R&B Dance Party (SF)"
-  },
-  {
    "id": "eventbrite:2004796524372",
    "title": "Hot Goth New Year's Eve",
    "url": "https://www.eventbrite.com/e/hot-goth-new-years-eve-tickets-2004796524372",
@@ -13017,10 +12768,25 @@
    "refresh": "manual"
   },
   {
-   "id": "eventbrite:2000666826334",
+   "id": "eventbrite:2004721702578",
    "title": "No Scrubs: 2027 New Years Eve 90s Hip Hop & RnB New Years Eve Dance Party!",
    "url": "https://www.eventbrite.com/e/no-scrubs-2027-new-years-eve-90s-hip-hop-rnb-new-years-eve-dance-party-tickets-2000666826334",
    "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/hella-rb-strictly-sexy-rb-dance-party-2027-with-hella-free-giveaways-tickets-2004721702578",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/2005633405506",
+     "origin": "manual"
+    },
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/no-scrubs-2027-new-years-eve-90s-hip-hop-rnb-new-years-eve-dance-party-tickets-2000666826334",
@@ -13049,186 +12815,52 @@
    "start": "2026-12-31T22:00",
    "end": "2027-01-01T02:00",
    "price": {
-    "min": 28.52,
-    "max": 1068.91,
-    "text": "$28.52–$1068.91",
+    "min": 20.0,
+    "max": 108.55,
+    "text": "$20–$108.55",
     "is_free": false,
-    "display": "$29–$1,069"
+    "display": "$20–$109"
    },
    "status": "available",
    "genres": [
     "90s hip-hop",
-    "R&B"
+    "R&B",
+    "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198036467%2F85974847449%2F1%2Foriginal.20261115-223725?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f08c89d4a97337f0356a4146cba10e16",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198035989%2F85974847449%2F1%2Foriginal.20261115-222521?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d56517e910a5402664501d06b596a681",
    "tags": [
-    "Hip Hop / Rap",
+    "R&B",
     "Music",
-    "Party or Social Gathering"
+    "Party or Social Gathering",
+    "rnbdanceparty",
+    "rnb_night",
+    "sexyvibesonly",
+    "hella_rnb",
+    "strictly_sexy"
    ],
    "extra": {
-    "summary": "Only 1,000 Tickets Available! Last year's event sold out quickly!",
+    "summary": "This Will Literally Sell Out",
     "organizer": null,
     "door": false,
     "door_quote": null,
     "midnight": true,
-    "via": "eventbrite",
-    "notes": "Two floors (dancefloor + upstairs sip lounge), midnight champagne toast. 'Only 1,000 tickets'. Columbus Cafe has several competing NYE listings (Hella RNB, HellaSecret, No Scrubs) — may be the same night under different promoters."
+    "via": "sfstation/eventbrite",
+    "notes": "Preceded by HellaFuNYE comedy show 8:30pm (separate ticket, includes free after-party)."
    },
    "checked": {
     "manual": "2026-12-17",
     "eventbrite": "2026-12-18T01:25:40+00:00"
    },
    "merged_ids": [
+    "eventbrite:2004721702578",
+    "manual:295e5b94e5bb",
+    "eventbrite:2005633405506",
+    "manual:a7fe3d9f8cf3",
     "eventbrite:2000666826334",
     "manual:6e6b59b02ffe"
    ],
    "last_checked": "2026-12-18T01:25:40+00:00",
    "refresh": "auto"
-  },
-  {
-   "id": "eventbrite:1984830094242",
-   "title": "No Scrubs: New Years Eve 90s Hip Hop and R&B Dance Party (Champagne Toast)",
-   "url": "https://www.eventbrite.com/e/no-scrubs-new-years-eve-90s-hip-hop-and-rb-dance-party-champagne-toast-tickets-1984830094242",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/no-scrubs-new-years-eve-90s-hip-hop-and-rb-dance-party-champagne-toast-tickets-1984830094242",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/1984830094242",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The Function SF: Comedy Club & Cocktail Lounge",
-    "address": "1414 Market Street, San Francisco, CA 94102",
-    "city": "San Francisco",
-    "lat": 37.7763734,
-    "lng": -122.418289,
-    "type": "club",
-    "geo": "source"
-   },
-   "start": "2026-12-31T22:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 33.85,
-    "max": 535.38,
-    "text": "$33.85–$535.38",
-    "is_free": false,
-    "display": "$34–$535"
-   },
-   "status": "available",
-   "genres": [
-    "90s hip-hop",
-    "R&B"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170822650%2F65667335013%2F1%2Foriginal.20251112-205712?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=db651f35b3a7244754c2c88791ef22f6",
-   "tags": [
-    "Hip Hop / Rap",
-    "Music",
-    "Party or Social Gathering"
-   ],
-   "extra": {
-    "summary": "Only 1,000 Tickets Available! Last year's event sold out quickly!\n\nEvent Description:\nCome bring in the New Year with close friends and fam",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": true,
-    "via": "eventbrite",
-    "notes": "DJ BeatsMe; midnight champagne toast. Same venue/time as 'Drunk N' Love' listing — may be same party/different rooms."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:1984830094242",
-    "manual:a72731d327f3"
-   ],
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto"
-  },
-  {
-   "id": "eventbrite:769056738407",
-   "title": "Safaera Thursdays Perreo. Reggaeton. Hiphop.",
-   "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The Valencia Room",
-    "address": "647 Valencia Street, San Francisco, CA 94110",
-    "city": "San Francisco",
-    "lat": 37.762314044588,
-    "lng": -122.421563944322,
-    "type": "club",
-    "geo": "curated"
-   },
-   "start": "2026-12-31T22:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 0.0,
-    "max": 22.85,
-    "text": "$0–$22.85",
-    "is_free": false,
-    "display": "Free–$23"
-   },
-   "status": "sold_out",
-   "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F580121819%2F27117626861%2F1%2Foriginal.20230822-003945?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=15%2C0%2C1140%2C570&s=db1a1c2aa932384e9e9474c552658d93",
-   "tags": [
-    "Spirits",
-    "Food & Drink",
-    "Party or Social Gathering",
-    "hiphop",
-    "nightlife",
-    "sfbayarea",
-    "reggaeton",
-    "mission",
-    "nightclubs",
-    "sanfrancisco",
-    "sf",
-    "badbunny",
-    "sfnightlife"
-   ],
-   "extra": {
-    "summary": "SAFAERA THURSDAYS - Reggaeton. Dembow. Perreo. Hiphop",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false
-   },
-   "checked": {
-    "eventbrite": "2026-12-18T01:25:40+00:00"
-   },
-   "last_checked": "2026-12-18T01:25:40+00:00",
-   "refresh": "auto",
-   "merged_ids": [
-    "eventbrite:769056738407",
-    "eventbrite:948425394887"
-   ],
-   "title_original": "Safaera Thursdays PERREO. REGGAETON. HIPHOP."
   },
   {
    "id": "ra:2571294",

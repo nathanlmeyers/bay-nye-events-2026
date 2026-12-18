@@ -183,15 +183,19 @@ def merge_same(events, groups):
     """Fold together listings a person has confirmed are one party (overrides.json "same": [[id, id, ...], ...]).
 
     For a party listed twice on one ticket site under different titles, which dedupe keeps apart on purpose.
+    The first id in each group gives the merged listing its title and main link.
     """
     for group in groups:
-        group = set(group)
-        hits = [i for i, ev in enumerate(events) if group & (set(ev.get("merged_ids", [ev["id"]])) | {ev["url"]})]
+        hits = [i for i, ev in enumerate(events) if set(group) & (set(ev.get("merged_ids", [ev["id"]])) | {ev["url"]})]
         if len(hits) < 2:
             continue
         one = events[hits[0]]
         for i in hits[1:]:
             one = merge(one, events[i])
+        # The first id in the group names the party: its title and link lead (not a weekly listing for the night).
+        lead = next((events[i] for g in group for i in hits if g in {events[i]["id"], events[i]["url"]}), None)
+        if lead:
+            one["title"], one["url"] = lead["title"], lead["url"]
         # One party, so the pin shows its cheapest ticket on any of the listings.
         prices = [events[i]["price"] for i in hits if events[i]["price"]["min"] is not None]
         if prices:
