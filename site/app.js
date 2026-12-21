@@ -6,6 +6,17 @@
     club: "clubs", bar: "bars", concert_venue: "venues", comedy: "comedy", event_space: "event spaces",
     hotel: "hotels", boat: "boats", restaurant: "restaurants", other: "other",
   };
+  // Music filter: source tags are free text ("tech house", "Hip-Hop"), so each chip matches a family of them.
+  const GENRES = [
+    ["house/techno", /house|techno|trance|edm|electro|hard (dance|bounce)|hardcore|dubstep|bass|breaks|drum|dnb|garage|downtempo|jersey club|rave/],
+    ["hip hop/r&b", /hip[- ]?hop|r&b|rnb|rap\b|trap/],
+    ["top 40/pop", /top 40|pop|open format|club hits|throwback|mash/],
+    ["disco/funk", /disco|funk|soul|motown/],
+    ["live", /live|jazz|swing|band|blues|rock|indie/],
+    ["latin", /latin|reggaeton|cumbia|baile|salsa|bachata|dembow|banda/],
+    ["afro/caribbean", /afro|amapiano|dancehall|soca|reggae(?!ton)|caribbean/],
+    ["lgbtq+", /lgbt|queer|drag|gay/],
+  ];
   const STATUS_LABELS = {
     available: "on sale", few_left: "few left", sold_out: "sold out", waitlist: "waitlist",
     sold_out_door: "door tickets", free_rsvp: "free rsvp", door_only: "pay at door", unknown: "check site",
@@ -27,7 +38,7 @@
   const STALE_DAYS = 5; // hand-checked listings older than this are flagged
   const phone = window.matchMedia("(max-width: 820px)");
 
-  const state = { city: "all", price: "all", types: new Set(), hideSold: false, sort: "random", q: "" };
+  const state = { city: "all", price: "all", types: new Set(), genres: new Set(), hideSold: false, sort: "random", q: "" };
   let events = [];
   let markers = new Map();
   let activeId = null;
@@ -206,6 +217,7 @@
     if (state.city !== "all" && e.venue.city !== state.city) return false;
     if (state.price !== "all" && tier(e) !== state.price) return false;
     if (state.types.size && !state.types.has(e.venue.type || "other")) return false;
+    if (state.genres.size && ![...state.genres].some((g) => e._g.has(g))) return false;
     if (state.hideSold && isSold(e)) return false;
     if (state.q) {
       const hay = [e.title, e.title_original, e.venue.name, e.venue.address, (e.genres || []).join(" "), e.venue.city].join(" ").toLowerCase();
@@ -234,6 +246,9 @@
     const sold = vis.filter(isSold).length, door = vis.filter((e) => e.status === "sold_out_door").length;
     document.getElementById("count").textContent =
       `${vis.length}/${events.length}${sold ? ` · ${sold} sold out` : ""}${door ? ` · ${door} door tickets` : ""}`;
+    const on = (state.city !== "all") + (state.price !== "all") + state.types.size + state.genres.size + state.hideSold;
+    document.getElementById("filterToggle").textContent =
+      `[${document.getElementById("filters").classList.contains("open") ? "-" : "+"}] filters${on ? ` · ${on} on` : ""}`;
     const ol = document.getElementById("list");
     ol.innerHTML = vis.map((e) => {
       // "on sale" is the default, so only the other states get a tag.
@@ -252,10 +267,11 @@
   function clearFilters() {
     Object.assign(state, { city: "all", price: "all", hideSold: false, q: "" });
     state.types.clear();
+    state.genres.clear();
     document.getElementById("q").value = "";
     document.getElementById("hideSold").checked = false;
     document.querySelectorAll("[data-city], [data-price]").forEach((x) => x.classList.toggle("on", (x.dataset.city || x.dataset.price) === "all"));
-    document.querySelectorAll("[data-type]").forEach((x) => x.classList.remove("on"));
+    document.querySelectorAll("[data-type], [data-genre]").forEach((x) => x.classList.remove("on"));
     render();
   }
 
@@ -340,6 +356,11 @@
       document.querySelectorAll("[data-price]").forEach((x) => x.classList.toggle("on", x === b));
       render();
     }));
+    const ft = document.getElementById("filterToggle");
+    ft.addEventListener("click", () => {
+      ft.setAttribute("aria-expanded", String(document.getElementById("filters").classList.toggle("open")));
+      render();
+    });
     document.getElementById("hideSold").addEventListener("change", (ev) => { state.hideSold = ev.target.checked; render(); });
     document.getElementById("sort").addEventListener("change", (ev) => { state.sort = ev.target.value; render(); });
     let t;
@@ -406,11 +427,26 @@
       b.classList.toggle("on", state.types.has(k));
       render();
     }));
+    const gc = {};
+    events.forEach((e) => e._g.forEach((g) => { gc[g] = (gc[g] || 0) + 1; }));
+    const gw = document.getElementById("genreChips");
+    gw.innerHTML = GENRES.filter(([k]) => gc[k])
+      .map(([k]) => `<button class="chip" data-genre="${esc(k)}">${esc(k)} <span class="n">${gc[k]}</span></button>`).join("");
+    gw.querySelectorAll("[data-genre]").forEach((b) => b.addEventListener("click", () => {
+      const k = b.dataset.genre;
+      state.genres.has(k) ? state.genres.delete(k) : state.genres.add(k);
+      b.classList.toggle("on", state.genres.has(k));
+      render();
+    }));
   }
 
   fetch("data/events.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
     events = data.events.filter((e) => e.venue);
-    events.forEach((e) => { e._r = Math.random(); });
+    events.forEach((e) => {
+      e._r = Math.random();
+      const tags = (e.genres || []).map((g) => String(g).toLowerCase());
+      e._g = new Set(GENRES.filter(([, re]) => tags.some((t) => re.test(t))).map(([k]) => k));
+    });
     const m = data.meta || {};
     const sf = events.filter((e) => e.venue.city === "San Francisco").length;
     document.getElementById("summary").innerHTML =
