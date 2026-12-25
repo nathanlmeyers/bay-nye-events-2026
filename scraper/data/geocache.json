@@ -39,11 +39,16 @@
   37.8168273,
   -122.3710281
  ],
+ "mothership||san francisco": [
+  37.7468805,
+  -122.4192506
+ ],
  "mother|3079 16th street, san francisco, ca 94103|san francisco": [
   37.76489483742,
   -122.421305326218
  ],
  "participating sf venues (check-in tba)|san francisco, ca|san francisco": null,
+ "pop's bar||san francisco": null,
  "quinn's lighthouse|1951 embarcadero, oakland, ca 94606|oakland": [
   37.781593422464,
   -122.242948141371
@@ -85,5 +90,9 @@
  "vessel \"bay celebrations\" (jack london square)|2 webster street, oakland, ca 94607|oakland": [
   37.79614,
   -122.2733324
+ ],
+ "zoe's||san francisco": [
+  37.7795137,
+  -122.3955942
  ]
 }
