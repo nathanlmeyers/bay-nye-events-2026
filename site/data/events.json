@@ -1,18 +1,18 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T01:07:52+00:00",
+  "last_updated": "2027-01-01T01:27:45+00:00",
   "sources": {
    "eventbrite": {
     "ok": true,
-    "count": 140
+    "count": 266
    },
    "ra": {
     "ok": true,
-    "count": 25
+    "count": 26
    },
    "19hz": {
     "ok": true,
-    "count": 69
+    "count": 79
    },
    "manual": {
     "ok": true,
@@ -20,105 +20,48 @@
    }
   },
   "stats": {
-   "total": 198,
+   "total": 213,
    "by_city": {
-    "San Francisco": 160,
-    "Oakland": 38
+    "San Francisco": 172,
+    "Oakland": 41
    },
    "by_status": {
-    "available": 138,
-    "door_only": 4,
-    "free_rsvp": 6,
-    "sold_out": 29,
-    "sold_out_door": 2,
-    "unknown": 19
+    "available": 137,
+    "door_only": 3,
+    "free_rsvp": 5,
+    "sold_out": 44,
+    "sold_out_door": 3,
+    "unknown": 21
    },
-   "with_price": 183,
+   "with_price": 198,
    "by_source": {
-    "eventbrite": 127,
-    "ra": 23,
-    "19hz": 45,
+    "eventbrite": 142,
+    "ra": 24,
+    "19hz": 49,
     "manual": 160
    },
    "by_refresh": {
-    "auto": 136,
-    "manual": 62,
+    "auto": 152,
+    "manual": 61,
     "stale": 0
    },
    "oldest_manual_check": "2026-12-17",
-   "unpinned": 2,
+   "unpinned": 1,
    "by_type": {
-    "bar": 57,
+    "bar": 55,
     "boat": 9,
-    "club": 52,
+    "club": 56,
     "comedy": 7,
     "concert_venue": 19,
     "event_space": 11,
     "hotel": 12,
-    "other": 18,
-    "restaurant": 13
+    "other": 30,
+    "restaurant": 14
    },
-   "rejected": 29
+   "rejected": 142
   }
  },
  "events": [
-  {
-   "id": "manual:4fc809b01453",
-   "title": "Bubbles & Beats — NYE at Mad Oak",
-   "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
-   "links": [
-    {
-     "source": "mato",
-     "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "manual"
-   ],
-   "status_source": "manual",
-   "venue": {
-    "name": "Mad Oak Bar 'N' Yard",
-    "address": "135 12th St, Oakland, CA 94607",
-    "city": "Oakland",
-    "lat": 37.799759,
-    "lng": -122.2647241,
-    "type": "bar",
-    "geo": "source"
-   },
-   "start": "2026-12-31",
-   "end": null,
-   "price": {
-    "min": 0,
-    "max": 0,
-    "text": "No cover",
-    "is_free": true,
-    "display": "Free"
-   },
-   "status": "door_only",
-   "genres": [
-    "hip hop",
-    "club hits"
-   ],
-   "image": null,
-   "tags": [],
-   "extra": {
-    "via": "mato",
-    "notes": "21+. DJ Veyn on both floors, rooftop dancing, champagne & spritz specials. Start and end times are not published; the venue's own calendar lists nothing for Dec 31 (checked 2026-12-17). Source post: instagram.com/p/DgtfJnQpPxs/",
-    "midnight": false,
-    "door": true,
-    "door_quote": null,
-    "age": "21+",
-    "price_note": null,
-    "note": "start and end times not published",
-    "end_unknown": true
-   },
-   "checked": {
-    "manual": "2026-12-17"
-   },
-   "last_checked": "2026-12-17",
-   "refresh": "manual"
-  },
   {
    "id": "eventbrite:2003962839799",
    "title": "Oakland New Years Eve Bar Crawl 2027",
@@ -162,7 +105,7 @@
    "genres": [
     "bar crawl"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196670886%2F2161917795983%2F1%2Foriginal.20261027-104944?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.565&fp-y=0.521&s=ebc40198a63ab392797369fd0900ab98",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196670886%2F2161917795983%2F1%2Foriginal.20261027-104944?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.565&fp-y=0.521&s=053e161a7a5cd0da32dbafb6618fc13b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -189,13 +132,89 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003962839799",
     "manual:5ead4b7d282c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007720628446",
+   "title": "Bubbles & Beats NYE 2027",
+   "url": "https://www.eventbrite.com/e/bubbles-beats-nye-2027-tickets-2007720628446",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/bubbles-beats-nye-2027-tickets-2007720628446",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "mato",
+     "url": "https://ma.to/event/bubbles-beats-nye-at-mad-oak-31-dec-2026",
+     "origin": "manual"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Mad Oak Bar ‘N’ Yard",
+    "address": "135 12th Street, Oakland, CA 94607",
+    "city": "Oakland",
+    "lat": 37.799759,
+    "lng": -122.2647241,
+    "type": "bar",
+    "geo": "source"
+   },
+   "start": "2026-12-31T19:00",
+   "end": "2027-01-01T01:30",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "text": "Free",
+    "is_free": true,
+    "display": "Free"
+   },
+   "status": "sold_out_door",
+   "genres": [
+    "club hits",
+    "hip hop"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200275253%2F2946040745691%2F1%2Foriginal.20261222-174125?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.08&fp-y=0.515&s=e898c6acc42536802475af0a6cc0223b",
+   "tags": [
+    "Music",
+    "Party or Social Gathering",
+    "celebration",
+    "beats",
+    "nye",
+    "bubbles",
+    "countdown"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 with bubbly drinks, great beats, and an unforgettable in-person New Year’s Eve bash!",
+    "organizer": null,
+    "door": true,
+    "door_quote": null,
+    "midnight": true,
+    "via": "mato",
+    "notes": "21+. DJ Veyn on both floors, rooftop dancing, champagne & spritz specials. Start and end times are not published; the venue's own calendar lists nothing for Dec 31 (checked 2026-12-17). Source post: instagram.com/p/DgtfJnQpPxs/",
+    "age": "21+",
+    "note": "start and end times not published"
+   },
+   "checked": {
+    "manual": "2026-12-17",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2007720628446",
+    "manual:4fc809b01453"
+   ],
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -259,13 +278,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005773637945",
     "manual:f15d26f43373"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -303,7 +322,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197739037%2F1328730326083%2F1%2Foriginal.20261111-025302?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=d68b57a48b033a6253d08536b8744f9e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197739037%2F1328730326083%2F1%2Foriginal.20261111-025302?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=db2928b8e1ec8e03030ca797e572e524",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -327,10 +346,10 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "Oakland New Year's Eve Bar Crawl 2027 | NYE Party | The Countdown Crawl",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -404,13 +423,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2002476479054",
     "manual:b065c4f2d44c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -458,7 +477,7 @@
     "party",
     "r&b"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172369697%2F2953715958711%2F1%2Foriginal.20251205-053411?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3aee1e37c87366433dbbda807c772599",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1172369697%2F2953715958711%2F1%2Foriginal.20251205-053411?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=af409e53233039858c1aab1614ef4d21",
    "tags": [],
    "extra": {
     "summary": "Ring in 2027 at Bubbles & Beats, Lucy Blue’s exclusive New Year’s Eve celebration in the heart of Oakland.",
@@ -471,13 +490,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006823276442",
     "manual:e53fb4ce1abd"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -519,7 +538,7 @@
     "bay area rap",
     "hip hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199229514%2F3022509662176%2F1%2Foriginal.20261204-233042?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=742e797b6cfaae31b14407ea7d149a36",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199229514%2F3022509662176%2F1%2Foriginal.20261204-233042?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6ff864eacc763ee2c0ca6362ef80a1cd",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -544,13 +563,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005578276614",
     "manual:d43d8f8b818a"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -588,7 +607,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200017837%2F25592225275%2F1%2Foriginal.20261218-045625?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.124&fp-y=0.437&s=d66e7db560403e8d077b3381ca055076",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200017837%2F25592225275%2F1%2Foriginal.20261218-045625?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.124&fp-y=0.437&s=41589d72c85918587bbdfc3c52be302f",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -612,10 +631,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NYE On The Roof: Hip Hop + R&B at High 5ive Rooftop | Oakland",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -685,13 +704,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004610760748",
     "manual:d752b4f0bcc4"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -751,8 +770,8 @@
     "midnight": false
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2614284",
@@ -876,81 +895,66 @@
    "refresh": "manual"
   },
   {
-   "id": "eventbrite:2006810613567",
-   "title": "4 VIP Tables Left! NYE Black Tie & Masque @ Rex Waterfront Social",
-   "url": "https://www.eventbrite.com/e/4-vip-tables-left-nye-black-tie-masque-rex-waterfront-social-tickets-2006810613567",
+   "id": "eventbrite:2007690985784",
+   "title": "Afro Habesha NYE 2027 at Cave",
+   "url": "https://www.eventbrite.com/e/afro-habesha-nye-2027-at-cave-tickets-2007690985784",
    "links": [
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/4-vip-tables-left-nye-black-tie-masque-rex-waterfront-social-tickets-2006810613567",
+     "url": "https://www.eventbrite.com/e/afro-habesha-nye-2027-at-cave-tickets-2007690985784",
      "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/nye-black-tie-masque-midnight-brunch-rex-waterfront-social-tickets-2006810613567",
-     "origin": "manual"
     }
    ],
    "sources": [
-    "eventbrite",
-    "manual"
+    "eventbrite"
    ],
    "status_source": "eventbrite",
    "venue": {
-    "name": "Rex Water Front Social",
-    "address": "55 Webster Street, Oakland, CA 94607",
+    "name": "266 14th St",
+    "address": "266 14th Street, Oakland, CA 94612",
     "city": "Oakland",
-    "lat": 37.7940947,
-    "lng": -122.2751761,
-    "type": "bar",
+    "lat": 37.8028535,
+    "lng": -122.2668943,
+    "type": "other",
     "geo": "source"
    },
    "start": "2026-12-31T21:00",
-   "end": "2027-01-01T01:30",
+   "end": "2027-01-01T02:00",
    "price": {
-    "min": 108.55,
-    "max": 2135.99,
-    "text": "$108.55–$2135.99",
+    "min": 12.51,
+    "max": 44.52,
+    "text": "$12.51–$44.52",
     "is_free": false,
-    "display": "$109–$2,136"
+    "display": "$13–$45"
    },
    "status": "available",
-   "genres": [
-    "dj",
-    "party"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200167859%2F2140340071873%2F1%2Foriginal.20261220-165658?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.045&s=2b926f5b257b36f9aaf1542e1279ffe3",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200243547%2F326488836107%2F1%2Foriginal.20261222-013350?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a6204a4acecc0c4645c6e0878ef85579",
    "tags": [
-    "Food",
-    "Food & Drink",
+    "Music",
     "Party or Social Gathering",
-    "brunch",
-    "waterfront",
-    "nye",
-    "blacktie",
-    "newyearseveparty",
-    "masque",
-    "new_years_eve_2027"
+    "oakland",
+    "sacramento",
+    "bayarea",
+    "sanfrancisco",
+    "sanjose",
+    "eritrean",
+    "ethiopian",
+    "santarosa",
+    "oakland_events"
    ],
    "extra": {
-    "summary": "It’s the Bay's Ultra Decadent New Year’s Eve celebration at Jack London Square! Indoor Outdoor Waterfront Affair. No Tix available at door.",
+    "summary": "NYE 2027  at CAVE OAKLAND on THURSDAY  Dec 31ST, 2026! Doors open at 9PM!",
     "organizer": null,
     "door": false,
     "door_quote": null,
-    "midnight": true,
-    "via": "eventbrite",
-    "notes": "Black tie & masquerade with midnight brunch, Jack London Square. 'Limited VIPs available.' Organizer LakeFest Oakland."
+    "midnight": false
    },
    "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "merged_ids": [
-    "eventbrite:2006810613567",
-    "manual:7819feddd36e"
-   ],
-   "title_original": "4 VIP TABLES LEFT! NYE Black Tie & Masque @ Rex Waterfront Social",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "title_original": "AFRO HABESHA  NYE 2027 at CAVE",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -988,7 +992,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199950014%2F20454905012%2F1%2Foriginal.20261217-035136?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=794c87faf8e600e2e1b67708e726a1a2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199950014%2F20454905012%2F1%2Foriginal.20261217-035136?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e2aaced6e82c5d0dfd9cb9c36d201744",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -1012,10 +1016,10 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "CHAMPAGNE LIFE NEW YEAR'S EVE 2027 @ M2 MIMOSA ON GRAND OAKLAND",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1047,10 +1051,10 @@
    "end": "2027-01-01T02:00",
    "price": {
     "min": 28.52,
-    "max": 428.67,
-    "text": "$28.52–$428.67",
+    "max": 642.09,
+    "text": "$28.52–$642.09",
     "is_free": false,
-    "display": "$29–$429"
+    "display": "$29–$642"
    },
    "status": "available",
    "genres": [
@@ -1081,13 +1085,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1997442105106",
     "manual:1346326d7112"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1143,7 +1147,7 @@
     "edm",
     "variety show"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198731282%2F148131310193%2F1%2Foriginal.20261126-094533?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=70fdd0a1587159b12d131dd99524f8a2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198731282%2F148131310193%2F1%2Foriginal.20261126-094533?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9759f337f1ad7f49751dd93caf4c7bc2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -1169,9 +1173,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005498675525",
@@ -1179,7 +1183,7 @@
     "19hz:fluid510-dark-masquerade-nye-circus-variety-show-party"
    ],
    "title_original": "DARK MASQUERADE NYE: Circus Variety Show Party",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1223,7 +1227,7 @@
     "r&b",
     "reggaeton"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197672273%2F283715483967%2F1%2Foriginal.20261110-113358?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.098&fp-y=0.507&s=a12c520777502a277a3557a3115ffde6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197672273%2F283715483967%2F1%2Foriginal.20261110-113358?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.098&fp-y=0.507&s=0a08667f4f2291eb4a8f26e2ba3c9ada",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -1250,13 +1254,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004570118185",
     "manual:f60496beaa5f"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1390,14 +1394,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005826033662",
     "manual:c7569c0b1090"
    ],
    "title_original": "Laugh City: Downtown Oakland New Year’s Eve Comedy Show (late show)",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1428,14 +1432,14 @@
    "end": "2027-01-01T02:00",
    "price": {
     "min": 21.05,
-    "max": 35.98,
-    "text": "$21.05–$35.98",
+    "max": 31.72,
+    "text": "$21.05–$31.72",
     "is_free": false,
-    "display": "$21–$36"
+    "display": "$21–$32"
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200236756%2F273705222228%2F1%2Foriginal.20261221-225431?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b0ab1a59ec638f3813f331a85cfea39f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200236756%2F273705222228%2F1%2Foriginal.20261221-225431?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8159292cb8616d0e76acbec3ccd0bbb2",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -1458,10 +1462,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "MICHAEL JACKSON NEW YEAR'S EVE RAVE BAY AREA (18+)",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1515,20 +1519,20 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 164,
+    "ra_attending": 190,
     "age": "21+",
     "organizer": "Alli Li",
     "midnight": false
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2598992",
     "19hz:there-there-nsfw-nye-euphemia-estrella-oshe"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1571,7 +1575,7 @@
     "pop",
     "throwbacks"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199857544%2F201382707796%2F1%2Foriginal.20261215-201239?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d56dc8e970d513e1db9b65c245c93c57",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199857544%2F201382707796%2F1%2Foriginal.20261215-201239?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1bcb5c6b9127c7d9ef482d8ed6531baa",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -1593,13 +1597,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006881209722",
     "manual:0493872ba143"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1646,7 +1650,7 @@
     "jersey club",
     "soca"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199956102%2F69410529231%2F1%2Foriginal.20261217-071717?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.243&s=ceefa4dd1c36f976eaff0c30f2be50a7",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199956102%2F69410529231%2F1%2Foriginal.20261217-071717?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.488&fp-y=0.243&s=61d9b79a306e40636660492a850401ba",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -1672,13 +1676,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006366551365",
     "manual:de9740628bad"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1900,7 +1904,7 @@
     "hip hop",
     "r&b"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199727963%2F232815302468%2F1%2Foriginal.20261213-233828?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bf531f59aa2307fa74f2b0d12215972b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199727963%2F232815302468%2F1%2Foriginal.20261213-233828?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a7e74fd745e287153c2a962a356cc1dd",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -1926,14 +1930,91 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005018354873",
     "manual:62443c50c9d1"
    ],
    "title_original": "SHAKE BODY: Detty Countdown | Afrobeats NYE Party in Oakland",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2006810613567",
+   "title": "Tables Sold Out! NYE Black Tie & Masque @ Rex Waterfront Social",
+   "url": "https://www.eventbrite.com/e/tables-sold-out-nye-black-tie-masque-rex-waterfront-social-tickets-2006810613567",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/tables-sold-out-nye-black-tie-masque-rex-waterfront-social-tickets-2006810613567",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-black-tie-masque-midnight-brunch-rex-waterfront-social-tickets-2006810613567",
+     "origin": "manual"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Rex Water Front Social",
+    "address": "55 Webster Street, Oakland, CA 94607",
+    "city": "Oakland",
+    "lat": 37.7940947,
+    "lng": -122.2751761,
+    "type": "bar",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T01:30",
+   "price": {
+    "min": 149.99,
+    "max": 2135.99,
+    "text": "$149.99–$2135.99",
+    "is_free": false,
+    "display": "$150–$2,136"
+   },
+   "status": "available",
+   "genres": [
+    "dj",
+    "party"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200167859%2F2140340071873%2F1%2Foriginal.20261220-165658?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.045&s=b362c9c830b49ef96a8b8f633e5962d4",
+   "tags": [
+    "Food",
+    "Food & Drink",
+    "Party or Social Gathering",
+    "brunch",
+    "waterfront",
+    "nye",
+    "blacktie",
+    "newyearseveparty",
+    "masque",
+    "new_years_eve_2027"
+   ],
+   "extra": {
+    "summary": "It’s the Bay's Ultra Decadent New Year’s Eve celebration at Jack London Square! Indoor Outdoor Waterfront Affair. Tix available online only!",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true,
+    "via": "eventbrite",
+    "notes": "Black tie & masquerade with midnight brunch, Jack London Square. 'Limited VIPs available.' Organizer LakeFest Oakland."
+   },
+   "checked": {
+    "manual": "2026-12-17",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2006810613567",
+    "manual:7819feddd36e"
+   ],
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -1976,7 +2057,7 @@
     "dj",
     "queer"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199537255%2F335729438683%2F1%2Foriginal.20261210-084315?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bc0a31f3a05402b7509b387241da0c91",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199537255%2F335729438683%2F1%2Foriginal.20261210-084315?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=549316f177449963daaf6876fd152773",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -2003,14 +2084,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006367821163",
     "manual:c5c3012e8e86"
    ],
    "title_original": "THE FUTURE IS GOLDEN: NYE GALA",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2058,7 +2139,7 @@
     "hip hop",
     "r&b"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200302870%2F2314936269513%2F1%2Foriginal.20261223-094927?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.414&s=0d6ee087aa49dd9bd5df1a216d10ff8e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200302870%2F2314936269513%2F1%2Foriginal.20261223-094927?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.51&fp-y=0.414&s=127a986cfc632823d391dc2a8a149f4a",
    "tags": [
     "Hip Hop / Rap",
     "Music",
@@ -2080,13 +2161,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005347146297",
     "manual:c46c5ab50e01"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2148,10 +2229,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NEW YEARS EVE - Critical Hit! Live Stand Up Comedy",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2215,14 +2296,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005728190009",
     "manual:5d4ddab13df5"
    ],
    "title_original": "“PARADIGM SHIFT” New Years Eve @ The Reef",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2259,10 +2340,10 @@
    "end": "2027-01-01T00:30",
    "price": {
     "min": 28.52,
-    "max": 28.52,
-    "text": "$28.52",
+    "max": 39.19,
+    "text": "$28.52–$39.19",
     "is_free": false,
-    "display": "$29"
+    "display": "$29–$39"
    },
    "status": "available",
    "genres": [
@@ -2290,14 +2371,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004871649072",
     "manual:964d97852002"
    ],
    "title_original": "2027 Tacos & Tequila New Years Eve Oakland Comedy Bash !",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2421,7 +2502,7 @@
     "organizer": "Bad Apple Records"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -2470,7 +2551,7 @@
    "genres": [
     "latin house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199541526%2F403922707321%2F1%2Foriginal.20261210-102100?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.558&fp-y=0.208&s=4d7a5da984301dd1d3eff99f9f0b0780",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199541526%2F403922707321%2F1%2Foriginal.20261210-102100?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.558&fp-y=0.208&s=c862f42fe0cf189459bb91b397a94884",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -2493,14 +2574,142 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006367841223",
     "manual:b59d01cef6e8"
    ],
    "title_original": "Midnight Masquerade at Sobre Mesa",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007538442523",
+   "title": "NYE 2027 w/ TouchFriday",
+   "url": "https://www.eventbrite.com/e/nye-2027-w-touchfriday-tickets-2007538442523",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-2027-w-touchfriday-tickets-2007538442523",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Lux Oakland",
+    "address": "1100 Franklin Street, Oakland, CA 94607",
+    "city": "Oakland",
+    "lat": 37.8018698,
+    "lng": -122.2709581,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 23.18,
+    "max": 23.18,
+    "text": "$23.18",
+    "is_free": false,
+    "display": "$23"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200250837%2F1670128633%2F1%2Foriginal.20261222-053109?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.653&fp-y=0.54&s=5220516527e41d35947ec8541ea20bff",
+   "tags": [
+    "Alternative",
+    "Music",
+    "Party or Social Gathering",
+    "hiphop",
+    "oakland",
+    "sacramento",
+    "dayparty",
+    "richmond",
+    "bayarea",
+    "hiphopmusic",
+    "randb",
+    "sundayfunday"
+   ],
+   "extra": {
+    "summary": "THURSDAY DEC 31ST NYE 2027  Party  LIVE w/ DJ TOWNSEND & BILL_DJs 10PM-2AM",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007923101047",
+   "title": "NYE Rave Bay Area (18+)",
+   "url": "https://www.eventbrite.com/e/nye-rave-bay-area-18-tickets-2007923101047",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-rave-bay-area-18-tickets-2007923101047",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Continental Club",
+    "address": "1658 12th Street, Oakland, CA 94607",
+    "city": "Oakland",
+    "lat": 37.810787563935,
+    "lng": -122.296605552261,
+    "type": "club",
+    "geo": "curated"
+   },
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T03:00",
+   "price": {
+    "min": 26.38,
+    "max": 53.07,
+    "text": "$26.38–$53.07",
+    "is_free": false,
+    "display": "$26–$53"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200410582%2F273705222228%2F1%2Foriginal.20261226-183343?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eef7381583d3091d80f8ecf8e5450c65",
+   "tags": [
+    "EDM / Electronic",
+    "Music",
+    "Concert or Performance",
+    "oakland",
+    "technomusic",
+    "housemusic",
+    "bayareaevent",
+    "nyeparty",
+    "nye_party",
+    "sanfranciscobayarea",
+    "18_plus",
+    "rave_party",
+    "nye2026"
+   ],
+   "extra": {
+    "summary": "On NYE December 31st,  we are throwing our biggest party of the year. Techno all night long.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "title_original": "NYE RAVE BAY AREA (18+)",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2537,7 +2746,7 @@
     "is_free": false,
     "display": "$150–$424"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "dj",
     "party"
@@ -2569,13 +2778,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004357180282",
     "manual:cbbbfc447c55"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2631,9 +2840,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2727,9 +2936,9 @@
     "is_free": true,
     "display": "Free"
    },
-   "status": "free_rsvp",
+   "status": "sold_out",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199998039%2F1598640181423%2F1%2Foriginal.20261217-210540?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f9757f761c9257c406732c60ffc6ad6a",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199998039%2F1598640181423%2F1%2Foriginal.20261217-210540?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4a92296e1fa72bf6a34b159591539ec7",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -2753,9 +2962,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2826,13 +3035,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005818429919",
     "manual:eb56c8a99e01"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2874,7 +3083,7 @@
     "is_free": false,
     "display": "$116–$243"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "latin",
     "pop",
@@ -2908,14 +3117,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005654300002",
     "manual:1286213e3668"
    ],
    "title_original": "Kali Uchis NYE at Pier 80 Warehouse",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -2988,14 +3197,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006008108252",
     "manual:09fe037476e2"
    ],
    "title_original": "New Year's Eve at Long Weekend",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3061,7 +3270,7 @@
    "genres": [
     "bar crawl"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180026965%2F412671342061%2F1%2Foriginal.20260317-101043?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f2428d3a992c34698e823e4b07ce7640",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180026965%2F412671342061%2F1%2Foriginal.20260317-101043?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=72db582c6106a682eceb8d74596c27f2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -3088,7 +3297,7 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1985360864791",
@@ -3098,7 +3307,7 @@
     "manual:d54ba5d88026",
     "manual:92a7e4129159"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3174,14 +3383,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005821890269",
     "manual:d0c396976def"
    ],
    "title_original": "Boogie Nights: New Year’s Eve 2027 at Rick & Roxy’s",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3222,17 +3431,17 @@
    "start": "2026-12-31T18:00",
    "end": "2027-01-01T02:00",
    "price": {
-    "min": 31.58,
-    "max": 37.5,
-    "text": "$31.58–$37.5",
+    "min": 37.5,
+    "max": 43.42,
+    "text": "$37.5–$43.42",
     "is_free": false,
-    "display": "$32–$38"
+    "display": "$38–$43"
    },
    "status": "available",
    "genres": [
     "bar crawl"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194209704%2F290918113901%2F1%2Foriginal.20260923-165448?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.762&fp-y=0.564&s=9c3f4c4d195aa07ba6e8411eda314cd9",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1194209704%2F290918113901%2F1%2Foriginal.20260923-165448?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.762&fp-y=0.564&s=e51abed2d11afeff3c3d48b734ada7be",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -3259,14 +3468,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2001898571517",
     "manual:af84df20b7c7",
     "manual:d2022c59cd92"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3309,7 +3518,7 @@
     "dj",
     "live band"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311988%2F242704999118%2F1%2Foriginal.20261207-035708?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.545&fp-y=0.479&s=cdfd6c7acacbdcf1c6219139a40520c9",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199311988%2F242704999118%2F1%2Foriginal.20261207-035708?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.545&fp-y=0.479&s=c40e9379ecc09907155ddfc54b754b1d",
    "tags": [
     "Alternative",
     "Music",
@@ -3331,13 +3540,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1999071967067",
     "manual:7369a514d81b"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3373,7 +3582,7 @@
     "is_free": false,
     "display": "$128"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199532862%2F3013727011983%2F1%2Foriginal.20261210-054225?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=fd70be58a58aad02b59c4502e9688c1d",
    "tags": [
@@ -3393,10 +3602,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "VIVID WITH VEUVE… A WHITE PARTY - NYE 2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3493,7 +3702,7 @@
     "is_free": false,
     "display": "$20"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "darkwave",
     "goth",
@@ -3521,13 +3730,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005830164016",
     "manual:d887e14ad74c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3590,7 +3799,7 @@
     "end_unknown": true
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -3645,7 +3854,7 @@
     "cocktail party",
     "tiki"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199779916%2F286131496493%2F1%2Foriginal.20261214-192955?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.809&fp-y=0.375&s=f6a32afdda77bb6f9c347e198a7546da",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199779916%2F286131496493%2F1%2Foriginal.20261214-192955?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.809&fp-y=0.375&s=b2c735a48777c188ca436889e3ce6b28",
    "tags": [
     "Spirits",
     "Food & Drink",
@@ -3669,7 +3878,7 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006754584984",
@@ -3718,13 +3927,13 @@
     "is_free": false,
     "display": "$45"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "latin",
     "live band",
     "salsa"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199684723%2F149684996395%2F1%2Foriginal.20261212-203725?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=bda25ff7dfb607eeabd8cfce08fc24e1",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199684723%2F149684996395%2F1%2Foriginal.20261212-203725?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9f56abc5d4bfdbdf5d382756deda6c9b",
    "tags": [
     "Latin",
     "Music",
@@ -3751,81 +3960,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006625573106",
     "manual:17c3c07a0c2f"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
-   "refresh": "auto"
-  },
-  {
-   "id": "eventbrite:2004690603560",
-   "title": "San Francisco New Year's Eve Bar Crawl 2027 | Countdown Crawl",
-   "url": "https://www.eventbrite.ca/e/san-francisco-new-years-eve-bar-crawl-2027-nye-party-countdown-crawl-tickets-2004690603560",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.ca/e/san-francisco-new-years-eve-bar-crawl-2027-nye-party-countdown-crawl-tickets-2004690603560",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The European Bar & Lounge",
-    "address": "San Francisco, CA",
-    "city": "San Francisco",
-    "lat": null,
-    "lng": null,
-    "type": "bar",
-    "geo": "unlisted"
-   },
-   "start": "2026-12-31T19:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 28.45,
-    "max": 113.73,
-    "text": "$28.45–$113.73",
-    "is_free": false,
-    "display": "$28–$114"
-   },
-   "status": "available",
-   "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197735103%2F1328730326083%2F1%2Foriginal.20261111-013021?w=512&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2160%2C1080&s=d86fe884e15671a3551360a7484d3909",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "barcrawl",
-    "nye",
-    "pubcrawl",
-    "newyearseve",
-    "newyearseveparty",
-    "san_francisco",
-    "san_francisco_events",
-    "san_francisco_nye",
-    "nye2026",
-    "nye2027"
-   ],
-   "extra": {
-    "summary": "San Francisco's biggest New Year's Eve club crawl: one wristband, multiple bars and clubs, no cover, midnight countdown. Dec 31. 21+",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": true,
-    "age": "21+",
-    "price_note": "$23 each needs 2+ tickets · single $28",
-    "note": "check-in 7–10pm at the european bar & lounge, address tba · countdown at the rumpus room, 10 6th st"
-   },
-   "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
-   },
-   "title_original": "San Francisco New Year's Eve Bar Crawl 2027 | NYE Party | Countdown Crawl",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3863,7 +4004,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198647871%2F146401415103%2F1%2Foriginal.20261124-231055?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3c9e9042a06c5dda0c85c045770bfe16",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198647871%2F146401415103%2F1%2Foriginal.20261124-231055?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=87b5a4614ff84b6e622589b18ab0ab87",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -3887,10 +4028,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "Skate New Year's Eve at the Church of 8 Wheels.",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -3960,18 +4101,18 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003858512754",
     "manual:a52157b6d9d1"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
    "id": "ra:2552124",
-   "title": "Above & Beyond New Years Eve",
+   "title": "Above & Beyond New Years Eve Sold Out",
    "url": "https://ra.co/events/2552124",
    "links": [
     {
@@ -4027,23 +4168,24 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 78,
+    "ra_attending": 81,
     "via": "eventim",
     "notes": "21+. Also featuring Jody Wisternoff, Melevate b2b Agapē, Angel & Artimus, John Beaver, Nisene. Eventim page shows SOLD OUT for all tiers; no door-sale mention. Venue page: https://1015.com/events/above-beyond-new-years-eve-7fec0254-2b9/",
     "midnight": false,
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2552124",
     "manual:621dce963a08",
     "19hz:1015-folsom-above-beyond"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "title_original": "Above & Beyond New Years Eve SOLD OUT",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4055,11 +4197,17 @@
      "source": "venue site",
      "url": "https://www.dnalounge.com/calendar/2026/12-31d.html",
      "origin": "manual"
+    },
+    {
+     "source": "ra",
+     "url": "https://ra.co/events/2620965",
+     "origin": "ra"
     }
    ],
    "sources": [
     "19hz",
-    "manual"
+    "manual",
+    "ra"
    ],
    "status_source": "manual",
    "venue": {
@@ -4082,6 +4230,8 @@
    },
    "status": "available",
    "genres": [
+    "Bass",
+    "Club",
     "anime",
     "anime groove",
     "edm",
@@ -4099,14 +4249,17 @@
     "age": "21+",
     "price_note": null,
     "note": null,
+    "ra_attending": 1,
     "organizer": "AniClover"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
     "manual:a182b30f90a4",
+    "ra:2620965",
     "19hz:dna-lounge-anikura-unison-similar-outskirts-deggen-toast-kitsky-reichu-b2b-itsda"
    ],
    "last_checked": "2026-12-17",
@@ -4147,7 +4300,7 @@
    },
    "status": "free_rsvp",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199994403%2F1598640181423%2F1%2Foriginal.20261217-200403?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=37142bc84bf983b145dd92a74030881f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199994403%2F1598640181423%2F1%2Foriginal.20261217-200403?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=152f180080a23a5caf87db96bbf36df1",
    "tags": [
     "Spirits",
     "Food & Drink",
@@ -4171,9 +4324,9 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4242,14 +4395,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006015813298",
     "manual:be630b1cdb72"
    ],
    "title_original": "CHAPTER 54 | A New Year's Eve Disco Affair @ Novela",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4312,12 +4465,12 @@
     "age": "21+",
     "price_note": "price not confirmed · shown at axs checkout",
     "note": null,
-    "ra_attending": 108,
+    "ra_attending": 120,
     "organizer": "Goldenvoice"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -4350,6 +4503,11 @@
     },
     {
      "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-at-the-valencia-room-sf-tickets-2007935298530",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/el-ultimo-perreo-nye-2027-reggaeton-dembow-tickets-2006890922774",
      "origin": "eventbrite"
     },
@@ -4365,12 +4523,12 @@
     },
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
      "origin": "eventbrite"
     },
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-latin-hits-tickets-948425394887",
+     "url": "https://www.eventbrite.com/e/safaera-thursdays-perreo-reggaeton-hiphop-tickets-769056738407",
      "origin": "eventbrite"
     }
    ],
@@ -4434,8 +4592,8 @@
     "age": "21+"
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00",
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -4443,15 +4601,16 @@
     "manual:ec8108556a6d",
     "19hz:the-valencia-room-steal-the-show-baytvn-is-that-jerel-countdown-new-year-s-eve",
     "eventbrite:2006477849260",
+    "eventbrite:2007935298530",
     "eventbrite:2006890922774",
     "manual:cec104afdf47",
     "manual:97c769855125",
     "19hz:the-valencia-room-el-ultimo-perreo",
-    "eventbrite:769056738407",
-    "eventbrite:948425394887"
+    "eventbrite:948425394887",
+    "eventbrite:769056738407"
    ],
    "title_original": "COUNTDOWN New Year’s Eve 2027",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4524,16 +4683,16 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004088997139",
     "manual:b0e14c4994aa",
     "19hz:the-hibernia-dante-s-gala-big-sean-leon-thomas-rochelle-jordan-durand-bernarr-jo"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4581,7 +4740,7 @@
     "electronic",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199652182%2F3002507637288%2F1%2Foriginal.20261212-001046?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=62f647746a857369df1219a346cc6bac",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199652182%2F3002507637288%2F1%2Foriginal.20261212-001046?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=945768a55f670e81b1bb88ad0519e541",
    "tags": [
     "Dance",
     "Performing & Visual Arts",
@@ -4603,9 +4762,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006093247907",
@@ -4613,7 +4772,7 @@
     "19hz:gold-bar-distillery-dayfall-nocturna-natasha-diggs-miguel-migs-mr-v-jasmine-infi"
    ],
    "title_original": "Dayfall: NOCTURNA",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4730,7 +4889,7 @@
     "end_unknown": true
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -4795,7 +4954,7 @@
     "new wave",
     "reggaeton"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199801138%2F127906446275%2F1%2Foriginal.20261215-011021?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.517&fp-y=0.991&s=0973cc6e4384cec5be818f619618271f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199801138%2F127906446275%2F1%2Foriginal.20261215-011021?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.517&fp-y=0.991&s=b6c7815b63cb05a3205ee589d1bc9f88",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -4821,9 +4980,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005831286373",
@@ -4831,7 +4990,7 @@
     "19hz:make-out-room-disco-plastique-dj-2shy-shy-dj-melt-w-u"
    ],
    "title_original": "DISCO Plastique! ~ NEW YEAR'S EVE 2027 ~ DJ 2shy-shy + DJ melt w/U",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -4869,7 +5028,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881644%2F171723859036%2F1%2Foriginal.20261216-034224?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3f1b0d38b075e7563ad9d6d9d58e69af",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199881644%2F171723859036%2F1%2Foriginal.20261216-034224?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2edce884dc4f1d2646c8ecb71a4692ba",
    "tags": [
     "Top 40",
     "Music",
@@ -4888,10 +5047,10 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "Fade to Black: New Year’s Eve 2027 at W San Francisco",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5017,7 +5176,7 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004941294383",
@@ -5117,9 +5276,9 @@
     "is_free": false,
     "display": "$20"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198604002%2F2520547960411%2F1%2Foriginal.20261124-123624?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f68eaff405ae5a53b077788b28bbc32b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198604002%2F2520547960411%2F1%2Foriginal.20261124-123624?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=dc56b8b3f5268641da8e43c5ee207c86",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5138,10 +5297,10 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "LION'S DEN 6TH ANNUAL NEW YEARS BASH 2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5179,7 +5338,7 @@
    },
    "status": "sold_out",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199989721%2F1598640181423%2F1%2Foriginal.20261217-184035?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=b6ac72a40a0922b3d4ae20d5ddcd3fc9",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199989721%2F1598640181423%2F1%2Foriginal.20261217-184035?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=404cbcd49c3b2bd72892a85c3bd11938",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5203,9 +5362,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5253,7 +5412,7 @@
     "dance",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199802152%2F83860562333%2F1%2Foriginal.20261215-013542?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.11&s=d9f2e33c599f6432140cf64553a794ca",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199802152%2F83860562333%2F1%2Foriginal.20261215-013542?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.11&s=6047708fff18ac080854e07818ca3db5",
    "tags": [
     "Pop",
     "Music",
@@ -5279,14 +5438,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006222483454",
     "manual:b62a0104ab23"
    ],
    "title_original": "NYE Double Venue Countdown - New Year's Eve 2027 - 12/31/2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5350,10 +5509,75 @@
     "note": "self-guided pass · no check-in venue assigned yet"
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NYE San Francisco Experience Crawl | December 31, 2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007250467181",
+   "title": "NYE at Rickhouse with DJ Cshay | Hip-Hop, R&B & Mash-Ups",
+   "url": "https://www.eventbrite.com/e/nye-at-rickhouse-with-dj-cshay-hip-hop-rb-mash-ups-tickets-2007250467181",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-at-rickhouse-with-dj-cshay-hip-hop-rb-mash-ups-tickets-2007250467181",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Rickhouse",
+    "address": "246 Kearny Street, San Francisco, CA 94108",
+    "city": "San Francisco",
+    "lat": 37.79053469999999,
+    "lng": -122.4038551,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 17.85,
+    "max": 23.18,
+    "text": "$17.85–$23.18",
+    "is_free": false,
+    "display": "$18–$23"
+   },
+   "status": "sold_out",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200053589%2F1598640181423%2F1%2Foriginal.20261218-193028?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=60884a71f5c3cb5313436882df31161f",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "dj",
+    "hiphop",
+    "whiskey",
+    "bayarea",
+    "sanfrancisco",
+    "randb",
+    "newyearseve",
+    "newyearseveparty",
+    "newyearseve2027",
+    "nye_rickhouse"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Rickhouse with DJ CSHAY, hip-hop, R&B and a sparkling toast at midnight. Tickets from $15.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "title_original": "NYE at Rickhouse with DJ CSHAY | Hip-Hop, R&B & Mash-Ups",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5395,12 +5619,12 @@
     "is_free": false,
     "display": "$71–$135"
    },
-   "status": "sold_out",
+   "status": "available",
    "genres": [
     "DJ",
     "open bar"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199889049%2F326117098029%2F1%2Foriginal.20261216-080741?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e21e36d079a5476131d533cbad2326f0",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199889049%2F326117098029%2F1%2Foriginal.20261216-080741?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=a43e3ea57c9509a826161235662c4ecb",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -5420,13 +5644,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006890705123",
     "manual:79ad428ccc22"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5482,7 +5706,7 @@
     "disco",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198494065%2F2991694243706%2F1%2Foriginal.20261122-203026?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.527&fp-y=0.07&s=fce7bd3987595d4d3833ad5df17cd9af",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198494065%2F2991694243706%2F1%2Foriginal.20261122-203026?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.527&fp-y=0.07&s=8c8c834c987268fbef57e9e5119ed329",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -5501,16 +5725,16 @@
     "door": true,
     "door_quote": "$25 at door",
     "midnight": true,
-    "ra_attending": 9,
+    "ra_attending": 18,
     "via": "venue site",
     "notes": "Motel Club presents Let's Go Disco; countdown, party favors. 21+. All Eventbrite tiers are sold out. The promoter's RA listing says: general tix will be available at the door all night. Eventbrite: https://www.eventbrite.com/e/2005226150395",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005226150395",
@@ -5571,7 +5795,7 @@
    "genres": [
     "DJ"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200327660%2F2492954710331%2F1%2Foriginal.20261223-201233?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=533326ae18040ee5e5a00f6f6440fec8",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200327660%2F2492954710331%2F1%2Foriginal.20261223-201233?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c23e4ff65297c47661c5f242155b06fa",
    "tags": [
     "Top 40",
     "Music",
@@ -5598,7 +5822,7 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1990021896061",
@@ -5606,7 +5830,71 @@
     "manual:7c6d7041305f"
    ],
    "title_original": "NEW YEAR'S EVE 2027 | ZOË SF",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2008007357059",
+   "title": "New Year's Eve 2027: Hip Hop + Reggaeton at Providence SF",
+   "url": "https://www.eventbrite.com/e/new-years-eve-2027-hip-hop-reggaeton-at-providence-sf-tickets-2008007357059",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-hip-hop-reggaeton-at-providence-sf-tickets-2008007357059",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Providence Night Club",
+    "address": "1351 Polk Street, San Francisco, CA 94109",
+    "city": "San Francisco",
+    "lat": 37.7894615,
+    "lng": -122.4206031,
+    "type": "club",
+    "geo": "source"
+   },
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 0.0,
+    "max": 73.79,
+    "text": "$0–$73.79",
+    "is_free": false,
+    "display": "Free–$74"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200457709%2F25592225275%2F1%2Foriginal.20261228-032854?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.273&fp-y=0.478&s=10ee6b2551376eaa15e65332210f807e",
+   "tags": [
+    "Hip Hop / Rap",
+    "Music",
+    "Party or Social Gathering",
+    "party",
+    "hiphop",
+    "reggaeton",
+    "rnb",
+    "nightclub",
+    "providence",
+    "sanfrancisco",
+    "nye",
+    "throwback",
+    "newyearseve"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Providence SF. Hip Hop, Reggaeton, Throwbacks + R&B. Discounted tickets before 9PM. Doors 8PM. 21+.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5720,6 +6008,57 @@
    },
    "last_checked": "2026-12-17",
    "refresh": "manual"
+  },
+  {
+   "id": "19hz:paname-new-year-s-eve-robot-show-dj-federico-bucchi-dj-reggie",
+   "title": "New Year's Eve Robot Show: DJ Federico Bucchi, DJ Reggie",
+   "url": "https://luma.com/f9gnh8jw",
+   "links": [
+    {
+     "source": "19hz",
+     "url": "https://luma.com/f9gnh8jw",
+     "origin": "19hz"
+    }
+   ],
+   "sources": [
+    "19hz"
+   ],
+   "status_source": "19hz",
+   "venue": {
+    "name": "Paname",
+    "address": "523 Broadway, San Francisco, CA 94133",
+    "city": "San Francisco",
+    "lat": 37.7978359,
+    "lng": -122.4059645,
+    "type": "other",
+    "geo": "borrowed"
+   },
+   "start": "2026-12-31T20:00",
+   "end": null,
+   "price": {
+    "min": 58.0,
+    "max": 58.0,
+    "text": "$58",
+    "is_free": false,
+    "display": "$58"
+   },
+   "status": "unknown",
+   "genres": [
+    "house"
+   ],
+   "image": null,
+   "tags": [],
+   "extra": {
+    "door": false,
+    "age": "21+",
+    "organizer": "",
+    "end_unknown": true
+   },
+   "checked": {
+    "19hz": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "manual:878a05fa1452",
@@ -5852,13 +6191,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005934511121",
     "manual:e4859b84b13f"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -5920,6 +6259,70 @@
    "refresh": "manual"
   },
   {
+   "id": "eventbrite:2008255597553",
+   "title": "New Years Eve - Toad Hall Bar - Castro",
+   "url": "https://www.eventbrite.com/e/new-years-eve-toad-hall-bar-castro-tickets-2008255597553",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-toad-hall-bar-castro-tickets-2008255597553",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Toad Hall",
+    "address": "4146 18th Street, San Francisco, CA 94114",
+    "city": "San Francisco",
+    "lat": 37.7609974,
+    "lng": -122.4359033,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T20:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 15.0,
+    "max": 15.0,
+    "text": "$15",
+    "is_free": false,
+    "display": "$15"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200615304%2F220239153372%2F1%2Foriginal.20261231-005739?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.483&fp-y=0.08&s=17bfa71eb07ffce44cda21401d902ac5",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "castro",
+    "san_francisco",
+    "san_francisco_nye",
+    "toadhall",
+    "nye2027",
+    "newyearseve_castro",
+    "castro_nye_event",
+    "nye_toadhall_bar",
+    "countdown_castro",
+    "toadhallparty"
+   ],
+   "extra": {
+    "summary": "Celebrate the New Year at Toad Hall Bar in the Castro. Enjoy the drinks, the music, and the heated patio! Pay $15 now and skip the line!",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
    "id": "eventbrite:2006101103403",
    "title": "New Years Eve Juanita More! Hera Wynn Melanie Sparks Bryan Noe After Hours!",
    "url": "https://www.eventbrite.com/e/new-years-eve-juanita-more-hera-wynn-melanie-sparks-bryan-noe-after-hours-tickets-2006101103403",
@@ -5966,7 +6369,7 @@
     "house",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379195%2F176579663386%2F1%2Foriginal.20261208-012834?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.16&s=e56f0995c1657bbcaf0826c663b31408",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199379195%2F176579663386%2F1%2Foriginal.20261208-012834?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.481&fp-y=0.16&s=736753c8de6f74f9e02661cee0fac37e",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -5993,13 +6396,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006101103403",
     "manual:960b1c3e93d8"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6072,13 +6475,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1999615794670",
     "manual:5e968ba4c630"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6140,9 +6543,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6188,7 +6591,7 @@
    "genres": [
     "R&B"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441489%2F171723859036%2F1%2Foriginal.20261121-100325?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=76500ca99394a2bcb2d3b57254499e6b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198441489%2F171723859036%2F1%2Foriginal.20261121-100325?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=8e83834235f8586bbb2f403ede9ce18e",
    "tags": [
     "R&B",
     "Music",
@@ -6209,14 +6612,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005183989290",
     "manual:79c3ff09527c"
    ],
    "title_original": "RNB Social Club: A Very RNB New Year’s Eve",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6262,7 +6665,7 @@
    "genres": [
     "DJ"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199577100%2F3001078740540%2F1%2Foriginal.20261210-202708?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=eac99a9832c906523c54e8980f6ca0e5",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199577100%2F3001078740540%2F1%2Foriginal.20261210-202708?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=774d47eea0a50807b0626713f690c630",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6284,14 +6687,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006443939836",
     "manual:248dec423ea3"
    ],
    "title_original": "Ring in 2027 at Golden Rule",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6407,7 +6810,7 @@
     "disco",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165805%2F285611811989%2F1%2Foriginal.20261203-222351?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.108&fp-y=0.515&s=32be183a6d85b7930d0e1f4b4c1af398",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199165805%2F285611811989%2F1%2Foriginal.20261203-222351?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.108&fp-y=0.515&s=1d03fa056f585b81b69c68cea2a2d5fc",
    "tags": [
     "Mental health",
     "Health & Wellness",
@@ -6434,20 +6837,25 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005566371004",
     "manual:20eaf4a8bbaf"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
-   "id": "manual:7470ce2bcf66",
-   "title": "The Haus Ball (A Black & White New Year's Eve)",
-   "url": "https://posh.vip/e/the-haus-ball",
+   "id": "eventbrite:2007935294518",
+   "title": "The Haus Ball New Years Eve",
+   "url": "https://www.eventbrite.com/e/the-haus-ball-new-years-eve-tickets-2007935294518",
    "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/the-haus-ball-new-years-eve-tickets-2007935294518",
+     "origin": "eventbrite"
+    },
     {
      "source": "posh",
      "url": "https://posh.vip/e/the-haus-ball",
@@ -6455,55 +6863,66 @@
     }
    ],
    "sources": [
+    "eventbrite",
     "manual"
    ],
-   "status_source": "manual",
+   "status_source": "eventbrite",
    "venue": {
-    "name": "Amador Club / The Bank at Amador",
-    "address": "550 Montgomery St 10th Floor, San Francisco, CA 94111",
+    "name": "The Bank of Amador & Amador Club",
+    "address": "550 Montgomery Street, San Francisco, CA 94111",
     "city": "San Francisco",
-    "lat": 37.7945463,
-    "lng": -122.4029353,
+    "lat": 37.7946164,
+    "lng": -122.4029527,
     "type": "club",
     "geo": "source"
    },
    "start": "2026-12-31T20:00",
    "end": "2027-01-01T02:00",
    "price": {
-    "min": 198.99,
-    "max": 198.99,
-    "text": "From $198.99",
+    "min": 268.61,
+    "max": 2776.23,
+    "text": "$268.61–$2776.23",
     "is_free": false,
-    "display": "$199"
+    "display": "$269–$2,776"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "ball",
     "disco",
     "dj",
     "gala"
    ],
-   "image": null,
-   "tags": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200422660%2F107332880411%2F1%2Foriginal.20261227-014248?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=88cf4dc57bffe218485ab271023a2300",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "newyearsparty",
+    "nyecelebration",
+    "ballnightevent",
+    "hausballnye",
+    "hausball2024"
+   ],
    "extra": {
-    "via": "posh",
-    "notes": "21+. White-tie/black & white dress code; three floors; ticket includes unlimited Champagne, late-night bites, Glambot.",
-    "midnight": false,
+    "summary": "The Haus Ball: A glamorous black & white NYE at Amador. Three floors, unlimited Champagne, caviar, live DJs and San Francisco’s stylish crow",
+    "organizer": null,
     "door": false,
     "door_quote": null,
-    "age": null,
-    "price_note": null,
-    "note": null
+    "midnight": false,
+    "via": "posh",
+    "notes": "21+. White-tie/black & white dress code; three floors; ticket includes unlimited Champagne, late-night bites, Glambot."
    },
    "checked": {
-    "manual": "2026-12-17"
+    "manual": "2026-12-17",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
+    "eventbrite:2007935294518",
     "manual:7470ce2bcf66",
     "manual:7470ce2bcf66"
    ],
-   "last_checked": "2026-12-17",
-   "refresh": "manual"
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "manual:21640af0d763",
@@ -6663,7 +7082,7 @@
     "DJ",
     "open bar"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F904921773%2F66814450%2F1%2Foriginal.20241122-222715?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=94623ffbbdcba2c1e04cafd2e3db2ba6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F904921773%2F66814450%2F1%2Foriginal.20241122-222715?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=139e7d8417e6934c6753205d3461b955",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -6690,13 +7109,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005423789539",
     "manual:961efe403363"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6748,13 +7167,13 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 2,
+    "ra_attending": 5,
     "midnight": true,
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2600972",
@@ -6828,14 +7247,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003320597836",
     "manual:ef7b6c940f93"
    ],
    "title_original": "Midnight at the Mark: 100 Years Above San Francisco | NYE 2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6956,14 +7375,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004148652570",
     "manual:19ca25a93683"
    ],
    "title_original": "2027 NYE in Cityscape | COUNTDOWN W/ 360° SKY BAR VIEWS ft. Moët & Chandon",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -6999,18 +7418,18 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T01:00",
    "price": {
-    "min": 275.1,
+    "min": 252.89,
     "max": 357.27,
-    "text": "$275.1–$357.27",
+    "text": "$252.89–$357.27",
     "is_free": false,
-    "display": "$275–$357"
+    "display": "$253–$357"
    },
    "status": "available",
    "genres": [
     "dance",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180020233%2F412671342061%2F1%2Foriginal.20260317-064714?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1496fb470f8f761b45b4100ec7ce9294",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1180020233%2F412671342061%2F1%2Foriginal.20260317-064714?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=09818853ae194c1954189ec7a3437d88",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7037,29 +7456,29 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1985351659257",
     "eventbrite:2004723986409",
     "manual:552ccc36be23"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
-   "id": "eventbrite:1985354057430",
-   "title": "2027 San Francisco VIP Fireworks New Year's Eve | Gatsby's Party Cruise",
-   "url": "https://www.eventbrite.com/e/2027-san-francisco-vip-fireworks-new-years-eve-gatsbys-party-cruise-tickets-1985354057430",
+   "id": "eventbrite:2001697236318",
+   "title": "2027 San Francisco Fireworks New Year's Eve | Gatsby's Party Cruise",
+   "url": "https://www.eventbrite.com/e/2027-san-francisco-fireworks-new-years-eve-gatsbys-party-cruise-tickets-2001697236318",
    "links": [
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2027-san-francisco-vip-fireworks-new-years-eve-gatsbys-party-cruise-tickets-1985354057430",
+     "url": "https://www.eventbrite.com/e/2027-san-francisco-fireworks-new-years-eve-gatsbys-party-cruise-tickets-2001697236318",
      "origin": "eventbrite"
     },
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2027-san-francisco-fireworks-new-years-eve-gatsbys-party-cruise-tickets-2001697236318",
+     "url": "https://www.eventbrite.com/e/2027-san-francisco-vip-fireworks-new-years-eve-gatsbys-party-cruise-tickets-1985354057430",
      "origin": "eventbrite"
     }
    ],
@@ -7080,11 +7499,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T01:00",
    "price": {
-    "min": 207.07,
-    "max": 649.87,
-    "text": "$207.07–$649.87",
+    "min": 235.12,
+    "max": 301.75,
+    "text": "$235.12–$301.75",
     "is_free": false,
-    "display": "$207–$650"
+    "display": "$235–$302"
    },
    "status": "available",
    "genres": [
@@ -7092,7 +7511,7 @@
     "dance",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198582403%2F401761721573%2F1%2Foriginal.20261124-024818?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.864&fp-y=0.154&s=8c4a14f2f8db4287c41190f59b50e58b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199501347%2F401761721573%2F1%2Foriginal.20261209-191140?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.862&fp-y=0.38&s=4dfc879261c9956ac74d5584332ececa",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7109,7 +7528,7 @@
     "december_31"
    ],
    "extra": {
-    "summary": "SF NYE 2027 Gatsby's Cruise, all aboard Pier Pressure SF's Largest Yacht, 2 Levels of Music/Dance Floors, Premium Bar, Apps, and VIP Dinner.",
+    "summary": "Find Lower Prices & VIP Options to this Event on the eventbrite link below: https://sf-gatsby-nye-2027.eventbrite.com",
     "organizer": null,
     "door": false,
     "door_quote": null,
@@ -7119,14 +7538,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
-    "eventbrite:1985354057430",
     "eventbrite:2001697236318",
+    "eventbrite:1985354057430",
     "manual:0affc2bf6c4c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7164,7 +7583,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198587939%2F119584624457%2F1%2Foriginal.20261124-052845?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.182&s=3b144ab57fd34f67ebfcf81dd15c91a3",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198587939%2F119584624457%2F1%2Foriginal.20261124-052845?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.53&fp-y=0.182&s=690e502baf7634f23d1ebe8905bdd970",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7188,9 +7607,9 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7301,7 +7720,7 @@
     "house",
     "middle eastern"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693760%2F155763085261%2F1%2Foriginal.20261213-014136?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.083&fp-y=0.509&s=efe0d49d08865fde7aaa31e52b7101f2",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199693760%2F155763085261%2F1%2Foriginal.20261213-014136?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.083&fp-y=0.509&s=9ae8d061ecde1c530fe131754c26927b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7328,9 +7747,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006599153083",
@@ -7339,7 +7758,7 @@
     "19hz:madarae-darna-w-rony-muze"
    ],
    "title_original": "AFRO HOUSE NEW YEARS EVE 2027 - DARNA w/ RONY [MoBLACK] & MUZE at MADARAE",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7381,11 +7800,11 @@
     "is_free": true,
     "display": "Free"
    },
-   "status": "free_rsvp",
+   "status": "sold_out",
    "genres": [
     "DJ"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199884155%2F49110586414%2F1%2Foriginal.20261216-045334?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7518424068dac7f0495da937b411758d",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199884155%2F49110586414%2F1%2Foriginal.20261216-045334?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1c8a6046e71bf6e1b4c70901ce85dd3b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -7410,13 +7829,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006910238548",
     "manual:c50c3797f46c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7473,20 +7892,20 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 29,
+    "ra_attending": 33,
     "midnight": false,
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2603631",
     "19hz:bar-part-time-amor-digital"
    ],
    "title_original": "B.P.T. N.Y.E. 2027 w/ Amor Digital",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7542,108 +7961,26 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "BEFORE THE CLOCK STRIKES: New Year's Eve at Meski SF with DJ SM",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
-   "id": "eventbrite:1998337077994",
-   "title": "Black Tie New Years Eve 2027 at the Historic Hotel w/ Massive Balloon Drop",
-   "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
+   "id": "eventbrite:2005063482852",
+   "title": "Boof x Dreamhouse: New Year's Eve ft. Lushious Massacr",
+   "url": "https://www.eventbrite.com/e/boof-x-dreamhouse-new-years-eve-ft-lushious-massacr-tickets-2005063482852",
    "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
-     "origin": "eventbrite"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "The Clift Royal Sonesta Hotel",
-    "address": "495 Geary Street, San Francisco, CA 94102",
-    "city": "San Francisco",
-    "lat": 37.7867167,
-    "lng": -122.4111737,
-    "type": "hotel",
-    "geo": "source"
-   },
-   "start": "2026-12-31T21:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 33.85,
-    "max": 321.96,
-    "text": "$33.85–$321.96",
-    "is_free": false,
-    "display": "$34–$322"
-   },
-   "status": "available",
-   "genres": [
-    "house",
-    "top 40"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200015055%2F321786891287%2F1%2Foriginal.20261218-032640?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=7785566cc5be02f64f1cdfb5820452e7",
-   "tags": [
-    "Halloween/Haunt",
-    "Seasonal & Holiday",
-    "Concert or Performance",
-    "free",
-    "party",
-    "dj",
-    "nightlife",
-    "bayarea",
-    "sanfrancisco",
-    "october",
-    "september",
-    "fleetweek",
-    "nye2027"
-   ],
-   "extra": {
-    "summary": "Black Tie New Years Eve 2027 at  Historic Clift Hotel with Massive Balloon Drop",
-    "organizer": null,
-    "door": false,
-    "door_quote": null,
-    "midnight": false,
-    "via": "eventbrite",
-    "notes": "Black tie; DJs, red carpet, champagne toast, balloon drop, VIP tables. 21+."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:1998337077994",
-    "eventbrite:2003103660972",
-    "manual:f2631de694c6"
-   ],
-   "title_original": "BLACK TIE NEW YEARS EVE 2027 AT THE HISTORIC HOTEL W/ MASSIVE BALLOON DROP",
-   "last_checked": "2026-12-31T01:07:52+00:00",
-   "refresh": "auto"
-  },
-  {
-   "id": "ra:2577948",
-   "title": "Boof x Dreamhouse: NYE ft. Lushious Massacr",
-   "url": "https://ra.co/events/2577948",
-   "links": [
-    {
-     "source": "ra",
-     "url": "https://ra.co/events/2577948",
-     "origin": "ra"
-    },
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/boof-x-dreamhouse-new-years-eve-ft-lushious-massacr-tickets-2005063482852",
      "origin": "eventbrite"
+    },
+    {
+     "source": "ra",
+     "url": "https://ra.co/events/2577948",
+     "origin": "ra"
     },
     {
      "source": "tixr",
@@ -7662,10 +7999,10 @@
     "manual",
     "ra"
    ],
-   "status_source": "ra",
+   "status_source": "eventbrite",
    "venue": {
     "name": "Public Works",
-    "address": "161 Erie Street, San Francisco, CA 94103, United States",
+    "address": "161 Erie Street, San Francisco, CA 94103",
     "city": "San Francisco",
     "lat": 37.769018504563,
     "lng": -122.419579917855,
@@ -7675,11 +8012,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T03:00",
    "price": {
-    "min": 89.89,
-    "max": 99.99,
-    "text": "$59-90",
+    "min": 50.45,
+    "max": 79.91,
+    "text": "$50.45–$79.91",
     "is_free": false,
-    "display": "$90–$100"
+    "display": "$50–$80"
    },
    "status": "available",
    "genres": [
@@ -7696,32 +8033,42 @@
     "trance"
    ],
    "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198292059%2F674591041103%2F1%2Foriginal.20261119-020024?w=356&auto=format%2Ccompress&q=75&sharp=10&s=753823288e856975570a697c28fa2e0f",
-   "tags": [],
+   "tags": [
+    "Music",
+    "Concert or Performance",
+    "lgbtq",
+    "queer",
+    "nightlife",
+    "club",
+    "techno",
+    "pop",
+    "nye"
+   ],
    "extra": {
+    "summary": "Auld lang slay! BOOF x Dreamhouse present NYE with Lushious Massacr and more @ Public Works.",
+    "organizer": "Boof, Dreamhosue",
     "door": false,
     "door_quote": null,
-    "ra_attending": 129,
-    "summary": "Auld lang slay! BOOF x Dreamhouse present NYE with Lushious Massacr and more @ Public Works.",
     "midnight": true,
+    "ra_attending": 144,
     "via": "tixr",
     "notes": "21+. Features Lushious Massacr, Naomi Smalls, Fashion. BOOF queer party x Dreamhouse.",
-    "age": "21+",
-    "organizer": "Boof, Dreamhosue"
+    "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
-    "ra:2577948",
     "eventbrite:2005063482852",
+    "ra:2577948",
     "manual:de5597d4d80a",
     "19hz:public-works-boof-lushious-massacr-naomi-smalls-fashion-b2b-dangerous-rose-cali-"
    ],
-   "title_original": "BOOF x Dreamhouse: NYE ft. Lushious Massacr",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "title_original": "BOOF x Dreamhouse: New Year's Eve ft. Lushious Massacr",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7783,7 +8130,7 @@
     "note": null
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -7855,13 +8202,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005983750397",
     "manual:ea20a4a8d2ce"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -7922,12 +8269,12 @@
   },
   {
    "id": "eventbrite:2003637686256",
-   "title": "Daft Disko: New Years Eve [San Francisco]",
-   "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-tickets-2003637686256",
+   "title": "Daft Disko: New Years Eve [San Francisco] - Sold Out",
+   "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-sold-out-tickets-2003637686256",
    "links": [
     {
      "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-tickets-2003637686256",
+     "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-sold-out-tickets-2003637686256",
      "origin": "eventbrite"
     },
     {
@@ -7938,6 +8285,11 @@
     {
      "source": "dice",
      "url": "https://dice.fm/event/x9vkee-daft-disko-new-years-eve-san-francisco-31st-dec-bella-san-francisco-tickets",
+     "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/daft-disko-new-years-eve-san-francisco-tickets-2003637686256",
      "origin": "manual"
     }
    ],
@@ -7960,13 +8312,13 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T02:00",
    "price": {
-    "min": 50.33,
-    "max": 1418.38,
-    "text": "$50.33–$1418.38",
+    "min": 56.25,
+    "max": 965.62,
+    "text": "$56.25–$965.62",
     "is_free": false,
-    "display": "$50–$1,418"
+    "display": "$56–$966"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "Disco",
     "House",
@@ -7998,16 +8350,16 @@
     "door": false,
     "door_quote": null,
     "midnight": true,
-    "ra_attending": 22,
+    "ra_attending": 23,
     "via": "dice",
     "notes": "21+. Daft Punk / French touch themed party. Presented by ORLOVE. 300 capacity.",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003637686256",
@@ -8016,8 +8368,8 @@
     "manual:8007856f0a8a",
     "19hz:bella-daft-disko-new-years-eve"
    ],
-   "title_original": "Daft Disko: NEW YEARS EVE [San Francisco]",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "title_original": "Daft Disko: NEW YEARS EVE [San Francisco] - SOLD OUT",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8028,6 +8380,11 @@
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/dancing-queen-abba-disco-tickets-available-at-the-door-as-space-allows-tickets-2000197643997",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/dancing-queen-abba-glitter-disco-nye-extravaganza-tickets-2008262037816",
      "origin": "eventbrite"
     },
     {
@@ -8073,7 +8430,7 @@
     "disco",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193685685%2F320113360001%2F1%2Foriginal.20260916-192050?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=82f3a459442c3880a7f9b1c23145dd5e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193685685%2F320113360001%2F1%2Foriginal.20260916-192050?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=924128fc41e0065e4b0c60f7e3654ce7",
    "tags": [
     "Music",
     "Concert or Performance",
@@ -8092,25 +8449,90 @@
     "door": true,
     "door_quote": "TICKETS AVAILABLE AT THE DOOR AS SPACE ALLOWS STARTING 9 PM THIS THURSDAY",
     "midnight": false,
-    "ra_attending": 28,
+    "ra_attending": 30,
     "via": "venue site / eventbrite",
     "notes": "Listed on thegreatnorthernsf.com. Separate New Day + Breakfast of Champions block party starts 4am Jan 1 (not included).",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2000197643997",
+    "eventbrite:2008262037816",
     "ra:2532348",
     "manual:adacb67d3cd2",
     "19hz:the-great-northern-dancing-queen-abba-glitter-disco-nye-extravaganza"
    ],
    "title_original": "Dancing Queen ABBA Disco (Tickets available at the door as space allows)",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007891279869",
+   "title": "Diamonds After Dark NYE 2027",
+   "url": "https://www.eventbrite.com/e/diamonds-after-dark-nye-2027-tickets-2007891279869",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/diamonds-after-dark-nye-2027-tickets-2007891279869",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "4067 18th St",
+    "address": "4067 18th Street, San Francisco, CA 94114",
+    "city": "San Francisco",
+    "lat": 37.76073,
+    "lng": -122.43432,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 12.51,
+    "max": 12.51,
+    "text": "$12.51",
+    "is_free": false,
+    "display": "$13"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200370558%2F945659832603%2F1%2Foriginal.20261225-000147?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.79&fp-y=0.385&s=773e703d2005a468868823dc18ca6f6a",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "dj",
+    "drag",
+    "dancing",
+    "cocktails",
+    "champagne",
+    "holidays",
+    "nye",
+    "lgtbq",
+    "gogos",
+    "balloondrop"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Midnight Sun with Diamonds After Dark! Dazzling drag, go-go dancers, dancing, prizes, a balloon drop & champagne toast!",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8171,14 +8593,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004043369666",
     "manual:ea21b5e68038"
    ],
    "title_original": "EPIC New Years Eve 2026",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8251,16 +8673,16 @@
     "via": "eventbrite (via mainstagefm)"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005733948232",
     "manual:3cfda29e8a6e",
     "19hz:underground-ew-year-s-eve-s4m23-oso-feo"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8292,10 +8714,10 @@
    "end": "2027-01-01T01:30",
    "price": {
     "min": 160.45,
-    "max": 319.11,
-    "text": "$160.45–$319.11",
+    "max": 212.57,
+    "text": "$160.45–$212.57",
     "is_free": false,
-    "display": "$160–$319"
+    "display": "$160–$213"
    },
    "status": "available",
    "genres": [
@@ -8330,14 +8752,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1996652226558",
     "manual:97b0c539caa9"
    ],
    "title_original": "FAIRMONT HOTEL New Years Eve San Francisco 2027",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8399,9 +8821,9 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8587,14 +9009,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004044417801",
     "manual:e01cc7af3fd8"
    ],
    "title_original": "Midnight in the Conservatory: New Year’s Eve at 1 Hotel San Francisco",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8642,9 +9064,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8727,9 +9149,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1999888987798",
@@ -8737,7 +9159,84 @@
     "19hz:the-regency-ballroom-moany-new-years-eve-2027"
    ],
    "title_original": "MOANY NYE 27 @ The Regency Ballroom San Francisco | 24th Annual",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007749433603",
+   "title": "Monroe New Year's Eve 2027",
+   "url": "https://www.eventbrite.com/e/monroe-new-years-eve-2027-tickets-2007749433603",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/monroe-new-years-eve-2027-tickets-2007749433603",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "19hz",
+     "url": "https://www.instagram.com/monroesf/p/DhUNGy1xZxY/",
+     "origin": "19hz"
+    }
+   ],
+   "sources": [
+    "19hz",
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Monroe",
+    "address": "473 broadway, san francisco, CA 94133",
+    "city": "San Francisco",
+    "lat": 37.7978994,
+    "lng": -122.4049373,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 25.0,
+    "max": 75.0,
+    "text": "$25–$75",
+    "is_free": false,
+    "display": "$25–$75"
+   },
+   "status": "sold_out",
+   "genres": [
+    "R&B",
+    "club",
+    "hip-hop",
+    "house"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200337068%2F194256260433%2F1%2Foriginal.20261223-235035?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.492&fp-y=0.526&s=1e65e6b14004d659b04728553c9c2caa",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "newyearseve27",
+    "nyecelebration27",
+    "monroe_nye2027",
+    "monroeparty2027",
+    "countdownmonroe",
+    "sfnye2027",
+    "sanfrancisconye2027"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Monroe with some midnight magic.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2007749433603",
+    "19hz:monroe-monroe-new-year-s-eve-2027-ethan-dreams"
+   ],
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8809,16 +9308,16 @@
     "door": false,
     "door_quote": null,
     "midnight": false,
-    "ra_attending": 613,
+    "ra_attending": 690,
     "via": "eventbrite",
     "notes": "Monarch SoMa.",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004963638214",
@@ -8826,7 +9325,7 @@
     "manual:9286c20cf104",
     "19hz:monarch-mostly-cloudy-new-year-s-eve-w-madam-x-x3butterfly-flotussin-julia-rose-"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8871,7 +9370,7 @@
     "hip-hop",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200232858%2F1298837400173%2F1%2Foriginal.20261221-213633?h=200&w=400&auto=format%2Ccompress&q=75&sharp=10&s=d367e925d4c620203b76698667edcd2b",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200232858%2F1298837400173%2F1%2Foriginal.20261221-213633?h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&s=4b7b13629e3289690c3af6e04580f9ab",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -8895,15 +9394,15 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2007681063105",
     "19hz:mothership-mothership-neon-nye-mishahell-questy-maximillian"
    ],
    "title_original": "MOTHERSHIP NEON NYE DANCE PARTY 2027!",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -8941,10 +9440,10 @@
    "end": "2027-01-01T03:00",
    "price": {
     "min": 37.0,
-    "max": 121.4,
-    "text": "$37–$121.4",
+    "max": 2500.0,
+    "text": "$37–$2500",
     "is_free": false,
-    "display": "$37–$121"
+    "display": "$37–$2,500"
    },
    "status": "available",
    "genres": [
@@ -8955,7 +9454,7 @@
     "latin",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200458392%2F3002118097464%2F1%2Foriginal.20261228-035954?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c3ae78fae8c8cdc33040607b8b46f8e1",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200651084%2F3002118097464%2F1%2Foriginal.20261231-214323?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9dd17a0fe05f824ebe53224defde6c15",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -8981,16 +9480,16 @@
     "age": "18+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004471567417",
     "manual:eaf508df1665",
     "19hz:715-harrison-city-nights-club-x-ritmo-latino"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9032,11 +9531,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T03:00",
    "price": {
-    "min": 35.91,
-    "max": 57.25,
-    "text": "$35.91–$57.25",
+    "min": 57.25,
+    "max": 1070.97,
+    "text": "$57.25–$1070.97",
     "is_free": false,
-    "display": "$36–$57"
+    "display": "$57–$1,071"
    },
    "status": "available",
    "genres": [
@@ -9062,19 +9561,19 @@
     "nye2025"
    ],
    "extra": {
-    "summary": "Table Reservations: Call/Text 415-969-0196",
+    "summary": "Limited door tickets available first-come, first-served. Few VIP tables left—text 415.969.0196 with your name, email & guest count.",
     "organizer": null,
-    "door": false,
-    "door_quote": null,
+    "door": true,
+    "door_quote": "Limited door tickets available first-come",
     "midnight": false,
     "via": "eventbrite",
     "notes": "Union Square lounge/club; 1920s deco theme.",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005676284759",
@@ -9082,7 +9581,7 @@
     "19hz:hawthorn-deco-decadence-matt-meyer-k-razor-special-guests"
    ],
    "title_original": "NYE  2027 Deco & Decadence | Matt Meyer, K-Razor, Ancient.exe & More 9p-3a!",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9192,9 +9691,74 @@
     "end_unknown": true
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2007378487092",
+   "title": "NYE at Shotski's: Enterroomtwo (House & Techno, No Cover)",
+   "url": "https://www.eventbrite.com/e/nye-at-shotskis-enterroomtwo-house-techno-no-cover-tickets-2007378487092",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-at-shotskis-enterroomtwo-house-techno-no-cover-tickets-2007378487092",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Shotski’s",
+    "address": "239 Kearny Street, San Francisco, CA 94108",
+    "city": "San Francisco",
+    "lat": 37.7903584,
+    "lng": -122.4042176,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T01:30",
+   "price": {
+    "min": 0.0,
+    "max": 0.0,
+    "text": "Free",
+    "is_free": true,
+    "display": "Free"
+   },
+   "status": "free_rsvp",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200121571%2F1598640181423%2F1%2Foriginal.20261219-183330?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4399582522164e3ea2f4fac9ca2a78b9",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "free",
+    "bayarea",
+    "sanfrancisco",
+    "newyearseve",
+    "newyearseve2027",
+    "nye_at_shotskis",
+    "enterroomtwo_live",
+    "house_techno_nyc",
+    "nocover_party",
+    "shotskis_event"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Shotski's Alpine Lodge with house and techno from the ENTERROOMTWO collective. No cover, 9pm–1:30am.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "title_original": "NYE at Shotski's: ENTERROOMTWO (House & Techno, No Cover)",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9255,6 +9819,63 @@
    "title_original": "NYE at Starlite: Midnite at Starlite",
    "last_checked": "2026-12-17",
    "refresh": "manual"
+  },
+  {
+   "id": "eventbrite:2007689674863",
+   "title": "NYE w/ David Harness",
+   "url": "https://www.eventbrite.com/e/nye-w-david-harness-tickets-2007689674863",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/nye-w-david-harness-tickets-2007689674863",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Bella Trattoria",
+    "address": "3848 Geary Blvd, San Francisco, CA 94803",
+    "city": "San Francisco",
+    "lat": 37.7814258,
+    "lng": -122.4608333,
+    "type": "club",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 44.52,
+    "max": 44.52,
+    "text": "$44.52",
+    "is_free": false,
+    "display": "$45"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200242296%2F15062884239%2F1%2Foriginal.20261222-005732?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6051bb74a0abedc06ba095f1e0a923e5",
+   "tags": [
+    "Music",
+    "Party or Social Gathering",
+    "countdownparty",
+    "nye2024",
+    "newyearsevefun",
+    "dancewithdavid"
+   ],
+   "extra": {
+    "summary": "New Year’s Eve at Bella Trattoria with dj David Harness",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "eventbrite:2003364530239",
@@ -9332,16 +9953,16 @@
     "door": false,
     "door_quote": null,
     "midnight": false,
-    "ra_attending": 36,
+    "ra_attending": 44,
     "via": "eventbrite",
     "notes": "Rooftop NYE with Le Youth.",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003364530239",
@@ -9350,7 +9971,7 @@
     "19hz:hotel-via-le-youth-maj"
    ],
    "title_original": "NYE w/ LE YOUTH at Hotel VIA Rooftop",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9396,13 +10017,13 @@
    "extra": {
     "door": true,
     "door_quote": "$10 at the door",
-    "ra_attending": 3
+    "ra_attending": 5
    },
    "checked": {
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NYE: Rohdeo, PNG, OKF, Sarish",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9464,7 +10085,7 @@
     "tech house",
     "techno"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198363167%2F236983077089%2F1%2Foriginal.20261120-003238?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6eefbaf943d6d16dd5e819928c03279e",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198363167%2F236983077089%2F1%2Foriginal.20261120-003238?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=00401551c7a04de6d56b1d7bae220f27",
    "tags": [
     "EDM / Electronic",
     "Music",
@@ -9486,16 +10107,16 @@
     "door": false,
     "door_quote": null,
     "midnight": false,
-    "ra_attending": 37,
+    "ra_attending": 51,
     "via": "eventbrite",
     "notes": "Vau de Vire Society x Opel Productions; 23 environments, 7 dance floors. Lineup incl. DJ Q*Bert, Casmalia, Syd Gris, Church of Drum n Bass. 21+.",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004497075713",
@@ -9503,7 +10124,7 @@
     "manual:488e309c62bd",
     "19hz:the-san-francisco-mint-new-bohemia-casmalia-syd-gris-amprs-nd-cat-liu-luke-shedd"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9533,11 +10154,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T01:00",
    "price": {
-    "min": 28.95,
-    "max": 32.95,
-    "text": "$28.95–$32.95",
+    "min": 40.95,
+    "max": 44.95,
+    "text": "$40.95–$44.95",
     "is_free": false,
-    "display": "$29–$33"
+    "display": "$41–$45"
    },
    "status": "available",
    "genres": [],
@@ -9554,9 +10175,9 @@
     "note": "address is texted to ticket holders on the day"
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9631,14 +10252,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004100377177",
     "manual:3b6f1983915a"
    ],
    "title_original": "NEW YEAR’S EMO! Emo Night in the Castro on NYE!",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9707,14 +10328,95 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004902610679",
     "manual:97e99ec7a3e9"
    ],
    "title_original": "New Year's Eve at Chotto Matte San Francisco",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2006673427239",
+   "title": "New Year's Eve 2027",
+   "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-prive-san-francisco-nye-in-soma-tickets-2006673427239",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-prive-san-francisco-nye-in-soma-tickets-2006673427239",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/2006673427239",
+     "origin": "manual"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Prive San Francisco",
+    "address": "1535 Folsom Street, San Francisco, CA 94103",
+    "city": "San Francisco",
+    "lat": 37.7713726,
+    "lng": -122.4143364,
+    "type": "club",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 20.0,
+    "max": 20.0,
+    "text": "$20",
+    "is_free": false,
+    "display": "$20"
+   },
+   "status": "available",
+   "genres": [
+    "hip-hop",
+    "open format"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199724715%2F3023035261798%2F1%2Foriginal.20261213-221312?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=1dbd609bb067a7aa417be5b7d45165ae",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "hiphop",
+    "sanfrancisco",
+    "new_years_eve_parties",
+    "nye_2027",
+    "new_years_eve_2027",
+    "sf_nye_event",
+    "new_years_eve_sf",
+    "soma_nightclub",
+    "nye_san_francisco",
+    "bayarea_nye"
+   ],
+   "extra": {
+    "summary": "$20 online, $40 at the door. New Year's Eve in SoMa with DJ Amen, hip hop, top 40 and a midnight countdown. Doors 9 PM, 21+.",
+    "organizer": null,
+    "door": true,
+    "door_quote": "$40 at the door",
+    "midnight": true,
+    "via": "eventbrite",
+    "notes": "SoMa lounge/club."
+   },
+   "checked": {
+    "manual": "2026-12-17",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2006673427239",
+    "manual:dd907e5fe2ca"
+   ],
+   "title_original": "New Year's Eve 2027 at Privé San Francisco | NYE in SoMa",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9785,95 +10487,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004002567626",
     "manual:98307b0f3700"
    ],
    "title_original": "New Year's Eve 2027 at Cat Club",
-   "last_checked": "2026-12-31T01:07:52+00:00",
-   "refresh": "auto"
-  },
-  {
-   "id": "eventbrite:2006673427239",
-   "title": "New Year's Eve 2027",
-   "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-prive-san-francisco-nye-in-soma-tickets-2006673427239",
-   "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/new-years-eve-2027-at-prive-san-francisco-nye-in-soma-tickets-2006673427239",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2006673427239",
-     "origin": "manual"
-    }
-   ],
-   "sources": [
-    "eventbrite",
-    "manual"
-   ],
-   "status_source": "eventbrite",
-   "venue": {
-    "name": "Prive San Francisco",
-    "address": "1535 Folsom Street, San Francisco, CA 94103",
-    "city": "San Francisco",
-    "lat": 37.7713726,
-    "lng": -122.4143364,
-    "type": "club",
-    "geo": "source"
-   },
-   "start": "2026-12-31T21:00",
-   "end": "2027-01-01T02:00",
-   "price": {
-    "min": 20.0,
-    "max": 20.0,
-    "text": "$20",
-    "is_free": false,
-    "display": "$20"
-   },
-   "status": "available",
-   "genres": [
-    "hip-hop",
-    "open format"
-   ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199724715%2F3023035261798%2F1%2Foriginal.20261213-221312?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=485c13449b23ecca24786237afc3a207",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "hiphop",
-    "sanfrancisco",
-    "new_years_eve_parties",
-    "nye_2027",
-    "new_years_eve_2027",
-    "sf_nye_event",
-    "new_years_eve_sf",
-    "soma_nightclub",
-    "nye_san_francisco",
-    "bayarea_nye"
-   ],
-   "extra": {
-    "summary": "$20 online, $40 at the door. New Year's Eve in SoMa with DJ Amen, hip hop, top 40 and a midnight countdown. Doors 9 PM, 21+.",
-    "organizer": null,
-    "door": true,
-    "door_quote": "$40 at the door",
-    "midnight": true,
-    "via": "eventbrite",
-    "notes": "SoMa lounge/club."
-   },
-   "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
-   },
-   "merged_ids": [
-    "eventbrite:2006673427239",
-    "manual:dd907e5fe2ca"
-   ],
-   "title_original": "New Year's Eve 2027 at Privé San Francisco | NYE in SoMa",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -9905,10 +10526,10 @@
    "end": "2027-01-01T02:00",
    "price": {
     "min": 135.21,
-    "max": 3736.59,
-    "text": "$135.21–$3736.59",
+    "max": 4270.12,
+    "text": "$135.21–$4270.12",
     "is_free": false,
-    "display": "$135–$3,737"
+    "display": "$135–$4,270"
    },
    "status": "available",
    "genres": [
@@ -9941,43 +10562,43 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1994285288984",
     "manual:132e2d22b02f"
    ],
    "title_original": "NEW YEAR'S EVE 2027 - LIVE FIREWORKS ON THE EMBARCADERO - OPEN BAR",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
-   "id": "eventbrite:2006473447093",
+   "id": "manual:59b433219072",
    "title": "New Year's Eve 2027 Celebration at Club Raven",
-   "url": "https://www.eventbrite.com/e/new-years-eve-2027-celebration-at-club-raven-tickets-2006473447093",
+   "url": "https://www.eventbrite.com/e/2006473447093",
    "links": [
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/new-years-eve-2027-celebration-at-club-raven-tickets-2006473447093",
-     "origin": "eventbrite"
-    },
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/2006473447093",
      "origin": "manual"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-celebration-at-club-raven-tickets-2006473447093",
+     "origin": "eventbrite"
     }
    ],
    "sources": [
     "eventbrite",
     "manual"
    ],
-   "status_source": "eventbrite",
+   "status_source": "manual",
    "venue": {
-    "name": "Raven Bar",
-    "address": "1151 Folsom Street, San Francisco, CA 94103",
+    "name": "Raven Bar & Lounge",
+    "address": "1151 Folsom St, San Francisco, CA 94103",
     "city": "San Francisco",
-    "lat": 37.77574469999999,
-    "lng": -122.40882449999998,
+    "lat": 37.7759,
+    "lng": -122.4096,
     "type": "bar",
     "geo": "source"
    },
@@ -9985,49 +10606,39 @@
    "end": "2027-01-01T02:00",
    "price": {
     "min": 39.19,
-    "max": 39.19,
-    "text": "$39.19",
+    "max": 257.94,
+    "text": "$39.19–$257.94 (Eventbrite)",
     "is_free": false,
-    "display": "$39"
+    "display": "$39–$258"
    },
    "status": "available",
    "genres": [
     "DJ",
     "open format"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199597850%2F4116614993%2F1%2Foriginal.20261211-033225?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0c3b4d9cee46220742898478efb0a8df",
-   "tags": [
-    "New Years Eve",
-    "Seasonal & Holiday",
-    "Party or Social Gathering",
-    "throwbacks",
-    "sanfrancisco",
-    "nye",
-    "newyearseve",
-    "nyeparty",
-    "sanfranciscoevent",
-    "nye2023",
-    "clubraven"
-   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199597850%2F4116614993%2F1%2Foriginal.20261211-033225?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e3d56a9886c8dcfb8d77b22568e2688f",
+   "tags": [],
    "extra": {
-    "summary": "Celebrate New Year's Eve 2027 @ Club Raven w/ DJ Mark Spinning Throwback Music Videos. VIP Table Purchases Skip The Entry Line Upon Arrival!",
-    "organizer": null,
+    "via": "eventbrite",
+    "notes": "SoMa bar/lounge.",
+    "midnight": false,
     "door": false,
     "door_quote": null,
-    "midnight": false,
-    "via": "eventbrite",
-    "notes": "SoMa bar/lounge."
+    "age": null,
+    "price_note": null,
+    "note": null,
+    "summary": "Celebrate New Year's Eve 2027 @ Club Raven w/ DJ Mark Spinning Throwback Music Videos. VIP Table Purchases Skip The Entry Line Upon Arrival!"
    },
    "checked": {
-    "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00",
+    "manual": "2026-12-17"
    },
    "merged_ids": [
-    "eventbrite:2006473447093",
-    "manual:59b433219072"
+    "manual:59b433219072",
+    "eventbrite:2006473447093"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
-   "refresh": "auto"
+   "last_checked": "2026-12-17",
+   "refresh": "manual"
   },
   {
    "id": "manual:423d45ce6b60",
@@ -10086,6 +10697,66 @@
    },
    "last_checked": "2026-12-17",
    "refresh": "manual"
+  },
+  {
+   "id": "eventbrite:2006351411080",
+   "title": "New Year's Eve Dinner & Fireworks Show - with Perfect Views!",
+   "url": "https://www.eventbrite.com/e/new-years-eve-dinner-fireworks-show-with-perfect-views-tickets-2006351411080",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-dinner-fireworks-show-with-perfect-views-tickets-2006351411080",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Harborview Restaurant & Bar",
+    "address": "Harborview Restaurant & Bar, San Francisco, CA, USA, San Francisco, CA 94111",
+    "city": "San Francisco",
+    "lat": 37.7949371,
+    "lng": -122.3957061,
+    "type": "restaurant",
+    "geo": "source",
+    "name_original": "Harborview Restaurant & Bar, San Francisco, CA, USA"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T00:30",
+   "price": {
+    "min": 193.92,
+    "max": 193.92,
+    "text": "$193.92",
+    "is_free": false,
+    "display": "$194"
+   },
+   "status": "sold_out",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199514422%2F1388103187063%2F1%2Foriginal.20261209-223030?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.712&fp-y=0.739&s=54a2dbb6bea0dd25b0eb66aea6db6442",
+   "tags": [
+    "Other",
+    "Food & Drink",
+    "Party or Social Gathering",
+    "newyearsevedinner",
+    "nyecelebration",
+    "dinnerandfireworks",
+    "fireworksshow2024",
+    "perfectviews"
+   ],
+   "extra": {
+    "summary": "​Count down to 2027 at Harborview Restaurant & Bar. The night has a buffet, a DJ and dance floor, and fireworks over the waterfront!",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "manual:9834329373c1",
@@ -10187,7 +10858,7 @@
     "dj",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200243830%2F790616966833%2F1%2Foriginal.20261222-014502?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0485cd68524101d08bfa7aa8ec17dbf4",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200243830%2F790616966833%2F1%2Foriginal.20261222-014502?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=ee95291fa5ec2d64f8f93aa940e367b2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -10211,14 +10882,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006232861495",
     "manual:1c19b15324e0"
    ],
    "title_original": "New Year's Eve Rooftop Party at Kaiyō Rooftop",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10348,12 +11019,12 @@
     "age": "18+",
     "price_note": null,
     "note": null,
-    "ra_attending": 76,
+    "ra_attending": 81,
     "organizer": "Another Planet Entertainment"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -10363,6 +11034,88 @@
    ],
    "last_checked": "2026-12-17",
    "refresh": "manual"
+  },
+  {
+   "id": "eventbrite:2003103660972",
+   "title": "New Years Eve 2027 Black Tie @ Historic Clift Hotel w/ Massive Balloon Drop",
+   "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-black-tie-historic-clift-hotel-w-massive-balloon-drop-tickets-2003103660972",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/black-tie-new-years-eve-2027-at-the-historic-hotel-w-massive-balloon-drop-tickets-1998337077994",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite",
+    "manual"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "THE CLIFT Royal Sonesta HOTEL",
+    "address": "495 GEARY STREET, San Francisco, CA 94102",
+    "city": "San Francisco",
+    "lat": 37.7867731,
+    "lng": -122.4112871,
+    "type": "hotel",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:00",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 23.18,
+    "max": 268.61,
+    "text": "$23.18–$268.61",
+    "is_free": false,
+    "display": "$23–$269"
+   },
+   "status": "available",
+   "genres": [
+    "house",
+    "top 40"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200611983%2F155763085261%2F1%2Foriginal.20261230-232608?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=718910f6907682bbad83235acc3055a4",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "halloween",
+    "free",
+    "party",
+    "event",
+    "holiday",
+    "christmas",
+    "bayarea",
+    "sanfrancisco",
+    "newyearseve",
+    "sanfranciscoevents"
+   ],
+   "extra": {
+    "summary": "BLACK TIE NEW YEARS EVE 2027 @ THE HISTORIC  REDWOOD ROOM inside THE CLIFT HOTEL W/ MASSIVE BALLOON DROP",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false,
+    "via": "eventbrite",
+    "notes": "Black tie; DJs, red carpet, champagne toast, balloon drop, VIP tables. 21+."
+   },
+   "checked": {
+    "manual": "2026-12-17",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2003103660972",
+    "eventbrite:1998337077994",
+    "manual:f2631de694c6"
+   ],
+   "title_original": "NEW YEARS EVE 2027 BLACK TIE @ HISTORIC CLIFT HOTEL W/ MASSIVE BALLOON DROP",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "manual:2074438f3463",
@@ -10434,6 +11187,11 @@
     },
     {
      "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/new-years-eve-2027-hip-hop-y2k-rb-and-more-providence-san-francisco-tickets-2007690521395",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/1999882304809",
      "origin": "manual"
     }
@@ -10495,14 +11253,15 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1999882304809",
+    "eventbrite:2007690521395",
     "manual:7ae722b00f62"
    ],
    "title_original": "New Years Eve 2027: Hip Hop, Y2k , R&B and more @ Providence San Francisco",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10617,9 +11376,9 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10665,7 +11424,7 @@
    "genres": [
     "live music"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200007539%2F215660496569%2F1%2Foriginal.20261218-001436?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=78e09243bffceb742e767333051e8322",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200007539%2F215660496569%2F1%2Foriginal.20261218-001436?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f0e7e446806f0f2ad3c233ec320c8efd",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -10688,14 +11447,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2007185610192",
     "manual:e1fd3a43b3ab"
    ],
    "title_original": "REFLECTIONS ON THE BAY, New Years Eve 2027",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10742,7 +11501,7 @@
     "hip-hop",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199364881%2F377844448461%2F1%2Foriginal.20261207-213201?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=63522cf9f915a9a1c0b6930ec8093947",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199364881%2F377844448461%2F1%2Foriginal.20261207-213201?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=4d3b75471bca9a7620178638619c696b",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -10769,13 +11528,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006089172718",
     "manual:b2238c56317c"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10823,7 +11582,7 @@
     "latin",
     "top 40"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198871554%2F128653219349%2F1%2Foriginal.20261129-195847?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=d3c53222a2eab3a81d7ae612e93050e9",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198871554%2F128653219349%2F1%2Foriginal.20261129-195847?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=3702c1378c69b48bb0e2c092b4edb641",
    "tags": [
     "Alternative",
     "Music",
@@ -10850,14 +11609,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005597903318",
     "manual:c8cc55744628"
    ],
    "title_original": "SF International New Year’s Eve Party @ Carbon Lounge • FREE ENTRANCE",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -10894,11 +11653,11 @@
    "start": "2026-12-31T21:00",
    "end": "2027-01-01T04:00",
    "price": {
-    "min": 17.25,
-    "max": 17.25,
+    "min": 23,
+    "max": 23,
     "text": "$11-50",
     "is_free": false,
-    "display": "$17"
+    "display": "$23"
    },
    "status": "available",
    "genres": [
@@ -10917,7 +11676,7 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 218,
+    "ra_attending": 377,
     "via": "venue site",
     "notes": "Small SoMa club; listed on f8sf.com calendar for Dec 31 9pm.",
     "midnight": false,
@@ -10925,9 +11684,9 @@
     "organizer": "Dvality"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2523147",
@@ -10935,7 +11694,7 @@
     "19hz:f8-1192-folsom-divinity-casska-alliey-xo-dj-nita-egodeath-endx-gizmo-frailty-plu"
    ],
    "title_original": "SF NYE RAVE: DVALITY PRESENTS DIVINITY FEATURING CASSKA & ALLIEY XO",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11074,9 +11833,9 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003951859958",
@@ -11084,7 +11843,7 @@
     "19hz:the-foundry-never-dull-goshfather-starfari"
    ],
    "title_original": "Studio 1425 NYE: Never Dull, Goshfather + Starfari at The Foundry SF",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11133,7 +11892,7 @@
     "house",
     "pop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199948825%2F166228047780%2F1%2Foriginal.20261217-031455?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=786059c9d9698efd4b2477268cb7686d",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199948825%2F166228047780%2F1%2Foriginal.20261217-031455?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=5fdf9ff89691ae11b76abb313642d33a",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -11154,13 +11913,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2007044835130",
     "manual:a7a3cbe4bb08"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11222,10 +11981,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "The Grand Affair - NYE 2027 at The Grand Nightclub",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11293,11 +12052,11 @@
     "age": "21+",
     "price_note": null,
     "note": null,
-    "ra_attending": 44
+    "ra_attending": 48
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -11423,7 +12182,7 @@
     "note": null
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -11525,7 +12284,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F922695923%2F2556886330801%2F1%2Foriginal.20241223-194707?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.270823374761&fp-y=0.101167315175&s=897beb4180f7e66dc9ed005ed9b66bf4",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F922695923%2F2556886330801%2F1%2Foriginal.20241223-194707?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.270823374761&fp-y=0.101167315175&s=953abdcd4494024e2fd7cd9df4d61000",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -11547,10 +12306,10 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "Wreck the Halls 2027!!",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11602,7 +12361,7 @@
     "throwback",
     "trap"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199360803%2F226178495764%2F1%2Foriginal.20261207-203505?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=597795299fa4e626fc9e2ab47d4cd7ee",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199360803%2F226178495764%2F1%2Foriginal.20261207-203505?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=9142942380f98d861e2097a0a62c8347",
    "tags": [
     "Music",
     "Party or Social Gathering",
@@ -11623,16 +12382,16 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006087021283",
     "manual:9e186af0d3b6",
     "19hz:emporium-spydat-e-k-"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11727,7 +12486,7 @@
    },
    "status": "sold_out",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196515506%2F2766446512%2F1%2Foriginal.20261024-203913?crop=focalpoint&fit=crop&h=200&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=c38383c33e1edc0c931be5224791d6ef",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1196515506%2F2766446512%2F1%2Foriginal.20261024-203913?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=aba0560448675b28323d7e5e30ee2b37",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -11748,9 +12507,74 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2008272239329",
+   "title": "Loco Loco NYE 2027 the Secret VIP Experience",
+   "url": "https://www.eventbrite.com/e/loco-loco-nye-2027-the-secret-vip-experience-tickets-2008272239329",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/loco-loco-nye-2027-the-secret-vip-experience-tickets-2008272239329",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Castro Street",
+    "address": "Castro Street, San Francisco, CA",
+    "city": "San Francisco",
+    "lat": 37.7522065,
+    "lng": -122.4342495,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T21:30",
+   "end": "2027-01-01T02:00",
+   "price": {
+    "min": 150.0,
+    "max": 188.0,
+    "text": "$150–$188",
+    "is_free": false,
+    "display": "$150–$188"
+   },
+   "status": "available",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200635772%2F3024512064557%2F1%2Foriginal.20261231-150307?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=519eaefcb65251cf676783da52d92be5",
+   "tags": [
+    "Other",
+    "Music",
+    "Party or Social Gathering",
+    "party",
+    "nightclub",
+    "experience",
+    "vip",
+    "top40",
+    "sanfrancisco",
+    "nye",
+    "secret",
+    "danceparty",
+    "castro"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 with a secret VIP night packed with big energy, great vibes, and unforgettable moments.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "title_original": "LOCO LOCO NYE 2027 the Secret VIP Experience",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11830,16 +12654,16 @@
     "door": false,
     "door_quote": null,
     "midnight": true,
-    "ra_attending": 5,
+    "ra_attending": 6,
     "via": "eventbrite",
     "notes": "Marina cocktail bar (PlumpJack group).",
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005948117819",
@@ -11847,7 +12671,7 @@
     "manual:2c4d1dc9683a",
     "19hz:white-rabbit-bar-midnight-meltdown-baum-dj-mackswell-rico-avila-isthistheclub"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -11984,10 +12808,10 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003083343201",
@@ -11995,7 +12819,7 @@
     "manual:976a566cee46",
     "19hz:audio-snakehips-que-lindo"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12037,7 +12861,7 @@
     "is_free": false,
     "display": "$57–$78"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "LGBTQ+",
     "dance",
@@ -12070,14 +12894,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004871159608",
     "manual:feab10cae4ad"
    ],
    "title_original": "NYE at OASIS 2027",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12115,7 +12939,7 @@
    },
    "status": "available",
    "genres": [],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198431583%2F393783973529%2F1%2Foriginal.20261121-022158?crop=focalpoint&fit=crop&w=356&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2006c6794c513988f538bceaf555283f",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198431583%2F393783973529%2F1%2Foriginal.20261121-022158?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=51d6856b9dc7803ef56f1fa09e9859a4",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -12139,10 +12963,10 @@
     "midnight": false
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NEW YEAR'S EVE 2027 : TWO LATIN DANCE FLOORS | SAN FRANCISCO",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12217,13 +13041,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1987617910676",
     "manual:f69cac391495"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12272,19 +13096,19 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 149,
+    "ra_attending": 177,
     "age": "21+",
     "midnight": false
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2601844",
     "19hz:arcana-no-tomorrow-chuck-gunn-milli-meng-subfeels"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12354,13 +13178,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1983316396732",
     "manual:dcc84c4f303d"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12412,9 +13236,9 @@
     "end_unknown": true
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12474,10 +13298,15 @@
    "refresh": "manual"
   },
   {
-   "id": "eventbrite:1984830094242",
+   "id": "eventbrite:2004333432251",
    "title": "\"Drunk N' Love\" SF's Ultimate R&B / NYE Party (Free Midnight Toast) 2026/27",
    "url": "https://www.eventbrite.com/e/drunk-n-love-sfs-ultimate-rb-nye-party-free-midnight-toast-202627-tickets-2004333432251",
    "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/drunk-n-love-sfs-ultimate-rb-nye-party-free-midnight-toast-202627-tickets-2004333432251",
+     "origin": "eventbrite"
+    },
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/no-scrubs-new-years-eve-90s-hip-hop-and-rb-dance-party-champagne-toast-tickets-1984830094242",
@@ -12487,11 +13316,6 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/1984830094242",
      "origin": "manual"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/drunk-n-love-sfs-ultimate-rb-nye-party-free-midnight-toast-202627-tickets-2004333432251",
-     "origin": "eventbrite"
     }
    ],
    "sources": [
@@ -12523,33 +13347,41 @@
     "R&B",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1170822650%2F65667335013%2F1%2Foriginal.20251112-205712?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=db651f35b3a7244754c2c88791ef22f6",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1197224361%2F893605758%2F1%2Foriginal.20261104-010012?crop=focalpoint&fit=crop&w=400&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=0fcb8dd3a3fcda5842eaf04b11652deb",
    "tags": [
-    "Hip Hop / Rap",
+    "R&B",
     "Music",
-    "Party or Social Gathering"
+    "Party or Social Gathering",
+    "rnb",
+    "nye",
+    "hiphopparty",
+    "newyearseve",
+    "nye_party",
+    "drunk_n_love",
+    "free_midnight_toast",
+    "nye2026"
    ],
    "extra": {
-    "summary": "Only 1,000 Tickets Available! Last year's event sold out quickly!\n\nEvent Description:\nCome bring in the New Year with close friends and fam",
+    "summary": "Don't miss the first-ever New Year's Eve bash at San Francisco's black-owned THE FUNCTION - Ring in 2027 with a bang",
     "organizer": null,
     "door": false,
     "door_quote": null,
     "midnight": true,
-    "via": "eventbrite",
-    "notes": "DJ BeatsMe; midnight champagne toast. Same venue/time as 'Drunk N' Love' listing — may be same party/different rooms."
+    "via": "venue site / eventbrite",
+    "notes": "Comedy club & cocktail lounge; NYE comedy bash earlier (7p + 8:30p, separate). A third-party site also lists 'No Scrubs 90s Hip Hop & R&B NYE' here at 10pm – likely the same party."
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
-    "eventbrite:1984830094242",
-    "manual:a72731d327f3",
     "eventbrite:2004333432251",
-    "manual:3c3c8898d997"
+    "manual:3c3c8898d997",
+    "eventbrite:1984830094242",
+    "manual:a72731d327f3"
    ],
    "title_original": "\"Drunk N' Love\" SF's Ultimate R&B / NYE Party (FREE MIDNIGHT TOAST) 2026/27",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12621,16 +13453,16 @@
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2003594084843",
     "manual:23a58a077a4e",
     "19hz:space-550-afterglow-new-year-2027"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12680,9 +13512,9 @@
     "end_unknown": true
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00"
+    "19hz": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12730,7 +13562,7 @@
     "bhangra",
     "desi"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200359045%2F3022656217935%2F1%2Foriginal.20261224-160951?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=387017b05235050c9660477f58dceab0",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200359045%2F3022656217935%2F1%2Foriginal.20261224-160951?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=946b42c115b9f1a927f9bfc26e796137",
    "tags": [
     "Musical",
     "Performing & Visual Arts",
@@ -12752,13 +13584,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006011861478",
     "manual:6f4ab66031c9"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -12818,6 +13650,70 @@
    },
    "last_checked": "2026-12-17",
    "refresh": "manual"
+  },
+  {
+   "id": "eventbrite:2008184648342",
+   "title": "Equal Parts NYE After Dark",
+   "url": "https://www.eventbrite.com/e/equal-parts-nye-after-dark-tickets-2008184648342",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/equal-parts-nye-after-dark-tickets-2008184648342",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "Equal Parts SF",
+    "address": "478 Green Street, San Francisco, CA 94133",
+    "city": "San Francisco",
+    "lat": 37.7998507,
+    "lng": -122.4071195,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T00:00",
+   "price": {
+    "min": 0.0,
+    "max": 80.0,
+    "text": "$0–$80",
+    "is_free": false,
+    "display": "Free–$80"
+   },
+   "status": "sold_out",
+   "genres": [],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200569054%2F2990546681611%2F1%2Foriginal.20261230-052053?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=e57fee82019c06361156a14551028414",
+   "tags": [
+    "New Years Eve",
+    "Seasonal & Holiday",
+    "Party or Social Gathering",
+    "dance",
+    "music",
+    "dj",
+    "cocktails",
+    "champagne",
+    "foodanddrink",
+    "sanfrancisco",
+    "nyeparty",
+    "nyecelebration",
+    "equalparts_nye"
+   ],
+   "extra": {
+    "summary": "Ring in 2027 at Equal Parts! Complimentary champagne toast, $80 open bar package option, NO COVER & Live DJ spinning all night.",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": true
+   },
+   "checked": {
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
   },
   {
    "id": "manual:f58eea25ed9d",
@@ -12915,11 +13811,11 @@
    "start": "2026-12-31T22:00",
    "end": "2027-01-01T04:00",
    "price": {
-    "min": 68.95,
-    "max": 68.95,
-    "text": "$68.95",
+    "min": 79.3,
+    "max": 79.3,
+    "text": "$79.3",
     "is_free": false,
-    "display": "$69"
+    "display": "$79"
    },
    "status": "available",
    "genres": [
@@ -12938,7 +13834,7 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 81,
+    "ra_attending": 95,
     "via": "tixr",
     "notes": "21+. Full venue. Venue page: https://themidwaysf.com/events/feral-start-with-jstjr-extended-set-8ea80b55-236",
     "midnight": false,
@@ -12946,16 +13842,16 @@
     "organizer": "Insomniac"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2599932",
     "manual:b5822aff20b2",
     "19hz:the-midway-feral-start-w-jstjr-extended-set-dani-thorne-chapas-b2b-ela-mental-vi"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13006,7 +13902,7 @@
     "industrial",
     "queer"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198210906%2F87293634789%2F1%2Foriginal.20261118-014320?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.249&s=d62fee2bb55a23aceea6699c9660faed",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198210906%2F87293634789%2F1%2Foriginal.20261118-014320?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.497&fp-y=0.249&s=cbfe0da5aaff1059ca374b752c95ae99",
    "tags": [
     "Alternative",
     "Music",
@@ -13030,14 +13926,65 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2004796524372",
     "manual:3d1258c3884f"
    ],
    "title_original": "HOT GOTH NEW YEAR'S EVE",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "19hz:the-budda-nightclub-jhonniedamnd",
+   "title": "Jhonniedamnd",
+   "url": "https://jhonniethebudda.eventbrite.com",
+   "links": [
+    {
+     "source": "19hz",
+     "url": "https://jhonniethebudda.eventbrite.com",
+     "origin": "19hz"
+    }
+   ],
+   "sources": [
+    "19hz"
+   ],
+   "status_source": "19hz",
+   "venue": {
+    "name": "The Budda Nightclub",
+    "address": "333 11th St, San Francisco, CA 94103",
+    "city": "San Francisco",
+    "lat": 37.7713,
+    "lng": -122.413,
+    "type": "club",
+    "geo": "borrowed"
+   },
+   "start": "2026-12-31T22:00",
+   "end": null,
+   "price": {
+    "min": 28.52,
+    "max": 28.52,
+    "text": "$28.52",
+    "is_free": false,
+    "display": "$29"
+   },
+   "status": "unknown",
+   "genres": [
+    "hip-hop"
+   ],
+   "image": null,
+   "tags": [],
+   "extra": {
+    "door": false,
+    "age": "18+",
+    "organizer": "",
+    "end_unknown": true
+   },
+   "checked": {
+    "19hz": "2027-01-01T01:27:45+00:00"
+   },
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13111,14 +14058,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005798928590",
     "manual:c6a6a05bca2f",
     "manual:cecd6bfeb936"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13225,9 +14172,9 @@
     "midnight": true
    },
    "checked": {
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13331,7 +14278,7 @@
     "DJ",
     "house"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199662515%2F2987401841758%2F1%2Foriginal.20261212-063854?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=18d8194e9110fde128933464aef25ada",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199662515%2F2987401841758%2F1%2Foriginal.20261212-063854?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=310a977f711813ed63a919704c37007c",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -13353,13 +14300,13 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006612909228",
     "manual:479561ce4c9d"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13458,7 +14405,7 @@
     "is_free": false,
     "display": "$29–$856"
    },
-   "status": "available",
+   "status": "sold_out",
    "genres": [
     "disco",
     "house"
@@ -13482,21 +14429,31 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2005726233156",
     "manual:ed550a8683f6"
    ],
    "title_original": "New Years Eve 2026 at Palm House",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
-   "id": "eventbrite:2000666826334",
+   "id": "eventbrite:2005633405506",
    "title": "No Scrubs: 2027 New Years Eve 90s Hip Hop & RnB New Years Eve Dance Party!",
    "url": "https://www.eventbrite.com/e/no-scrubs-2027-new-years-eve-90s-hip-hop-rnb-new-years-eve-dance-party-tickets-2000666826334",
    "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
+     "origin": "eventbrite"
+    },
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/2005633405506",
+     "origin": "manual"
+    },
     {
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/no-scrubs-2027-new-years-eve-90s-hip-hop-rnb-new-years-eve-dance-party-tickets-2000666826334",
@@ -13511,16 +14468,6 @@
      "source": "eventbrite",
      "url": "https://www.eventbrite.com/e/hella-rb-strictly-sexy-rb-dance-party-2027-with-hella-free-giveaways-tickets-2004721702578",
      "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/hellasecret-new-years-eve-2027-90s-hip-hop-rb-dance-party-sf-tickets-2005633405506",
-     "origin": "eventbrite"
-    },
-    {
-     "source": "eventbrite",
-     "url": "https://www.eventbrite.com/e/2005633405506",
-     "origin": "manual"
     }
    ],
    "sources": [
@@ -13529,12 +14476,12 @@
    ],
    "status_source": "eventbrite",
    "venue": {
-    "name": "Columbus Cafe",
-    "address": "562 Green Street, San Francisco, CA 94133",
+    "name": "The Function",
+    "address": "1414 Market Street, San Francisco, CA 94102",
     "city": "San Francisco",
-    "lat": 37.7997881,
-    "lng": -122.4084354,
-    "type": "bar",
+    "lat": 37.7762647,
+    "lng": -122.4181954,
+    "type": "other",
     "geo": "source"
    },
    "start": "2026-12-31T22:00",
@@ -13552,34 +14499,42 @@
     "R&B",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198036467%2F85974847449%2F1%2Foriginal.20261115-223725?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=f08c89d4a97337f0356a4146cba10e16",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200611767%2F893605758%2F1%2Foriginal.20261230-232123?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=107a9ecf6d9a7f4d052262484271499a",
    "tags": [
     "Hip Hop / Rap",
     "Music",
-    "Party or Social Gathering"
+    "Party or Social Gathering",
+    "dj",
+    "sanfrancisco",
+    "nye",
+    "newyearseve",
+    "newyearseveparty",
+    "nye2026",
+    "newyearseve2027",
+    "nye2027"
    ],
    "extra": {
-    "summary": "Only 1,000 Tickets Available! Last year's event sold out quickly!",
+    "summary": "Two Floors  ·  Last year sold out · Only 200 tickets · ’90s hip-hop & R&B ·· Free Midnight Toast - Secret Downtown SF bar",
     "organizer": null,
     "door": false,
     "door_quote": null,
     "midnight": true,
     "via": "eventbrite",
-    "notes": "Two floors (dancefloor + upstairs sip lounge), midnight champagne toast. 'Only 1,000 tickets'. Columbus Cafe has several competing NYE listings (Hella RNB, HellaSecret, No Scrubs) — may be the same night under different promoters."
+    "notes": "Presented by Funcheap. Possibly overlaps with other Columbus Cafe NYE listings."
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
+    "eventbrite:2005633405506",
+    "manual:a7fe3d9f8cf3",
     "eventbrite:2000666826334",
     "manual:6e6b59b02ffe",
     "eventbrite:2004721702578",
-    "manual:295e5b94e5bb",
-    "eventbrite:2005633405506",
-    "manual:a7fe3d9f8cf3"
+    "manual:295e5b94e5bb"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13627,10 +14582,10 @@
     "ra_attending": null
    },
    "checked": {
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "title_original": "NYE'26 at Destapas",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13693,16 +14648,16 @@
    "extra": {
     "door": false,
     "door_quote": null,
-    "ra_attending": 31,
+    "ra_attending": 35,
     "via": "dice",
     "notes": "21+. Presented by Halcyon.",
     "midnight": false,
     "age": "21+"
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17",
-    "ra": "2026-12-31T01:07:52+00:00"
+    "ra": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "ra:2571294",
@@ -13710,7 +14665,7 @@
     "manual:0a1cdd4f4b95",
     "19hz:halcyon-sarah-de-warren-tara-elvin-love"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13757,7 +14712,7 @@
     "R&B",
     "hip-hop"
    ],
-   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171292734%2F65667335013%2F1%2Foriginal.20251119-001843?crop=focalpoint&fit=crop&w=386&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=25144173405cd7424f0e5af855811943",
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1171292734%2F65667335013%2F1%2Foriginal.20251119-001843?crop=focalpoint&fit=crop&w=512&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=6a1ae5131974e0d540287644fe0b08b2",
    "tags": [
     "New Years Eve",
     "Seasonal & Holiday",
@@ -13779,13 +14734,84 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:1984829099266",
     "manual:f170487cb1e7"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
+   "refresh": "auto"
+  },
+  {
+   "id": "eventbrite:2005994158528",
+   "title": "Track ID: NYE Afters (12/31)",
+   "url": "https://www.eventbrite.com/e/track-id-nye-afters-1231-tickets-2005994158528",
+   "links": [
+    {
+     "source": "eventbrite",
+     "url": "https://www.eventbrite.com/e/track-id-nye-afters-1231-tickets-2005994158528",
+     "origin": "eventbrite"
+    }
+   ],
+   "sources": [
+    "19hz",
+    "eventbrite"
+   ],
+   "status_source": "eventbrite",
+   "venue": {
+    "name": "276 Golden Gate Ave",
+    "address": "276 Golden Gate Avenue, San Francisco, CA 94102",
+    "city": "San Francisco",
+    "lat": 37.7817991,
+    "lng": -122.4152236,
+    "type": "other",
+    "geo": "source"
+   },
+   "start": "2026-12-31T22:00",
+   "end": "2027-01-01T04:00",
+   "price": {
+    "min": 23.18,
+    "max": 33.85,
+    "text": "$23.18–$33.85",
+    "is_free": false,
+    "display": "$23–$34"
+   },
+   "status": "available",
+   "genres": [
+    "baile funk",
+    "club music",
+    "ghettotech",
+    "miami bass",
+    "tech house"
+   ],
+   "image": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199228139%2F2400614749813%2F1%2Foriginal.20261204-225728?crop=focalpoint&fit=crop&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=73eed37979c60f48e3ae860efa1c75e1",
+   "tags": [
+    "Music",
+    "Party or Social Gathering",
+    "countdownparty",
+    "newyearseve2023",
+    "midnightcelebration",
+    "nye_afters",
+    "trackid_event"
+   ],
+   "extra": {
+    "summary": "Kick off the new year with Track ID and Friends  on Thursday, December 31st at a Secret Location in San Francisco's Civic Center",
+    "organizer": null,
+    "door": false,
+    "door_quote": null,
+    "midnight": false,
+    "age": "21+"
+   },
+   "checked": {
+    "19hz": "2027-01-01T01:27:45+00:00",
+    "eventbrite": "2027-01-01T01:27:45+00:00"
+   },
+   "merged_ids": [
+    "eventbrite:2005994158528",
+    "19hz:276-golden-gate-ave-track-id-new-years-eve-ethan-dreams-shino-smoke-twoseven-woc"
+   ],
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13860,14 +14886,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2006041144063",
     "manual:c70347941a0d"
    ],
    "title_original": "Yalla Habibi SF : ARABIC NYE Celebration @CHI LOUNGE | 21+",
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
@@ -13928,7 +14954,7 @@
     "note": null
    },
    "checked": {
-    "19hz": "2026-12-31T01:07:52+00:00",
+    "19hz": "2027-01-01T01:27:45+00:00",
     "manual": "2026-12-17"
    },
    "merged_ids": [
@@ -14004,14 +15030,14 @@
    },
    "checked": {
     "manual": "2026-12-17",
-    "eventbrite": "2026-12-31T01:07:52+00:00"
+    "eventbrite": "2027-01-01T01:27:45+00:00"
    },
    "merged_ids": [
     "eventbrite:2002765512561",
     "manual:76518aa8e112",
     "manual:29bd74b288eb"
    ],
-   "last_checked": "2026-12-31T01:07:52+00:00",
+   "last_checked": "2027-01-01T01:27:45+00:00",
    "refresh": "auto"
   },
   {
